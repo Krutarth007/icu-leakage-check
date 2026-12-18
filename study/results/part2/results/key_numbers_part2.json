@@ -1,0 +1,103 @@
+{
+  "MIMIC-IV | In-hospital mortality": {
+    "clean AUROC": {
+      "logistic": 0.8679,
+      "hgb": 0.8859
+    },
+    "largest AUROC changes": [
+      "E05 logistic regression: +0.130 (+0.120 to +0.141), paired",
+      "E05 gradient boosting: +0.112 (+0.103 to +0.123), paired",
+      "E13b gradient boosting: +0.110 (+0.101 to +0.120), as reported",
+      "E08 logistic regression: +0.081 (+0.072 to +0.091), paired",
+      "E08 gradient boosting: +0.066 (+0.058 to +0.076), paired"
+    ],
+    "paired leaks with the lower 95% bound above zero": 16
+  },
+  "eICU-CRD | In-hospital mortality": {
+    "clean AUROC": {
+      "logistic": 0.8397,
+      "hgb": 0.8653
+    },
+    "largest AUROC changes": [
+      "E05 logistic regression: +0.160 (+0.151 to +0.170), paired",
+      "E06 logistic regression: +0.156 (+0.148 to +0.166), paired",
+      "E05 gradient boosting: +0.135 (+0.127 to +0.143), paired",
+      "E13b gradient boosting: +0.132 (+0.124 to +0.141), as reported",
+      "E06 gradient boosting: +0.131 (+0.123 to +0.139), paired"
+    ],
+    "paired leaks with the lower 95% bound above zero": 17
+  },
+  "MIMIC-IV | Prolonged ICU stay (> 4 days)": {
+    "clean AUROC": {
+      "logistic": 0.7758,
+      "hgb": 0.8026
+    },
+    "largest AUROC changes": [
+      "E05 logistic regression: +0.222 (+0.212 to +0.231), paired",
+      "E05 gradient boosting: +0.197 (+0.189 to +0.206), paired",
+      "E13b gradient boosting: +0.118 (+0.108 to +0.128), as reported",
+      "E02c gradient boosting: +0.077 (+0.070 to +0.084), paired",
+      "E02 gradient boosting: +0.068 (+0.062 to +0.075), paired"
+    ],
+    "paired leaks with the lower 95% bound above zero": 12
+  },
+  "eICU-CRD | Prolonged ICU stay (> 4 days)": {
+    "clean AUROC": {
+      "logistic": 0.7251,
+      "hgb": 0.7515
+    },
+    "largest AUROC changes": [
+      "E05 logistic regression: +0.274 (+0.267 to +0.281), paired",
+      "E05 gradient boosting: +0.249 (+0.242 to +0.254), paired",
+      "E13b gradient boosting: +0.171 (+0.163 to +0.179), as reported",
+      "E02c gradient boosting: +0.061 (+0.057 to +0.065), paired",
+      "E02 gradient boosting: +0.058 (+0.053 to +0.062), paired"
+    ],
+    "paired leaks with the lower 95% bound above zero": 19
+  },
+  "MIMIC-IV | AKI 24 to 72 h": {
+    "clean AUROC": {
+      "logistic": 0.7519,
+      "hgb": 0.7678
+    },
+    "largest AUROC changes": [
+      "E13b gradient boosting: +0.196 (+0.181 to +0.212), as reported",
+      "E02c logistic regression: +0.161 (+0.148 to +0.174), paired",
+      "E02 logistic regression: +0.158 (+0.144 to +0.171), paired",
+      "E02c gradient boosting: +0.153 (+0.142 to +0.165), paired",
+      "E02 gradient boosting: +0.148 (+0.136 to +0.160), paired"
+    ],
+    "paired leaks with the lower 95% bound above zero": 13
+  },
+  "eICU-CRD | AKI 24 to 72 h": {
+    "clean AUROC": {
+      "logistic": 0.7342,
+      "hgb": 0.754
+    },
+    "largest AUROC changes": [
+      "E13b gradient boosting: +0.237 (+0.224 to +0.249), as reported",
+      "E02c logistic regression: +0.170 (+0.157 to +0.182), paired",
+      "E02 logistic regression: +0.167 (+0.155 to +0.179), paired",
+      "E02c gradient boosting: +0.161 (+0.149 to +0.173), paired",
+      "E02 gradient boosting: +0.161 (+0.149 to +0.172), paired"
+    ],
+    "paired leaks with the lower 95% bound above zero": 19
+  },
+  "detection | rule set 2.0 | MIMIC-IV | masked": "5 of 17 tested cases (5 from the table, 0 with provenance, 0 declaration only)",
+  "detection | rule set 2.0 | MIMIC-IV | table": "6 of 17 tested cases (6 from the table, 0 with provenance, 0 declaration only)",
+  "detection | rule set 2.0 | MIMIC-IV | provenance": "17 of 17 tested cases (6 from the table, 11 with provenance, 0 declaration only)",
+  "detection | rule set 2.0 | MIMIC-IV | full": "17 of 17 tested cases (6 from the table, 11 with provenance, 0 declaration only)",
+  "detection | rule set 2.0 | eICU-CRD | masked": "5 of 17 tested cases (5 from the table, 0 with provenance, 0 declaration only)",
+  "detection | rule set 2.0 | eICU-CRD | table": "8 of 17 tested cases (8 from the table, 0 with provenance, 0 declaration only)",
+  "detection | rule set 2.0 | eICU-CRD | provenance": "17 of 17 tested cases (5 from the table, 12 with provenance, 0 declaration only)",
+  "detection | rule set 2.0 | eICU-CRD | full": "17 of 17 tested cases (5 from the table, 12 with provenance, 0 declaration only)",
+  "detection | rule set 2.1 | MIMIC-IV | masked": "5 of 17 tested cases (5 from the table, 0 with provenance, 0 declaration only)",
+  "detection | rule set 2.1 | MIMIC-IV | table": "6 of 17 tested cases (6 from the table, 0 with provenance, 0 declaration only)",
+  "detection | rule set 2.1 | MIMIC-IV | provenance": "17 of 17 tested cases (6 from the table, 11 with provenance, 0 declaration only)",
+  "detection | rule set 2.1 | MIMIC-IV | full": "17 of 17 tested cases (6 from the table, 11 with provenance, 0 declaration only)",
+  "detection | rule set 2.1 | eICU-CRD | masked": "5 of 17 tested cases (5 from the table, 0 with provenance, 0 declaration only)",
+  "detection | rule set 2.1 | eICU-CRD | table": "8 of 17 tested cases (8 from the table, 0 with provenance, 0 declaration only)",
+  "detection | rule set 2.1 | eICU-CRD | provenance": "17 of 17 tested cases (5 from the table, 12 with provenance, 0 declaration only)",
+  "detection | rule set 2.1 | eICU-CRD | full": "17 of 17 tested cases (5 from the table, 12 with provenance, 0 declaration only)",
+  "negative controls: unexpected findings": 0
+}

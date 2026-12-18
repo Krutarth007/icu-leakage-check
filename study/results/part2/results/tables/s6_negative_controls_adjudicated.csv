@@ -1,0 +1,35 @@
+rule set,database,case,type,status,severity,basis,adjudication,modes
+2.0,MIMIC-IV,E00,SYNTHETIC_IN_EVALUATION,fail,critical,data,"rule set 2.0 segment-test false finding (no synthetic rows exist; not flagged under 2.1; Part 1, Section 11.3)",4
+2.0,MIMIC-IV,E00a,LABEL_ASCERTAINMENT,fail,medium,provenance,disclosed: detected-AKI non-events include incomplete follow-up (Part 1 Table 6.3; complete-ascertainment sensitivity),2
+2.0,MIMIC-IV,E00a,SYNTHETIC_IN_EVALUATION,fail,critical,data,"rule set 2.0 segment-test false finding (no synthetic rows exist; not flagged under 2.1; Part 1, Section 11.3)",4
+2.0,MIMIC-IV,E07n,SYNTHETIC_IN_EVALUATION,fail,critical,data,"rule set 2.0 segment-test false finding (no synthetic rows exist; not flagged under 2.1; Part 1, Section 11.3)",4
+2.0,MIMIC-IV,E08b,OUTCOME_PROXY,warn,high,data,review flag on a legitimate predictor (by design),3
+2.0,MIMIC-IV,E08b,SYNTHETIC_IN_EVALUATION,fail,critical,data,"rule set 2.0 segment-test false finding (no synthetic rows exist; not flagged under 2.1; Part 1, Section 11.3)",4
+2.0,MIMIC-IV,E12n,DUPLICATE_RECORD,warn,low,data,below-threshold note: test vectors match training vectors of other patients no more often than training patients match each other (coincident values; no copied records; patient-disjoint split),8
+2.0,MIMIC-IV,E16n,SYNTHETIC_IN_EVALUATION,fail,critical,data,"rule set 2.0 segment-test false finding (no synthetic rows exist; not flagged under 2.1; Part 1, Section 11.3)",4
+2.0,eICU-CRD,E00,COHORT_OUTCOME_COMPLETENESS,warn,medium,provenance,"disclosed: eICU-CRD mortality analyses exclude stays without a recorded discharge status (Part 1, R2 MC2c)",2
+2.0,eICU-CRD,E00,SYNTHETIC_IN_EVALUATION,fail,critical,data,"rule set 2.0 segment-test false finding (no synthetic rows exist; not flagged under 2.1; Part 1, Section 11.3)",4
+2.0,eICU-CRD,E00a,LABEL_ASCERTAINMENT,fail,medium,provenance,disclosed: detected-AKI non-events include incomplete follow-up (Part 1 Table 6.3; complete-ascertainment sensitivity),2
+2.0,eICU-CRD,E06p,COHORT_OUTCOME_COMPLETENESS,warn,medium,provenance,"disclosed: eICU-CRD mortality analyses exclude stays without a recorded discharge status (Part 1, R2 MC2c)",2
+2.0,eICU-CRD,E06p,SYNTHETIC_IN_EVALUATION,fail,critical,data,"rule set 2.0 segment-test false finding (no synthetic rows exist; not flagged under 2.1; Part 1, Section 11.3)",4
+2.0,eICU-CRD,E07n,COHORT_OUTCOME_COMPLETENESS,warn,medium,provenance,"disclosed: eICU-CRD mortality analyses exclude stays without a recorded discharge status (Part 1, R2 MC2c)",2
+2.0,eICU-CRD,E07n,SYNTHETIC_IN_EVALUATION,fail,critical,data,"rule set 2.0 segment-test false finding (no synthetic rows exist; not flagged under 2.1; Part 1, Section 11.3)",4
+2.0,eICU-CRD,E08b,COHORT_OUTCOME_COMPLETENESS,warn,medium,provenance,"disclosed: eICU-CRD mortality analyses exclude stays without a recorded discharge status (Part 1, R2 MC2c)",2
+2.0,eICU-CRD,E08b,OUTCOME_PROXY,warn,high,data,review flag on a legitimate predictor (by design),1
+2.0,eICU-CRD,E08b,OUTCOME_PROXY,warn,high,provenance,review flag on a legitimate predictor (by design),2
+2.0,eICU-CRD,E08b,SYNTHETIC_IN_EVALUATION,fail,critical,data,"rule set 2.0 segment-test false finding (no synthetic rows exist; not flagged under 2.1; Part 1, Section 11.3)",4
+2.0,eICU-CRD,E12n,COHORT_OUTCOME_COMPLETENESS,warn,medium,provenance,"disclosed: eICU-CRD mortality analyses exclude stays without a recorded discharge status (Part 1, R2 MC2c)",2
+2.0,eICU-CRD,E17n,COHORT_OUTCOME_COMPLETENESS,warn,medium,provenance,"disclosed: eICU-CRD mortality analyses exclude stays without a recorded discharge status (Part 1, R2 MC2c)",2
+2.0,eICU-CRD,E17n,SYNTHETIC_IN_EVALUATION,fail,critical,data,"rule set 2.0 segment-test false finding (no synthetic rows exist; not flagged under 2.1; Part 1, Section 11.3)",4
+2.1,MIMIC-IV,E00a,LABEL_ASCERTAINMENT,fail,medium,provenance,disclosed: detected-AKI non-events include incomplete follow-up (Part 1 Table 6.3; complete-ascertainment sensitivity),2
+2.1,MIMIC-IV,E08b,OUTCOME_PROXY,warn,high,data,review flag on a legitimate predictor (by design),3
+2.1,MIMIC-IV,E12n,DUPLICATE_RECORD,warn,low,data,below-threshold note: test vectors match training vectors of other patients no more often than training patients match each other (coincident values; no copied records; patient-disjoint split),8
+2.1,eICU-CRD,E00,COHORT_OUTCOME_COMPLETENESS,warn,medium,provenance,"disclosed: eICU-CRD mortality analyses exclude stays without a recorded discharge status (Part 1, R2 MC2c)",2
+2.1,eICU-CRD,E00a,LABEL_ASCERTAINMENT,fail,medium,provenance,disclosed: detected-AKI non-events include incomplete follow-up (Part 1 Table 6.3; complete-ascertainment sensitivity),2
+2.1,eICU-CRD,E06p,COHORT_OUTCOME_COMPLETENESS,warn,medium,provenance,"disclosed: eICU-CRD mortality analyses exclude stays without a recorded discharge status (Part 1, R2 MC2c)",2
+2.1,eICU-CRD,E07n,COHORT_OUTCOME_COMPLETENESS,warn,medium,provenance,"disclosed: eICU-CRD mortality analyses exclude stays without a recorded discharge status (Part 1, R2 MC2c)",2
+2.1,eICU-CRD,E08b,COHORT_OUTCOME_COMPLETENESS,warn,medium,provenance,"disclosed: eICU-CRD mortality analyses exclude stays without a recorded discharge status (Part 1, R2 MC2c)",2
+2.1,eICU-CRD,E08b,OUTCOME_PROXY,warn,high,data,review flag on a legitimate predictor (by design),1
+2.1,eICU-CRD,E08b,OUTCOME_PROXY,warn,high,provenance,review flag on a legitimate predictor (by design),2
+2.1,eICU-CRD,E12n,COHORT_OUTCOME_COMPLETENESS,warn,medium,provenance,"disclosed: eICU-CRD mortality analyses exclude stays without a recorded discharge status (Part 1, R2 MC2c)",2
+2.1,eICU-CRD,E17n,COHORT_OUTCOME_COMPLETENESS,warn,medium,provenance,"disclosed: eICU-CRD mortality analyses exclude stays without a recorded discharge status (Part 1, R2 MC2c)",2

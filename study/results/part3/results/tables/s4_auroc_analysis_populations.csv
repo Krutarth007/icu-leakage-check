@@ -1,0 +1,4 @@
+population,definition,studies,non-missing AUROC
+A,Full-text multivariable studies,793,639
+B,A with an AUROC between 0.5 and 0.999 in the abstract,639,639
+C,B with a sample size in the abstract,357,357

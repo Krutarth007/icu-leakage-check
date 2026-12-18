@@ -1,0 +1,19 @@
+database,task,model,E02,E03,E04,E02c,sum of E02 + E03 + E04
+MIMIC-IV,aki,gradient boosting,+0.148 (+0.136 to +0.160),+0.003 (-0.001 to +0.007),-0.001 (-0.004 to +0.001),+0.153 (+0.142 to +0.165),0.15
+MIMIC-IV,aki,logistic regression,+0.158 (+0.144 to +0.171),+0.004 (+0.000 to +0.007),+0.000 (-0.001 to +0.002),+0.161 (+0.148 to +0.174),0.161
+MIMIC-IV,aki_complete,gradient boosting,+0.160 (+0.148 to +0.171),+0.004 (-0.001 to +0.008),+0.000 (-0.003 to +0.003),+0.166 (+0.155 to +0.177),0.164
+MIMIC-IV,aki_complete,logistic regression,+0.172 (+0.158 to +0.187),+0.004 (-0.000 to +0.007),-0.000 (-0.001 to +0.001),+0.177 (+0.162 to +0.191),0.176
+MIMIC-IV,long_stay,gradient boosting,+0.068 (+0.062 to +0.075),+0.002 (-0.001 to +0.006),+0.017 (+0.013 to +0.021),+0.077 (+0.070 to +0.084),0.088
+MIMIC-IV,long_stay,logistic regression,+0.063 (+0.056 to +0.069),+0.000 (-0.001 to +0.002),+0.015 (+0.013 to +0.018),+0.068 (+0.061 to +0.075),0.078
+MIMIC-IV,mortality,gradient boosting,+0.031 (+0.026 to +0.037),+0.003 (+0.001 to +0.005),+0.003 (+0.001 to +0.004),+0.031 (+0.026 to +0.037),0.037
+MIMIC-IV,mortality,logistic regression,+0.037 (+0.031 to +0.043),+0.002 (+0.000 to +0.004),+0.000 (-0.000 to +0.000),+0.036 (+0.030 to +0.042),0.039
+eICU-CRD,aki,gradient boosting,+0.161 (+0.149 to +0.172),+0.007 (+0.002 to +0.011),,+0.161 (+0.149 to +0.173),0.168
+eICU-CRD,aki,logistic regression,+0.167 (+0.155 to +0.179),+0.003 (+0.001 to +0.005),,+0.170 (+0.157 to +0.182),0.17
+eICU-CRD,aki_complete,gradient boosting,+0.174 (+0.161 to +0.187),+0.005 (+0.001 to +0.008),,+0.176 (+0.164 to +0.189),0.179
+eICU-CRD,aki_complete,logistic regression,+0.192 (+0.176 to +0.207),+0.004 (+0.001 to +0.007),,+0.195 (+0.180 to +0.211),0.196
+eICU-CRD,aki_complete_hospital,gradient boosting,+0.172 (+0.161 to +0.185),+0.005 (+0.002 to +0.008),,+0.174 (+0.162 to +0.187),0.178
+eICU-CRD,aki_complete_hospital,logistic regression,+0.184 (+0.169 to +0.198),+0.003 (+0.001 to +0.005),,+0.186 (+0.172 to +0.201),0.187
+eICU-CRD,long_stay,gradient boosting,+0.058 (+0.053 to +0.062),+0.003 (+0.001 to +0.005),,+0.061 (+0.057 to +0.065),0.061
+eICU-CRD,long_stay,logistic regression,+0.050 (+0.046 to +0.054),+0.000 (-0.000 to +0.001),,+0.051 (+0.047 to +0.055),0.051
+eICU-CRD,mortality,gradient boosting,+0.027 (+0.023 to +0.032),+0.002 (+0.000 to +0.004),,+0.027 (+0.022 to +0.031),0.029
+eICU-CRD,mortality,logistic regression,+0.034 (+0.029 to +0.038),+0.001 (-0.001 to +0.002),,+0.034 (+0.029 to +0.039),0.034

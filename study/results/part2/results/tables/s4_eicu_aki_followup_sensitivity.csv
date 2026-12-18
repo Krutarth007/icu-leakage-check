@@ -1,0 +1,6 @@
+aki_status,competing_death,event,no_event_censored,no_event_observed,no_event_unmeasured
+competing_death,710,0,0,0,0
+event,0,9590,0,0,0
+no_event_censored,0,0,11783,35305,0
+no_event_observed,0,0,<10,29627,0
+no_event_unmeasured,0,0,0,0,15925

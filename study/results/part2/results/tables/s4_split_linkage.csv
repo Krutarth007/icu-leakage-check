@@ -1,0 +1,6 @@
+database,split,stays,patients,patients in more than one partition,test stays of patients also in training,hospitals in more than one partition
+MIMIC-IV,split_patient,57460,42067,0,0,0
+MIMIC-IV,split_temporal,57460,42067,0,0,0
+eICU-CRD,split_patient,130448,103009,0,0,204
+eICU-CRD,split_temporal,130448,103009,3788,5588,188
+eICU-CRD,split_site,130448,103009,690,969,0

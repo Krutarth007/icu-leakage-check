@@ -1,0 +1,5 @@
+term,estimate,ci_lower,ci_upper,population
+any_content_risk,0.00838714,-0.103482,0.127858,"B (n=639), missing size indicator"
+any_procedural_risk,0.00951642,-0.106147,0.112703,"B (n=639), missing size indicator"
+any_content_risk,0.0249661,-0.124689,0.176032,C (n=357)
+any_procedural_risk,0.0378413,-0.114261,0.180637,C (n=357)

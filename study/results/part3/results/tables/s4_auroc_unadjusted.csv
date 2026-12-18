@@ -1,0 +1,2 @@
+population,studies with a described content practice,studies without,median AUROC with,median AUROC without,difference in medians,95% CI (bootstrap)
+B,153,486,0.828,0.8225,0.0055,-0.019 to 0.027

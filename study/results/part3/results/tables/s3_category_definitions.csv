@@ -1,0 +1,6 @@
+category,definition
+risk,"Practice indicators: the report describes the practice. Safeguard indicators (I03, I04, I10): the safeguard is not reported."
+safe,"The report describes the safeguard, or that the practice was avoided."
+unclear,"The step is mentioned but the decisive detail is missing, or risk and safe statements conflict."
+not_mentioned,The step is not described (practice indicators only).
+na,"The indicator does not apply to the study (for example I06 outside eICU-CRD, I09 for models predicting at 24 h or later)."

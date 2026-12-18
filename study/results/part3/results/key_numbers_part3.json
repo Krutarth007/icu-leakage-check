@@ -1,0 +1,86 @@
+{
+  "literature": {
+    "query": "(TITLE:\"MIMIC-IV\" OR ABSTRACT:\"MIMIC-IV\" OR TITLE:\"MIMIC IV\" OR ABSTRACT:\"MIMIC IV\" OR TITLE:\"MIMIC-4\" OR ABSTRACT:\"MIMIC-4\" OR TITLE:\"eICU\" OR ABSTRACT:\"eICU\" OR TITLE:\"eICU-CRD\" OR ABSTRACT:\"eICU-CRD\" OR TITLE:\"eICU Collaborative Research Database\" OR ABSTRACT:\"eICU Collaborative Research Database\") AND (TITLE:predict* OR ABSTRACT:predict* OR TITLE:prognos* OR ABSTRACT:prognos* OR TITLE:nomogram* OR ABSTRACT:nomogram* OR TITLE:\"machine learning\" OR ABSTRACT:\"machine learning\" OR TITLE:\"deep learning\" OR ABSTRACT:\"deep learning\" OR TITLE:\"risk score\" OR ABSTRACT:\"risk score\" OR TITLE:\"early warning\" OR ABSTRACT:\"early warning\" OR TITLE:\"risk model\" OR ABSTRACT:\"risk model\") AND FIRST_PDATE:[2020-08-01 TO 2026-09-30] AND (SRC:MED OR SRC:PMC OR SRC:PPR)",
+    "retrieved": "2026-10-16T04:52:35Z",
+    "records reported": 3957,
+    "unique records": 3859,
+    "included after screening": 1615,
+    "included with full text": 996,
+    "full-text multivariable studies": 793,
+    "snapshot identical to original": true,
+    "corpus reproduces original": true
+  },
+  "automated reporting categories, codebook version 2 (risk, % of applicable)": {
+    "I01": 27.4,
+    "I02": 1.5,
+    "I03": 99.7,
+    "I04": 100.0,
+    "I05": 15.0,
+    "I06": 0.0,
+    "I07": 4.5,
+    "I08": 0.4,
+    "I09": 9.4,
+    "I10": 82.0,
+    "I11": 5.7,
+    "I12": 1.6,
+    "I13": 0.0,
+    "I14": 4.5,
+    "I15": 0.5,
+    "I16": 2.8,
+    "I17": 10.0
+  },
+  "automated reporting categories, codebook version 2 (unclear, % of applicable)": {
+    "I01": 9.0,
+    "I02": 6.2,
+    "I03": 0.0,
+    "I04": 0.0,
+    "I05": 0.0,
+    "I06": 0.0,
+    "I07": 29.1,
+    "I08": 0.0,
+    "I09": 28.3,
+    "I10": 0.0,
+    "I11": 33.2,
+    "I12": 57.8,
+    "I13": 10.1,
+    "I14": 23.1,
+    "I15": 20.2,
+    "I16": 0.0,
+    "I17": 29.6
+  },
+  "agreement, automated rules (version 1) vs language-model coding, pooled": {
+    "all practice items": {
+      "n": 1220,
+      "sensitivity": 0.198,
+      "specificity": 0.948,
+      "kappa": 0.186
+    },
+    "all reporting-safeguard items": {
+      "n": 199,
+      "sensitivity": 1.0,
+      "specificity": 0.032,
+      "kappa": 0.044
+    }
+  },
+  "reported AUROC, unadjusted": {
+    "population": "B",
+    "studies with a described content practice": 153,
+    "studies without": 486,
+    "median AUROC with": 0.828,
+    "median AUROC without": 0.8225,
+    "difference in medians": 0.005499999999999949,
+    "95% CI (bootstrap)": "-0.019 to 0.027"
+  },
+  "additivity factor (estimate, SE, between-combination SD)": [
+    0.871,
+    0.0041,
+    0.0987
+  ],
+  "E13b mean inflation by size (gradient boosting)": {
+    "500": 0.2705,
+    "1000": 0.2443,
+    "2000": 0.2376,
+    "5000": 0.2072,
+    "10000": 0.1941
+  }
+}

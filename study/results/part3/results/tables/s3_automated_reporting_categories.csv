@@ -1,0 +1,18 @@
+indicator,mechanism,kind,name,studies,applicable (not na),risk,unclear,safe,not_mentioned,na,"risk, % of applicable","unclear, % of applicable"
+I01,E01b,practice,Split allows the same patient in training and test,793,793,217,71,364,141,0,27.4,9
+I02,E02,practice,Features summarised over the whole stay,793,793,12,49,594,138,0,1.5,6.2
+I03,E03,safeguard,Result availability time not handled,793,793,791,0,2,0,0,99.7,0
+I04,E04,safeguard,Running infusions or ventilation not truncated at the prediction time,793,476,476,0,0,0,317,100,0
+I05,E05,practice,Length of stay or discharge information used as a predictor,793,778,117,0,0,661,15,15,0
+I06,E06,practice,Observed-outcome or discharge-status field used as a predictor (eICU-CRD),793,296,0,0,0,296,497,0,0
+I07,E07,practice,Diagnosis codes not available at the prediction time,793,793,36,231,63,463,0,4.5,29.1
+I08,E08,practice,Code status or care limitation used as a predictor,793,793,3,0,3,787,0,0.4,0
+I09,E09,practice,First-day severity scores or APACHE predicted mortality in an earlier prediction,793,438,41,124,0,273,355,9.4,28.3
+I10,E10b,safeguard,Patients with the outcome at the prediction time not excluded,793,278,228,0,50,0,515,82,0
+I11,E11,practice,Imputation or scaling fitted on all data,793,793,45,263,74,411,0,5.7,33.2
+I12,E12,practice,Feature selection on all data,793,793,13,458,149,173,0,1.6,57.8
+I13,E13b,practice,Resampling before the split,793,793,0,80,51,662,0,0,10.1
+I14,E14,practice,Threshold chosen on the test set,793,793,36,183,23,551,0,4.5,23.1
+I15,E15,practice,Hyperparameters or final model chosen on the test set,793,793,4,160,276,353,0,0.5,20.2
+I16,E16,practice,Temporal validation on shifted MIMIC-IV dates,793,726,20,0,210,496,67,2.8,0
+I17,E17,custom,Overlapping data presented as external validation,793,432,43,128,261,0,361,10,29.6

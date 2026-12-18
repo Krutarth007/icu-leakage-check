@@ -1,0 +1,273 @@
+database,case,kind,mechanism,rule set,mode,detected,detected without declarations,least evidence,types,checks,worst severity,other types
+MIMIC-IV,E01,leak,E01,2.0,masked,True,True,data,ENTITY_OVERLAP,entity_overlap,critical,SYNTHETIC_IN_EVALUATION
+MIMIC-IV,E01,leak,E01,2.0,table,True,True,data,ENTITY_OVERLAP,entity_overlap,critical,SYNTHETIC_IN_EVALUATION
+MIMIC-IV,E01,leak,E01,2.0,provenance,True,True,data,ENTITY_OVERLAP,entity_overlap,critical,SYNTHETIC_IN_EVALUATION
+MIMIC-IV,E01,leak,E01,2.0,full,True,True,data,ENTITY_OVERLAP,entity_overlap,critical,SYNTHETIC_IN_EVALUATION
+MIMIC-IV,E01,leak,E01,2.1,masked,True,True,data,ENTITY_OVERLAP,entity_overlap,critical,
+MIMIC-IV,E01,leak,E01,2.1,table,True,True,data,ENTITY_OVERLAP,entity_overlap,critical,
+MIMIC-IV,E01,leak,E01,2.1,provenance,True,True,data,ENTITY_OVERLAP,entity_overlap,critical,
+MIMIC-IV,E01,leak,E01,2.1,full,True,True,data,ENTITY_OVERLAP,entity_overlap,critical,
+MIMIC-IV,E01b,leak,E01,2.0,masked,True,True,data,ENTITY_OVERLAP,entity_overlap,critical,SYNTHETIC_IN_EVALUATION
+MIMIC-IV,E01b,leak,E01,2.0,table,True,True,data,ENTITY_OVERLAP,entity_overlap,critical,SYNTHETIC_IN_EVALUATION
+MIMIC-IV,E01b,leak,E01,2.0,provenance,True,True,data,ENTITY_OVERLAP,entity_overlap,critical,SYNTHETIC_IN_EVALUATION
+MIMIC-IV,E01b,leak,E01,2.0,full,True,True,data,ENTITY_OVERLAP,entity_overlap,critical,SYNTHETIC_IN_EVALUATION
+MIMIC-IV,E01b,leak,E01,2.1,masked,True,True,data,ENTITY_OVERLAP,entity_overlap,critical,
+MIMIC-IV,E01b,leak,E01,2.1,table,True,True,data,ENTITY_OVERLAP,entity_overlap,critical,
+MIMIC-IV,E01b,leak,E01,2.1,provenance,True,True,data,ENTITY_OVERLAP,entity_overlap,critical,
+MIMIC-IV,E01b,leak,E01,2.1,full,True,True,data,ENTITY_OVERLAP,entity_overlap,critical,
+MIMIC-IV,E02,leak,E02,2.0,masked,False,False,,,,,SYNTHETIC_IN_EVALUATION
+MIMIC-IV,E02,leak,E02,2.0,table,False,False,,,,,SYNTHETIC_IN_EVALUATION
+MIMIC-IV,E02,leak,E02,2.0,provenance,True,True,provenance,FUTURE_EVENT,"event_timing, truncation_invariance",critical,"AVAILABILITY_LAG, INTERVAL_CROSSING, SYNTHETIC_IN_EVALUATION"
+MIMIC-IV,E02,leak,E02,2.0,full,True,True,provenance,FUTURE_EVENT,"event_timing, truncation_invariance",critical,"AVAILABILITY_LAG, INTERVAL_CROSSING, SYNTHETIC_IN_EVALUATION"
+MIMIC-IV,E02,leak,E02,2.1,masked,False,False,,,,,
+MIMIC-IV,E02,leak,E02,2.1,table,False,False,,,,,
+MIMIC-IV,E02,leak,E02,2.1,provenance,True,True,provenance,FUTURE_EVENT,"event_timing, truncation_invariance",critical,"AVAILABILITY_LAG, INTERVAL_CROSSING"
+MIMIC-IV,E02,leak,E02,2.1,full,True,True,provenance,FUTURE_EVENT,"event_timing, truncation_invariance",critical,"AVAILABILITY_LAG, INTERVAL_CROSSING"
+MIMIC-IV,E02c,leak,E02,2.0,masked,False,False,,,,,SYNTHETIC_IN_EVALUATION
+MIMIC-IV,E02c,leak,E02,2.0,table,False,False,,,,,SYNTHETIC_IN_EVALUATION
+MIMIC-IV,E02c,leak,E02,2.0,provenance,True,True,provenance,FUTURE_EVENT,"event_timing, truncation_invariance",critical,"AVAILABILITY_LAG, INTERVAL_CROSSING, SYNTHETIC_IN_EVALUATION"
+MIMIC-IV,E02c,leak,E02,2.0,full,True,True,provenance,FUTURE_EVENT,"event_timing, truncation_invariance",critical,"AVAILABILITY_LAG, INTERVAL_CROSSING, SYNTHETIC_IN_EVALUATION"
+MIMIC-IV,E02c,leak,E02,2.1,masked,False,False,,,,,
+MIMIC-IV,E02c,leak,E02,2.1,table,False,False,,,,,
+MIMIC-IV,E02c,leak,E02,2.1,provenance,True,True,provenance,FUTURE_EVENT,"event_timing, truncation_invariance",critical,"AVAILABILITY_LAG, INTERVAL_CROSSING"
+MIMIC-IV,E02c,leak,E02,2.1,full,True,True,provenance,FUTURE_EVENT,"event_timing, truncation_invariance",critical,"AVAILABILITY_LAG, INTERVAL_CROSSING"
+MIMIC-IV,E03,leak,E03,2.0,masked,False,False,,,,,SYNTHETIC_IN_EVALUATION
+MIMIC-IV,E03,leak,E03,2.0,table,False,False,,,,,SYNTHETIC_IN_EVALUATION
+MIMIC-IV,E03,leak,E03,2.0,provenance,True,True,provenance,AVAILABILITY_LAG,event_timing,high,"FUTURE_EVENT, SYNTHETIC_IN_EVALUATION"
+MIMIC-IV,E03,leak,E03,2.0,full,True,True,provenance,AVAILABILITY_LAG,event_timing,high,"FUTURE_EVENT, SYNTHETIC_IN_EVALUATION"
+MIMIC-IV,E03,leak,E03,2.1,masked,False,False,,,,,
+MIMIC-IV,E03,leak,E03,2.1,table,False,False,,,,,
+MIMIC-IV,E03,leak,E03,2.1,provenance,True,True,provenance,AVAILABILITY_LAG,event_timing,high,FUTURE_EVENT
+MIMIC-IV,E03,leak,E03,2.1,full,True,True,provenance,AVAILABILITY_LAG,event_timing,high,FUTURE_EVENT
+MIMIC-IV,E04,leak,E04,2.0,masked,False,False,,,,,SYNTHETIC_IN_EVALUATION
+MIMIC-IV,E04,leak,E04,2.0,table,False,False,,,,,SYNTHETIC_IN_EVALUATION
+MIMIC-IV,E04,leak,E04,2.0,provenance,True,True,provenance,INTERVAL_CROSSING,event_timing,medium,"FUTURE_EVENT, SYNTHETIC_IN_EVALUATION"
+MIMIC-IV,E04,leak,E04,2.0,full,True,True,provenance,INTERVAL_CROSSING,event_timing,medium,"FUTURE_EVENT, SYNTHETIC_IN_EVALUATION"
+MIMIC-IV,E04,leak,E04,2.1,masked,False,False,,,,,
+MIMIC-IV,E04,leak,E04,2.1,table,False,False,,,,,
+MIMIC-IV,E04,leak,E04,2.1,provenance,True,True,provenance,INTERVAL_CROSSING,event_timing,medium,FUTURE_EVENT
+MIMIC-IV,E04,leak,E04,2.1,full,True,True,provenance,INTERVAL_CROSSING,event_timing,medium,FUTURE_EVENT
+MIMIC-IV,E05,leak,E05,2.0,masked,True,True,data,OUTCOME_ENCODING,single_feature_dominance,critical,
+MIMIC-IV,E05,leak,E05,2.0,table,True,True,data,"HINDSIGHT_VARIABLE, OUTCOME_ENCODING","hindsight_features, single_feature_dominance",critical,OUTCOME_PROXY
+MIMIC-IV,E05,leak,E05,2.0,provenance,True,True,data,"HINDSIGHT_VARIABLE, OUTCOME_ENCODING","hindsight_features, single_feature_dominance",critical,OUTCOME_PROXY
+MIMIC-IV,E05,leak,E05,2.0,full,True,True,data,"HINDSIGHT_VARIABLE, OUTCOME_ENCODING","hindsight_features, single_feature_dominance",critical,OUTCOME_PROXY
+MIMIC-IV,E05,leak,E05,2.1,masked,True,True,data,OUTCOME_ENCODING,single_feature_dominance,critical,
+MIMIC-IV,E05,leak,E05,2.1,table,True,True,data,"HINDSIGHT_VARIABLE, OUTCOME_ENCODING","hindsight_features, single_feature_dominance",critical,OUTCOME_PROXY
+MIMIC-IV,E05,leak,E05,2.1,provenance,True,True,data,"HINDSIGHT_VARIABLE, OUTCOME_ENCODING","hindsight_features, single_feature_dominance",critical,OUTCOME_PROXY
+MIMIC-IV,E05,leak,E05,2.1,full,True,True,data,"HINDSIGHT_VARIABLE, OUTCOME_ENCODING","hindsight_features, single_feature_dominance",critical,OUTCOME_PROXY
+MIMIC-IV,E07,leak,E07,2.0,masked,False,False,,,,,SYNTHETIC_IN_EVALUATION
+MIMIC-IV,E07,leak,E07,2.0,table,False,False,,,,,SYNTHETIC_IN_EVALUATION
+MIMIC-IV,E07,leak,E07,2.0,provenance,True,True,provenance,UNDATED_SOURCE,hindsight_features,critical,SYNTHETIC_IN_EVALUATION
+MIMIC-IV,E07,leak,E07,2.0,full,True,True,provenance,UNDATED_SOURCE,hindsight_features,critical,SYNTHETIC_IN_EVALUATION
+MIMIC-IV,E07,leak,E07,2.1,masked,False,False,,,,,
+MIMIC-IV,E07,leak,E07,2.1,table,False,False,,,,,
+MIMIC-IV,E07,leak,E07,2.1,provenance,True,True,provenance,UNDATED_SOURCE,hindsight_features,critical,
+MIMIC-IV,E07,leak,E07,2.1,full,True,True,provenance,UNDATED_SOURCE,hindsight_features,critical,
+MIMIC-IV,E08,leak,E08,2.0,masked,False,False,,,,,SYNTHETIC_IN_EVALUATION
+MIMIC-IV,E08,leak,E08,2.0,table,True,True,data,OUTCOME_PROXY,outcome_proxies,high,SYNTHETIC_IN_EVALUATION
+MIMIC-IV,E08,leak,E08,2.0,provenance,True,True,data,OUTCOME_PROXY,outcome_proxies,high,"FUTURE_EVENT, SYNTHETIC_IN_EVALUATION"
+MIMIC-IV,E08,leak,E08,2.0,full,True,True,data,OUTCOME_PROXY,outcome_proxies,high,"FUTURE_EVENT, SYNTHETIC_IN_EVALUATION"
+MIMIC-IV,E08,leak,E08,2.1,masked,False,False,,,,,
+MIMIC-IV,E08,leak,E08,2.1,table,True,True,data,OUTCOME_PROXY,outcome_proxies,high,
+MIMIC-IV,E08,leak,E08,2.1,provenance,True,True,data,OUTCOME_PROXY,outcome_proxies,high,FUTURE_EVENT
+MIMIC-IV,E08,leak,E08,2.1,full,True,True,data,OUTCOME_PROXY,outcome_proxies,high,FUTURE_EVENT
+MIMIC-IV,E09b,leak,E09,2.0,masked,False,False,,,,,
+MIMIC-IV,E09b,leak,E09,2.0,table,False,False,,,,,
+MIMIC-IV,E09b,leak,E09,2.0,provenance,True,True,provenance,COHORT_FUTURE_INFORMATION,eligibility_timing,high,
+MIMIC-IV,E09b,leak,E09,2.0,full,True,True,provenance,COHORT_FUTURE_INFORMATION,eligibility_timing,high,
+MIMIC-IV,E09b,leak,E09,2.1,masked,False,False,,,,,
+MIMIC-IV,E09b,leak,E09,2.1,table,False,False,,,,,
+MIMIC-IV,E09b,leak,E09,2.1,provenance,True,True,provenance,COHORT_FUTURE_INFORMATION,eligibility_timing,high,
+MIMIC-IV,E09b,leak,E09,2.1,full,True,True,provenance,COHORT_FUTURE_INFORMATION,eligibility_timing,high,
+MIMIC-IV,E10,leak,E10,2.0,masked,False,False,,,,,SYNTHETIC_IN_EVALUATION
+MIMIC-IV,E10,leak,E10,2.0,table,False,False,,,,,SYNTHETIC_IN_EVALUATION
+MIMIC-IV,E10,leak,E10,2.0,provenance,True,True,provenance,POST_OUTCOME_INSTANCE,outcome_timing,critical,"FUTURE_EVENT, LABEL_ASCERTAINMENT, SYNTHETIC_IN_EVALUATION"
+MIMIC-IV,E10,leak,E10,2.0,full,True,True,provenance,POST_OUTCOME_INSTANCE,outcome_timing,critical,"FUTURE_EVENT, LABEL_ASCERTAINMENT, SYNTHETIC_IN_EVALUATION"
+MIMIC-IV,E10,leak,E10,2.1,masked,False,False,,,,,
+MIMIC-IV,E10,leak,E10,2.1,table,False,False,,,,,
+MIMIC-IV,E10,leak,E10,2.1,provenance,True,True,provenance,POST_OUTCOME_INSTANCE,outcome_timing,critical,"FUTURE_EVENT, LABEL_ASCERTAINMENT"
+MIMIC-IV,E10,leak,E10,2.1,full,True,True,provenance,POST_OUTCOME_INSTANCE,outcome_timing,critical,"FUTURE_EVENT, LABEL_ASCERTAINMENT"
+MIMIC-IV,E11,leak,E11,2.0,masked,False,False,,,,,SYNTHETIC_IN_EVALUATION
+MIMIC-IV,E11,leak,E11,2.0,table,False,False,,,,,SYNTHETIC_IN_EVALUATION
+MIMIC-IV,E11,leak,E11,2.0,provenance,True,True,provenance,PREPROCESSING_FIT,preprocessing_fit,critical,SYNTHETIC_IN_EVALUATION
+MIMIC-IV,E11,leak,E11,2.0,full,True,True,provenance,PREPROCESSING_FIT,preprocessing_fit,critical,SYNTHETIC_IN_EVALUATION
+MIMIC-IV,E11,leak,E11,2.1,masked,False,False,,,,,
+MIMIC-IV,E11,leak,E11,2.1,table,False,False,,,,,
+MIMIC-IV,E11,leak,E11,2.1,provenance,True,True,provenance,PREPROCESSING_FIT,preprocessing_fit,critical,
+MIMIC-IV,E11,leak,E11,2.1,full,True,True,provenance,PREPROCESSING_FIT,preprocessing_fit,critical,
+MIMIC-IV,E12,leak,E12,2.0,masked,False,False,,,,,DUPLICATE_RECORD
+MIMIC-IV,E12,leak,E12,2.0,table,False,False,,,,,DUPLICATE_RECORD
+MIMIC-IV,E12,leak,E12,2.0,provenance,True,True,provenance,PREPROCESSING_FIT,feature_selection,high,DUPLICATE_RECORD
+MIMIC-IV,E12,leak,E12,2.0,full,True,True,provenance,PREPROCESSING_FIT,feature_selection,high,DUPLICATE_RECORD
+MIMIC-IV,E12,leak,E12,2.1,masked,False,False,,,,,DUPLICATE_RECORD
+MIMIC-IV,E12,leak,E12,2.1,table,False,False,,,,,DUPLICATE_RECORD
+MIMIC-IV,E12,leak,E12,2.1,provenance,True,True,provenance,PREPROCESSING_FIT,feature_selection,high,DUPLICATE_RECORD
+MIMIC-IV,E12,leak,E12,2.1,full,True,True,provenance,PREPROCESSING_FIT,feature_selection,high,DUPLICATE_RECORD
+MIMIC-IV,E13,leak,E13,2.0,masked,True,True,data,SYNTHETIC_IN_EVALUATION,synthetic_samples,critical,
+MIMIC-IV,E13,leak,E13,2.0,table,True,True,data,SYNTHETIC_IN_EVALUATION,synthetic_samples,critical,
+MIMIC-IV,E13,leak,E13,2.0,provenance,True,True,data,SYNTHETIC_IN_EVALUATION,synthetic_samples,critical,
+MIMIC-IV,E13,leak,E13,2.0,full,True,True,data,SYNTHETIC_IN_EVALUATION,synthetic_samples,critical,
+MIMIC-IV,E13,leak,E13,2.1,masked,True,True,data,SYNTHETIC_IN_EVALUATION,synthetic_samples,critical,
+MIMIC-IV,E13,leak,E13,2.1,table,True,True,data,SYNTHETIC_IN_EVALUATION,synthetic_samples,critical,
+MIMIC-IV,E13,leak,E13,2.1,provenance,True,True,data,SYNTHETIC_IN_EVALUATION,synthetic_samples,critical,
+MIMIC-IV,E13,leak,E13,2.1,full,True,True,data,SYNTHETIC_IN_EVALUATION,synthetic_samples,critical,
+MIMIC-IV,E14,leak,E14,2.0,masked,False,False,,,,,SYNTHETIC_IN_EVALUATION
+MIMIC-IV,E14,leak,E14,2.0,table,False,False,,,,,SYNTHETIC_IN_EVALUATION
+MIMIC-IV,E14,leak,E14,2.0,provenance,True,True,provenance,EVALUATION_REUSE,threshold_selection,medium,SYNTHETIC_IN_EVALUATION
+MIMIC-IV,E14,leak,E14,2.0,full,True,True,provenance,EVALUATION_REUSE,threshold_selection,medium,SYNTHETIC_IN_EVALUATION
+MIMIC-IV,E14,leak,E14,2.1,masked,False,False,,,,,
+MIMIC-IV,E14,leak,E14,2.1,table,False,False,,,,,
+MIMIC-IV,E14,leak,E14,2.1,provenance,True,True,provenance,EVALUATION_REUSE,threshold_selection,medium,
+MIMIC-IV,E14,leak,E14,2.1,full,True,True,provenance,EVALUATION_REUSE,threshold_selection,medium,
+MIMIC-IV,E15,leak,E15,2.0,masked,False,False,,,,,SYNTHETIC_IN_EVALUATION
+MIMIC-IV,E15,leak,E15,2.0,table,False,False,,,,,SYNTHETIC_IN_EVALUATION
+MIMIC-IV,E15,leak,E15,2.0,provenance,True,True,provenance,EVALUATION_REUSE,model_selection,high,SYNTHETIC_IN_EVALUATION
+MIMIC-IV,E15,leak,E15,2.0,full,True,True,provenance,EVALUATION_REUSE,model_selection,high,SYNTHETIC_IN_EVALUATION
+MIMIC-IV,E15,leak,E15,2.1,masked,False,False,,,,,
+MIMIC-IV,E15,leak,E15,2.1,table,False,False,,,,,
+MIMIC-IV,E15,leak,E15,2.1,provenance,True,True,provenance,EVALUATION_REUSE,model_selection,high,
+MIMIC-IV,E15,leak,E15,2.1,full,True,True,provenance,EVALUATION_REUSE,model_selection,high,
+MIMIC-IV,E16,leak,E16,2.0,masked,True,True,data,SPLIT_ORDER,temporal_order,high,SYNTHETIC_IN_EVALUATION
+MIMIC-IV,E16,leak,E16,2.0,table,True,True,data,SPLIT_ORDER,temporal_order,high,SYNTHETIC_IN_EVALUATION
+MIMIC-IV,E16,leak,E16,2.0,provenance,True,True,data,SPLIT_ORDER,temporal_order,high,SYNTHETIC_IN_EVALUATION
+MIMIC-IV,E16,leak,E16,2.0,full,True,True,data,SPLIT_ORDER,temporal_order,high,SYNTHETIC_IN_EVALUATION
+MIMIC-IV,E16,leak,E16,2.1,masked,True,True,data,SPLIT_ORDER,temporal_order,high,
+MIMIC-IV,E16,leak,E16,2.1,table,True,True,data,SPLIT_ORDER,temporal_order,high,
+MIMIC-IV,E16,leak,E16,2.1,provenance,True,True,data,SPLIT_ORDER,temporal_order,high,
+MIMIC-IV,E16,leak,E16,2.1,full,True,True,data,SPLIT_ORDER,temporal_order,high,
+eICU-CRD,E01,leak,E01,2.0,masked,True,True,data,ENTITY_OVERLAP,entity_overlap,critical,SYNTHETIC_IN_EVALUATION
+eICU-CRD,E01,leak,E01,2.0,table,True,True,data,ENTITY_OVERLAP,entity_overlap,critical,SYNTHETIC_IN_EVALUATION
+eICU-CRD,E01,leak,E01,2.0,provenance,True,True,data,ENTITY_OVERLAP,entity_overlap,critical,"COHORT_OUTCOME_COMPLETENESS, SYNTHETIC_IN_EVALUATION"
+eICU-CRD,E01,leak,E01,2.0,full,True,True,data,ENTITY_OVERLAP,entity_overlap,critical,"COHORT_OUTCOME_COMPLETENESS, SYNTHETIC_IN_EVALUATION"
+eICU-CRD,E01,leak,E01,2.1,masked,True,True,data,ENTITY_OVERLAP,entity_overlap,critical,
+eICU-CRD,E01,leak,E01,2.1,table,True,True,data,ENTITY_OVERLAP,entity_overlap,critical,
+eICU-CRD,E01,leak,E01,2.1,provenance,True,True,data,ENTITY_OVERLAP,entity_overlap,critical,COHORT_OUTCOME_COMPLETENESS
+eICU-CRD,E01,leak,E01,2.1,full,True,True,data,ENTITY_OVERLAP,entity_overlap,critical,COHORT_OUTCOME_COMPLETENESS
+eICU-CRD,E01b,leak,E01,2.0,masked,True,True,data,ENTITY_OVERLAP,entity_overlap,critical,SYNTHETIC_IN_EVALUATION
+eICU-CRD,E01b,leak,E01,2.0,table,True,True,data,ENTITY_OVERLAP,entity_overlap,critical,SYNTHETIC_IN_EVALUATION
+eICU-CRD,E01b,leak,E01,2.0,provenance,True,True,data,ENTITY_OVERLAP,entity_overlap,critical,"COHORT_OUTCOME_COMPLETENESS, SYNTHETIC_IN_EVALUATION"
+eICU-CRD,E01b,leak,E01,2.0,full,True,True,data,ENTITY_OVERLAP,entity_overlap,critical,"COHORT_OUTCOME_COMPLETENESS, SYNTHETIC_IN_EVALUATION"
+eICU-CRD,E01b,leak,E01,2.1,masked,True,True,data,ENTITY_OVERLAP,entity_overlap,critical,
+eICU-CRD,E01b,leak,E01,2.1,table,True,True,data,ENTITY_OVERLAP,entity_overlap,critical,
+eICU-CRD,E01b,leak,E01,2.1,provenance,True,True,data,ENTITY_OVERLAP,entity_overlap,critical,COHORT_OUTCOME_COMPLETENESS
+eICU-CRD,E01b,leak,E01,2.1,full,True,True,data,ENTITY_OVERLAP,entity_overlap,critical,COHORT_OUTCOME_COMPLETENESS
+eICU-CRD,E02,leak,E02,2.0,masked,False,False,,,,,SYNTHETIC_IN_EVALUATION
+eICU-CRD,E02,leak,E02,2.0,table,False,False,,,,,SYNTHETIC_IN_EVALUATION
+eICU-CRD,E02,leak,E02,2.0,provenance,True,True,provenance,FUTURE_EVENT,"event_timing, truncation_invariance",critical,"AVAILABILITY_LAG, COHORT_OUTCOME_COMPLETENESS, SYNTHETIC_IN_EVALUATION"
+eICU-CRD,E02,leak,E02,2.0,full,True,True,provenance,FUTURE_EVENT,"event_timing, truncation_invariance",critical,"AVAILABILITY_LAG, COHORT_OUTCOME_COMPLETENESS, SYNTHETIC_IN_EVALUATION"
+eICU-CRD,E02,leak,E02,2.1,masked,False,False,,,,,
+eICU-CRD,E02,leak,E02,2.1,table,False,False,,,,,
+eICU-CRD,E02,leak,E02,2.1,provenance,True,True,provenance,FUTURE_EVENT,"event_timing, truncation_invariance",critical,"AVAILABILITY_LAG, COHORT_OUTCOME_COMPLETENESS"
+eICU-CRD,E02,leak,E02,2.1,full,True,True,provenance,FUTURE_EVENT,"event_timing, truncation_invariance",critical,"AVAILABILITY_LAG, COHORT_OUTCOME_COMPLETENESS"
+eICU-CRD,E02c,leak,E02,2.0,masked,False,False,,,,,SYNTHETIC_IN_EVALUATION
+eICU-CRD,E02c,leak,E02,2.0,table,False,False,,,,,SYNTHETIC_IN_EVALUATION
+eICU-CRD,E02c,leak,E02,2.0,provenance,True,True,provenance,FUTURE_EVENT,"event_timing, truncation_invariance",critical,"AVAILABILITY_LAG, COHORT_OUTCOME_COMPLETENESS, SYNTHETIC_IN_EVALUATION"
+eICU-CRD,E02c,leak,E02,2.0,full,True,True,provenance,FUTURE_EVENT,"event_timing, truncation_invariance",critical,"AVAILABILITY_LAG, COHORT_OUTCOME_COMPLETENESS, SYNTHETIC_IN_EVALUATION"
+eICU-CRD,E02c,leak,E02,2.1,masked,False,False,,,,,
+eICU-CRD,E02c,leak,E02,2.1,table,False,False,,,,,
+eICU-CRD,E02c,leak,E02,2.1,provenance,True,True,provenance,FUTURE_EVENT,"event_timing, truncation_invariance",critical,"AVAILABILITY_LAG, COHORT_OUTCOME_COMPLETENESS"
+eICU-CRD,E02c,leak,E02,2.1,full,True,True,provenance,FUTURE_EVENT,"event_timing, truncation_invariance",critical,"AVAILABILITY_LAG, COHORT_OUTCOME_COMPLETENESS"
+eICU-CRD,E03,leak,E03,2.0,masked,False,False,,,,,SYNTHETIC_IN_EVALUATION
+eICU-CRD,E03,leak,E03,2.0,table,False,False,,,,,SYNTHETIC_IN_EVALUATION
+eICU-CRD,E03,leak,E03,2.0,provenance,True,True,provenance,AVAILABILITY_LAG,event_timing,high,"COHORT_OUTCOME_COMPLETENESS, FUTURE_EVENT, SYNTHETIC_IN_EVALUATION"
+eICU-CRD,E03,leak,E03,2.0,full,True,True,provenance,AVAILABILITY_LAG,event_timing,high,"COHORT_OUTCOME_COMPLETENESS, FUTURE_EVENT, SYNTHETIC_IN_EVALUATION"
+eICU-CRD,E03,leak,E03,2.1,masked,False,False,,,,,
+eICU-CRD,E03,leak,E03,2.1,table,False,False,,,,,
+eICU-CRD,E03,leak,E03,2.1,provenance,True,True,provenance,AVAILABILITY_LAG,event_timing,high,"COHORT_OUTCOME_COMPLETENESS, FUTURE_EVENT"
+eICU-CRD,E03,leak,E03,2.1,full,True,True,provenance,AVAILABILITY_LAG,event_timing,high,"COHORT_OUTCOME_COMPLETENESS, FUTURE_EVENT"
+eICU-CRD,E05,leak,E05,2.0,masked,True,True,data,OUTCOME_ENCODING,single_feature_dominance,critical,SYNTHETIC_IN_EVALUATION
+eICU-CRD,E05,leak,E05,2.0,table,True,True,data,"HINDSIGHT_VARIABLE, OUTCOME_ENCODING","hindsight_features, single_feature_dominance",critical,SYNTHETIC_IN_EVALUATION
+eICU-CRD,E05,leak,E05,2.0,provenance,True,True,data,"HINDSIGHT_VARIABLE, OUTCOME_ENCODING","hindsight_features, single_feature_dominance",critical,"COHORT_OUTCOME_COMPLETENESS, SYNTHETIC_IN_EVALUATION"
+eICU-CRD,E05,leak,E05,2.0,full,True,True,data,"HINDSIGHT_VARIABLE, OUTCOME_ENCODING","hindsight_features, single_feature_dominance",critical,"COHORT_OUTCOME_COMPLETENESS, SYNTHETIC_IN_EVALUATION"
+eICU-CRD,E05,leak,E05,2.1,masked,True,True,data,OUTCOME_ENCODING,single_feature_dominance,critical,
+eICU-CRD,E05,leak,E05,2.1,table,True,True,data,"HINDSIGHT_VARIABLE, OUTCOME_ENCODING","hindsight_features, single_feature_dominance",critical,
+eICU-CRD,E05,leak,E05,2.1,provenance,True,True,data,"HINDSIGHT_VARIABLE, OUTCOME_ENCODING","hindsight_features, single_feature_dominance",critical,COHORT_OUTCOME_COMPLETENESS
+eICU-CRD,E05,leak,E05,2.1,full,True,True,data,"HINDSIGHT_VARIABLE, OUTCOME_ENCODING","hindsight_features, single_feature_dominance",critical,COHORT_OUTCOME_COMPLETENESS
+eICU-CRD,E06,leak,E06,2.0,masked,False,False,,,,,"SINGLE_FEATURE_DOMINANCE, SYNTHETIC_IN_EVALUATION"
+eICU-CRD,E06,leak,E06,2.0,table,True,True,data,OUTCOME_ENCODING,hindsight_features,critical,"SINGLE_FEATURE_DOMINANCE, SYNTHETIC_IN_EVALUATION"
+eICU-CRD,E06,leak,E06,2.0,provenance,True,True,provenance,OUTCOME_ENCODING,hindsight_features,critical,"COHORT_OUTCOME_COMPLETENESS, SINGLE_FEATURE_DOMINANCE, SYNTHETIC_IN_EVALUATION"
+eICU-CRD,E06,leak,E06,2.0,full,True,True,provenance,OUTCOME_ENCODING,hindsight_features,critical,"COHORT_OUTCOME_COMPLETENESS, SINGLE_FEATURE_DOMINANCE, SYNTHETIC_IN_EVALUATION"
+eICU-CRD,E06,leak,E06,2.1,masked,False,False,,,,,SINGLE_FEATURE_DOMINANCE
+eICU-CRD,E06,leak,E06,2.1,table,True,True,data,OUTCOME_ENCODING,hindsight_features,critical,SINGLE_FEATURE_DOMINANCE
+eICU-CRD,E06,leak,E06,2.1,provenance,True,True,provenance,OUTCOME_ENCODING,hindsight_features,critical,"COHORT_OUTCOME_COMPLETENESS, SINGLE_FEATURE_DOMINANCE"
+eICU-CRD,E06,leak,E06,2.1,full,True,True,provenance,OUTCOME_ENCODING,hindsight_features,critical,"COHORT_OUTCOME_COMPLETENESS, SINGLE_FEATURE_DOMINANCE"
+eICU-CRD,E07,leak,E07,2.0,masked,False,False,,,,,SYNTHETIC_IN_EVALUATION
+eICU-CRD,E07,leak,E07,2.0,table,False,False,,,,,SYNTHETIC_IN_EVALUATION
+eICU-CRD,E07,leak,E07,2.0,provenance,True,True,provenance,FUTURE_EVENT,event_timing,critical,"COHORT_OUTCOME_COMPLETENESS, SYNTHETIC_IN_EVALUATION"
+eICU-CRD,E07,leak,E07,2.0,full,True,True,provenance,FUTURE_EVENT,event_timing,critical,"COHORT_OUTCOME_COMPLETENESS, SYNTHETIC_IN_EVALUATION"
+eICU-CRD,E07,leak,E07,2.1,masked,False,False,,,,,
+eICU-CRD,E07,leak,E07,2.1,table,False,False,,,,,
+eICU-CRD,E07,leak,E07,2.1,provenance,True,True,provenance,FUTURE_EVENT,event_timing,critical,COHORT_OUTCOME_COMPLETENESS
+eICU-CRD,E07,leak,E07,2.1,full,True,True,provenance,FUTURE_EVENT,event_timing,critical,COHORT_OUTCOME_COMPLETENESS
+eICU-CRD,E08,leak,E08,2.0,masked,False,False,,,,,SYNTHETIC_IN_EVALUATION
+eICU-CRD,E08,leak,E08,2.0,table,True,True,data,OUTCOME_PROXY,outcome_proxies,high,SYNTHETIC_IN_EVALUATION
+eICU-CRD,E08,leak,E08,2.0,provenance,True,True,provenance,OUTCOME_PROXY,outcome_proxies,high,"COHORT_OUTCOME_COMPLETENESS, FUTURE_EVENT, SYNTHETIC_IN_EVALUATION"
+eICU-CRD,E08,leak,E08,2.0,full,True,True,provenance,OUTCOME_PROXY,outcome_proxies,high,"COHORT_OUTCOME_COMPLETENESS, FUTURE_EVENT, SYNTHETIC_IN_EVALUATION"
+eICU-CRD,E08,leak,E08,2.1,masked,False,False,,,,,
+eICU-CRD,E08,leak,E08,2.1,table,True,True,data,OUTCOME_PROXY,outcome_proxies,high,
+eICU-CRD,E08,leak,E08,2.1,provenance,True,True,provenance,OUTCOME_PROXY,outcome_proxies,high,"COHORT_OUTCOME_COMPLETENESS, FUTURE_EVENT"
+eICU-CRD,E08,leak,E08,2.1,full,True,True,provenance,OUTCOME_PROXY,outcome_proxies,high,"COHORT_OUTCOME_COMPLETENESS, FUTURE_EVENT"
+eICU-CRD,E09b,leak,E09,2.0,masked,False,False,,,,,
+eICU-CRD,E09b,leak,E09,2.0,table,False,False,,,,,
+eICU-CRD,E09b,leak,E09,2.0,provenance,True,True,provenance,COHORT_FUTURE_INFORMATION,eligibility_timing,high,COHORT_OUTCOME_COMPLETENESS
+eICU-CRD,E09b,leak,E09,2.0,full,True,True,provenance,COHORT_FUTURE_INFORMATION,eligibility_timing,high,COHORT_OUTCOME_COMPLETENESS
+eICU-CRD,E09b,leak,E09,2.1,masked,False,False,,,,,
+eICU-CRD,E09b,leak,E09,2.1,table,False,False,,,,,
+eICU-CRD,E09b,leak,E09,2.1,provenance,True,True,provenance,COHORT_FUTURE_INFORMATION,eligibility_timing,high,COHORT_OUTCOME_COMPLETENESS
+eICU-CRD,E09b,leak,E09,2.1,full,True,True,provenance,COHORT_FUTURE_INFORMATION,eligibility_timing,high,COHORT_OUTCOME_COMPLETENESS
+eICU-CRD,E09,leak,E09,2.0,masked,False,False,,,,,
+eICU-CRD,E09,leak,E09,2.0,table,True,True,data,FIRST_DAY_SUMMARY,hindsight_features,high,
+eICU-CRD,E09,leak,E09,2.0,provenance,True,True,provenance,"COHORT_FUTURE_INFORMATION, FIRST_DAY_SUMMARY","eligibility_timing, hindsight_features",high,COHORT_OUTCOME_COMPLETENESS
+eICU-CRD,E09,leak,E09,2.0,full,True,True,provenance,"COHORT_FUTURE_INFORMATION, FIRST_DAY_SUMMARY","eligibility_timing, hindsight_features",high,COHORT_OUTCOME_COMPLETENESS
+eICU-CRD,E09,leak,E09,2.1,masked,False,False,,,,,
+eICU-CRD,E09,leak,E09,2.1,table,True,True,data,FIRST_DAY_SUMMARY,hindsight_features,high,
+eICU-CRD,E09,leak,E09,2.1,provenance,True,True,provenance,"COHORT_FUTURE_INFORMATION, FIRST_DAY_SUMMARY","eligibility_timing, hindsight_features",high,COHORT_OUTCOME_COMPLETENESS
+eICU-CRD,E09,leak,E09,2.1,full,True,True,provenance,"COHORT_FUTURE_INFORMATION, FIRST_DAY_SUMMARY","eligibility_timing, hindsight_features",high,COHORT_OUTCOME_COMPLETENESS
+eICU-CRD,E10,leak,E10,2.0,masked,False,False,,,,,
+eICU-CRD,E10,leak,E10,2.0,table,False,False,,,,,
+eICU-CRD,E10,leak,E10,2.0,provenance,True,True,provenance,POST_OUTCOME_INSTANCE,outcome_timing,critical,"FUTURE_EVENT, LABEL_ASCERTAINMENT"
+eICU-CRD,E10,leak,E10,2.0,full,True,True,provenance,POST_OUTCOME_INSTANCE,outcome_timing,critical,"FUTURE_EVENT, LABEL_ASCERTAINMENT"
+eICU-CRD,E10,leak,E10,2.1,masked,False,False,,,,,
+eICU-CRD,E10,leak,E10,2.1,table,False,False,,,,,
+eICU-CRD,E10,leak,E10,2.1,provenance,True,True,provenance,POST_OUTCOME_INSTANCE,outcome_timing,critical,"FUTURE_EVENT, LABEL_ASCERTAINMENT"
+eICU-CRD,E10,leak,E10,2.1,full,True,True,provenance,POST_OUTCOME_INSTANCE,outcome_timing,critical,"FUTURE_EVENT, LABEL_ASCERTAINMENT"
+eICU-CRD,E11,leak,E11,2.0,masked,False,False,,,,,SYNTHETIC_IN_EVALUATION
+eICU-CRD,E11,leak,E11,2.0,table,False,False,,,,,SYNTHETIC_IN_EVALUATION
+eICU-CRD,E11,leak,E11,2.0,provenance,True,True,provenance,PREPROCESSING_FIT,preprocessing_fit,critical,"COHORT_OUTCOME_COMPLETENESS, SYNTHETIC_IN_EVALUATION"
+eICU-CRD,E11,leak,E11,2.0,full,True,True,provenance,PREPROCESSING_FIT,preprocessing_fit,critical,"COHORT_OUTCOME_COMPLETENESS, SYNTHETIC_IN_EVALUATION"
+eICU-CRD,E11,leak,E11,2.1,masked,False,False,,,,,
+eICU-CRD,E11,leak,E11,2.1,table,False,False,,,,,
+eICU-CRD,E11,leak,E11,2.1,provenance,True,True,provenance,PREPROCESSING_FIT,preprocessing_fit,critical,COHORT_OUTCOME_COMPLETENESS
+eICU-CRD,E11,leak,E11,2.1,full,True,True,provenance,PREPROCESSING_FIT,preprocessing_fit,critical,COHORT_OUTCOME_COMPLETENESS
+eICU-CRD,E12,leak,E12,2.0,masked,False,False,,,,,
+eICU-CRD,E12,leak,E12,2.0,table,False,False,,,,,
+eICU-CRD,E12,leak,E12,2.0,provenance,True,True,provenance,PREPROCESSING_FIT,feature_selection,high,COHORT_OUTCOME_COMPLETENESS
+eICU-CRD,E12,leak,E12,2.0,full,True,True,provenance,PREPROCESSING_FIT,feature_selection,high,COHORT_OUTCOME_COMPLETENESS
+eICU-CRD,E12,leak,E12,2.1,masked,False,False,,,,,
+eICU-CRD,E12,leak,E12,2.1,table,False,False,,,,,
+eICU-CRD,E12,leak,E12,2.1,provenance,True,True,provenance,PREPROCESSING_FIT,feature_selection,high,COHORT_OUTCOME_COMPLETENESS
+eICU-CRD,E12,leak,E12,2.1,full,True,True,provenance,PREPROCESSING_FIT,feature_selection,high,COHORT_OUTCOME_COMPLETENESS
+eICU-CRD,E13,leak,E13,2.0,masked,True,True,data,SYNTHETIC_IN_EVALUATION,synthetic_samples,critical,
+eICU-CRD,E13,leak,E13,2.0,table,True,True,data,SYNTHETIC_IN_EVALUATION,synthetic_samples,critical,
+eICU-CRD,E13,leak,E13,2.0,provenance,True,True,data,SYNTHETIC_IN_EVALUATION,synthetic_samples,critical,
+eICU-CRD,E13,leak,E13,2.0,full,True,True,data,SYNTHETIC_IN_EVALUATION,synthetic_samples,critical,
+eICU-CRD,E13,leak,E13,2.1,masked,True,True,data,SYNTHETIC_IN_EVALUATION,synthetic_samples,critical,
+eICU-CRD,E13,leak,E13,2.1,table,True,True,data,SYNTHETIC_IN_EVALUATION,synthetic_samples,critical,
+eICU-CRD,E13,leak,E13,2.1,provenance,True,True,data,SYNTHETIC_IN_EVALUATION,synthetic_samples,critical,
+eICU-CRD,E13,leak,E13,2.1,full,True,True,data,SYNTHETIC_IN_EVALUATION,synthetic_samples,critical,
+eICU-CRD,E14,leak,E14,2.0,masked,False,False,,,,,SYNTHETIC_IN_EVALUATION
+eICU-CRD,E14,leak,E14,2.0,table,False,False,,,,,SYNTHETIC_IN_EVALUATION
+eICU-CRD,E14,leak,E14,2.0,provenance,True,True,provenance,EVALUATION_REUSE,threshold_selection,medium,"COHORT_OUTCOME_COMPLETENESS, SYNTHETIC_IN_EVALUATION"
+eICU-CRD,E14,leak,E14,2.0,full,True,True,provenance,EVALUATION_REUSE,threshold_selection,medium,"COHORT_OUTCOME_COMPLETENESS, SYNTHETIC_IN_EVALUATION"
+eICU-CRD,E14,leak,E14,2.1,masked,False,False,,,,,
+eICU-CRD,E14,leak,E14,2.1,table,False,False,,,,,
+eICU-CRD,E14,leak,E14,2.1,provenance,True,True,provenance,EVALUATION_REUSE,threshold_selection,medium,COHORT_OUTCOME_COMPLETENESS
+eICU-CRD,E14,leak,E14,2.1,full,True,True,provenance,EVALUATION_REUSE,threshold_selection,medium,COHORT_OUTCOME_COMPLETENESS
+eICU-CRD,E17,leak,E17,2.0,masked,True,True,data,SITE_OVERLAP,site_overlap,critical,SYNTHETIC_IN_EVALUATION
+eICU-CRD,E17,leak,E17,2.0,table,True,True,data,SITE_OVERLAP,site_overlap,critical,SYNTHETIC_IN_EVALUATION
+eICU-CRD,E17,leak,E17,2.0,provenance,True,True,data,SITE_OVERLAP,site_overlap,critical,"COHORT_OUTCOME_COMPLETENESS, SYNTHETIC_IN_EVALUATION"
+eICU-CRD,E17,leak,E17,2.0,full,True,True,data,SITE_OVERLAP,site_overlap,critical,"COHORT_OUTCOME_COMPLETENESS, SYNTHETIC_IN_EVALUATION"
+eICU-CRD,E17,leak,E17,2.1,masked,True,True,data,SITE_OVERLAP,site_overlap,critical,
+eICU-CRD,E17,leak,E17,2.1,table,True,True,data,SITE_OVERLAP,site_overlap,critical,
+eICU-CRD,E17,leak,E17,2.1,provenance,True,True,data,SITE_OVERLAP,site_overlap,critical,COHORT_OUTCOME_COMPLETENESS
+eICU-CRD,E17,leak,E17,2.1,full,True,True,data,SITE_OVERLAP,site_overlap,critical,COHORT_OUTCOME_COMPLETENESS

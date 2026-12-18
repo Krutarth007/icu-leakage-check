@@ -1,0 +1,5 @@
+database,model,test AUROC,mortality,"alerts per 1,000 for 80% sensitivity, observed",binormal,relative difference
+MIMIC-IV,logistic regression,0.867949,0.110347,291.445,293.209,0.00605063
+MIMIC-IV,gradient boosting,0.885928,0.110347,256.81,260.998,0.0163104
+eICU-CRD,logistic regression,0.839671,0.0925919,336.113,334.292,-0.00541739
+eICU-CRD,gradient boosting,0.8653,0.0925919,291.142,287.923,-0.0110588

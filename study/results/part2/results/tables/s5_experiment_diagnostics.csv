@@ -1,0 +1,19 @@
+database,task,model,max_abs_diff_vs_part1,E01_moved_stays,E12_features_differing,E13_synthetic_rows,E15_validation_choice,E15_test_choice,E15_validation_choice_is_reference,E10_prevalent_stays,E17_site_test_stays_dropped_for_patient_overlap
+mimic-iv,mortality,logistic,0,3077,1,44772,"{""C"": 0.01}","{""C"": 10.0}",True,,
+mimic-iv,mortality,hgb,0,3077,1,44772,"{""learning_rate"": 0.05, ""max_leaf_nodes"": 15}","{""learning_rate"": 0.05, ""max_leaf_nodes"": 63}",True,,
+mimic-iv,long_stay,logistic,0,3077,1,24452,"{""C"": 0.01}","{""C"": 0.001}",True,,
+mimic-iv,long_stay,hgb,0,3077,1,24452,"{""learning_rate"": 0.05, ""max_leaf_nodes"": 63}","{""learning_rate"": 0.05, ""max_leaf_nodes"": 63}",True,,
+mimic-iv,aki,logistic,0,1560,3,28656,"{""C"": 0.1}","{""C"": 1.0}",True,14856,
+mimic-iv,aki,hgb,0,1560,3,28656,"{""learning_rate"": 0.05, ""max_leaf_nodes"": 15}","{""learning_rate"": 0.05, ""max_leaf_nodes"": 15}",True,14856,
+mimic-iv,aki_complete,logistic,0,,,,,,,14856,
+mimic-iv,aki_complete,hgb,0,,,,,,,14856,
+eicu,mortality,logistic,0,5237,1,105594,"{""C"": 0.1}","{""C"": 10.0}",True,,941
+eicu,mortality,hgb,0,5237,1,105594,"{""learning_rate"": 0.05, ""max_leaf_nodes"": 63}","{""learning_rate"": 0.05, ""max_leaf_nodes"": 63}",True,,941
+eicu,long_stay,logistic,0,5301,1,63558,"{""C"": 0.01}","{""C"": 0.1}",True,,969
+eicu,long_stay,hgb,0,5301,1,63558,"{""learning_rate"": 0.05, ""max_leaf_nodes"": 63}","{""learning_rate"": 0.05, ""max_leaf_nodes"": 63}",True,,969
+eicu,aki,logistic,0,3572,1,83766,"{""C"": 1.0}","{""C"": 1.0}",True,19876,611
+eicu,aki,hgb,0,3572,1,83766,"{""learning_rate"": 0.05, ""max_leaf_nodes"": 63}","{""learning_rate"": 0.05, ""max_leaf_nodes"": 15}",True,19876,611
+eicu,aki_complete,logistic,0,,,,,,,19876,
+eicu,aki_complete,hgb,0,,,,,,,19876,
+eicu,aki_complete_hospital,logistic,,,,,,,,19876,
+eicu,aki_complete_hospital,hgb,,,,,,,,19876,

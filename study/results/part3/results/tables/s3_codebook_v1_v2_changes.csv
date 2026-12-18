@@ -1,0 +1,16 @@
+I06 version 1,risk,unclear,safe,not_mentioned,na,indicator,I07 version 1,I09 version 1
+risk,0,0,0,4,0,I06,,
+unclear,0,0,0,0,0,I06,,
+safe,0,0,0,0,0,I06,,
+not_mentioned,0,0,0,292,0,I06,,
+na,0,0,0,0,497,I06,,
+,20,228,8,0,0,I07,risk,
+,0,1,2,0,0,I07,unclear,
+,0,1,10,0,0,I07,safe,
+,16,1,43,463,0,I07,not_mentioned,
+,0,0,0,0,0,I07,na,
+,40,0,0,0,0,I09,,risk
+,1,124,0,0,0,I09,,unclear
+,0,0,0,0,0,I09,,safe
+,0,0,0,273,0,I09,,not_mentioned
+,0,0,0,0,355,I09,,na

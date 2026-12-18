@@ -1,0 +1,17 @@
+rule set,database,mode,tested_cases,detected,detected_without_declarations,from_table,from_provenance,from_declaration_only
+2.0,MIMIC-IV,masked,17,5,5,5,0,0
+2.0,MIMIC-IV,table,17,6,6,6,0,0
+2.0,MIMIC-IV,provenance,17,17,17,6,11,0
+2.0,MIMIC-IV,full,17,17,17,6,11,0
+2.0,eICU-CRD,masked,17,5,5,5,0,0
+2.0,eICU-CRD,table,17,8,8,8,0,0
+2.0,eICU-CRD,provenance,17,17,17,5,12,0
+2.0,eICU-CRD,full,17,17,17,5,12,0
+2.1,MIMIC-IV,masked,17,5,5,5,0,0
+2.1,MIMIC-IV,table,17,6,6,6,0,0
+2.1,MIMIC-IV,provenance,17,17,17,6,11,0
+2.1,MIMIC-IV,full,17,17,17,6,11,0
+2.1,eICU-CRD,masked,17,5,5,5,0,0
+2.1,eICU-CRD,table,17,8,8,8,0,0
+2.1,eICU-CRD,provenance,17,17,17,5,12,0
+2.1,eICU-CRD,full,17,17,17,5,12,0

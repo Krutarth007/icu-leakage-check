@@ -1,0 +1,305 @@
+{
+  "part": 2,
+  "revision": "R1",
+  "previous_chain_sha256": "ac01a9f3689dcda97c2df2253e2653010bb202c70ffb4e361f98792e9460f1d8",
+  "previous_data_chain_sha256": "d72b8206c8fbf0dc0ce2afe342f64f894342fa09fcec2f43042c748a42c69c78",
+  "environment": {
+    "run_started_utc": "2026-12-17T06:18:08Z",
+    "python": "3.11.5",
+    "platform": "Windows-10-10.0.26300-SP0",
+    "icu_leakage_check": "2.1.0",
+    "pandas": "3.0.6",
+    "numpy": "2.4.6",
+    "scikit_learn": "1.9.1",
+    "duckdb": "1.5.6",
+    "matplotlib": "3.11.2",
+    "cpu_count": 14
+  },
+  "dependency_lock": [
+    "asttokens==3.0.2",
+    "backports.tarfile==1.2.0",
+    "build==1.6.1",
+    "certifi==2026.7.22",
+    "charset-normalizer==3.5.2",
+    "cloudpickle==3.1.2",
+    "colorama==0.4.6",
+    "comm==0.2.3",
+    "contourpy==1.3.3",
+    "cycler==0.12.1",
+    "debugpy==1.8.22",
+    "docutils==0.23",
+    "duckdb==1.5.6",
+    "executing==2.3.0",
+    "fonttools==4.67.0",
+    "icu-leakage-check==2.1.0",
+    "id==1.6.1",
+    "idna==3.20",
+    "imbalanced-learn==0.14.2",
+    "importlib_metadata==9.0.1",
+    "iniconfig==2.3.1",
+    "ipykernel==7.4.0",
+    "ipython==9.17.1",
+    "ipython_pygments_lexers==1.1.1",
+    "jaraco.classes==3.4.0",
+    "jaraco.context==6.1.2",
+    "jaraco.functools==4.6.0",
+    "jedi==0.20.1",
+    "joblib==1.6.0",
+    "jupyter_client==8.10.0",
+    "jupyter_core==5.9.1",
+    "keyring==25.7.0",
+    "kiwisolver==1.5.1",
+    "markdown-it-py==4.2.0",
+    "matplotlib-inline==0.2.2",
+    "matplotlib==3.11.2",
+    "mdurl==0.1.2",
+    "more-itertools==11.2.1",
+    "narwhals==2.27.1",
+    "nest-asyncio2==1.7.4",
+    "nh3==0.3.7",
+    "numpy==2.4.6",
+    "packaging==26.3",
+    "pandas==3.0.6",
+    "parso==0.8.7",
+    "pillow==12.3.0",
+    "pip==26.2.1",
+    "platformdirs==4.13.0",
+    "pluggy==1.6.0",
+    "prompt_toolkit==3.0.53",
+    "psutil==7.2.2",
+    "pure_eval==0.2.4",
+    "pyarrow==26.0.0",
+    "Pygments==2.21.0",
+    "pyparsing==3.3.3",
+    "pyproject_hooks==1.3.3",
+    "pytest==9.1.1",
+    "python-dateutil==2.9.0.post0",
+    "pywin32-ctypes==0.2.3",
+    "PyYAML==6.0.5",
+    "pyzmq==27.2.0",
+    "readme_renderer==46.0",
+    "requests-toolbelt==1.0.0",
+    "requests==2.34.2",
+    "rfc3986==2.0.0",
+    "rich==15.0.0",
+    "scikit-learn==1.9.1",
+    "scipy==1.17.1",
+    "setuptools==65.5.0",
+    "six==1.17.0",
+    "sklearn-compat==0.1.6",
+    "stack-data==0.6.3",
+    "threadpoolctl==3.7.0",
+    "tornado==6.5.10",
+    "traitlets==5.16.1",
+    "twine==7.0.0",
+    "typing_extensions==4.16.0",
+    "tzdata==2026.5",
+    "urllib3==2.8.0",
+    "wcwidth==0.9.2",
+    "zipp==4.1.1"
+  ],
+  "configuration": {
+    "MAX_STAYS": null,
+    "N_BOOT": 500,
+    "AUDIT_SAMPLE_STAYS": 20000,
+    "TOP_K_FEATURES": 30,
+    "SMOTE_K": 5,
+    "SEED": 20261015,
+    "RULESETS": {
+      "2.0": "0870835e2dc986b9b726156e694ffea21d99e68fca365f12b2e9e271f3dcd6e2",
+      "2.1": "a7e2c03d0d1dbcf64761d26a68207e67dbd7b0442f1f29b9f923f48ad4b125eb"
+    },
+    "part1_chain_sha256": "ac01a9f3689dcda97c2df2253e2653010bb202c70ffb4e361f98792e9460f1d8",
+    "part1_data_chain_sha256": "d72b8206c8fbf0dc0ce2afe342f64f894342fa09fcec2f43042c748a42c69c78",
+    "NOTEBOOK_VERSION": "part2-r1.2"
+  },
+  "chain_sha256": "af071c1fda94547b2361ff93b7196007ecb0f09ee56f52e04a44ee4981832d74",
+  "runtime_minutes": 40.5,
+  "files": [
+    {
+      "file": "results/figures/fig_s6_detection_matrix.pdf",
+      "bytes": 30337,
+      "sha256": "eafd7e99947c89a79936ac5e2c345ad6f465c14351577a4dcbbca130673ab0ed"
+    },
+    {
+      "file": "results/figures/fig_s6_detection_matrix.png",
+      "bytes": 353992,
+      "sha256": "130b63c63df469f5b95755d9f588c15bdd7e7c572a1bf48bdf16c311cecfb616"
+    },
+    {
+      "file": "results/figures/fig_s7_forest_aki_auroc.pdf",
+      "bytes": 32274,
+      "sha256": "9f7a4c8f0681fd470dda4be372e9aa478eca9bb391251586bea09ac416e40a39"
+    },
+    {
+      "file": "results/figures/fig_s7_forest_aki_auroc.png",
+      "bytes": 356338,
+      "sha256": "935df7e4c07cd57a78d9e8a66a900ab3e7d77bfdfdedb9d01858802e69e3246e"
+    },
+    {
+      "file": "results/figures/fig_s7_forest_long_stay_auroc.pdf",
+      "bytes": 31202,
+      "sha256": "7162e7ddfc56059686dd60195a1c4331f9bea6a33120e7ed5b0b9b6023f94793"
+    },
+    {
+      "file": "results/figures/fig_s7_forest_long_stay_auroc.png",
+      "bytes": 334910,
+      "sha256": "fa9d33102b21f8394d1e0b280419f748c5789a22f0c9a2f961f2c1d067b0a4ca"
+    },
+    {
+      "file": "results/figures/fig_s7_forest_mortality_auroc.pdf",
+      "bytes": 31421,
+      "sha256": "05a10ec77eef78573f5cad27ddbe3583c2872e3e1648be61292819d71a1e1828"
+    },
+    {
+      "file": "results/figures/fig_s7_forest_mortality_auroc.png",
+      "bytes": 336344,
+      "sha256": "2d6c3fbf5aba9963dd86f75eb39234344d6a2059178d84af7cf370bbceb6002b"
+    },
+    {
+      "file": "results/figures/fig_s7_inflation_heatmap.pdf",
+      "bytes": 36513,
+      "sha256": "aaf48763e377d7fb613671221392b058a275bf2e6b2cab04774010c330c506b6"
+    },
+    {
+      "file": "results/figures/fig_s7_inflation_heatmap.png",
+      "bytes": 494394,
+      "sha256": "a13390da92f8cc9be766e8c0781d3a1e621b54425d975b0915a84db6c7f5e150"
+    },
+    {
+      "file": "results/key_numbers_part2.json",
+      "bytes": 5616,
+      "sha256": "e7c77e7bcc4d9f6654e737659d64bfb85f4370dc76c2dd593ca9a56b8a2e9e5a"
+    },
+    {
+      "file": "results/runtime/s6_audit_seconds.csv",
+      "bytes": 12013,
+      "sha256": "bf15fd95a767268190b232b315b9e41bf90a5f74783091920e2f1db9f3a7b468"
+    },
+    {
+      "file": "results/tables/s3_execution_order.csv",
+      "bytes": 12385,
+      "sha256": "fa5d2f0542c59a3768998bc3fd6866311834f81a753214b967623d9fdfd95a33"
+    },
+    {
+      "file": "results/tables/s4_block_predictors_and_source_fields.csv",
+      "bytes": 7819,
+      "sha256": "bf177fe81c3dc9d5573c3b1d5977c400c289d878617c2f0695f3ff26bf2099a2"
+    },
+    {
+      "file": "results/tables/s4_eicu_aki_followup_sensitivity.csv",
+      "bytes": 246,
+      "sha256": "9588facb6425ed4bf7e388a910c55bae4b82d2aee9bc80ec95202edd633a6747"
+    },
+    {
+      "file": "results/tables/s4_split_linkage.csv",
+      "bytes": 373,
+      "sha256": "e7a9b2204b8c534179ab95dd77fa466da481aa10d12670af52dcab2debe068ff"
+    },
+    {
+      "file": "results/tables/s5_experiment_diagnostics.csv",
+      "bytes": 1894,
+      "sha256": "2ec6b9860055ba0d8b39e3de30afabef61a3c72e6b00479fcf3a32644c730904"
+    },
+    {
+      "file": "results/tables/s5_inflation_all.csv",
+      "bytes": 274885,
+      "sha256": "9908af3ed3494edea2421c59fa1980657cf31891848522a359c5cfd94afdad3d"
+    },
+    {
+      "file": "results/tables/s5_threshold_effects.csv",
+      "bytes": 8609,
+      "sha256": "85be06795e56b49092997fcab55cb85f519f21de11605e579cfbab4917f15568"
+    },
+    {
+      "file": "results/tables/s6_detection_by_case.csv",
+      "bytes": 28710,
+      "sha256": "7ae2b3f898069954611740abbf5b307d691a60c2a68a75b0892c00e6e9ea6e4f"
+    },
+    {
+      "file": "results/tables/s6_detection_coverage.csv",
+      "bytes": 79875,
+      "sha256": "381271eec06ce3d944a5ffc9fb2f4bcb802c967378442098e140e12a00e44662"
+    },
+    {
+      "file": "results/tables/s6_detection_summary.csv",
+      "bytes": 697,
+      "sha256": "afbb63006f0a0dba861f92f2e65edf200a868f24907a866680fd297f70a56824"
+    },
+    {
+      "file": "results/tables/s6_name_dependent_detections.csv",
+      "bytes": 168,
+      "sha256": "9d12f2a053df0127570ceea470a6a606df73f1b4368dd334a5472ea446754d5b"
+    },
+    {
+      "file": "results/tables/s6_negative_control_findings.csv",
+      "bytes": 21556,
+      "sha256": "4c81a626f9ddb10e930498b7db764f3c34801a4754218aa499816517cfd7bc2e"
+    },
+    {
+      "file": "results/tables/s6_negative_controls_adjudicated.csv",
+      "bytes": 5842,
+      "sha256": "d64bdbb35d749c6b615dbc83593fcec939eb80f1367c3ce0271bc62b952f0239"
+    },
+    {
+      "file": "results/tables/s6_rule20_synthetic_evidence.csv",
+      "bytes": 1842,
+      "sha256": "d5544dd38e1d4cca5e2e1274d4691f01db1c072132603ab263e8246e338e4dc6"
+    },
+    {
+      "file": "results/tables/s7_aki_endpoint_sensitivity.csv",
+      "bytes": 2058,
+      "sha256": "2581b6ae9b257cd422752cdbfe4fa6275f08ca87990fc601929a8542026f143a"
+    },
+    {
+      "file": "results/tables/s7_apache_fields.csv",
+      "bytes": 724,
+      "sha256": "cfac24f9316f47535e58b9531b1dc74a6d87a3a169937c259a77182bc0d68087"
+    },
+    {
+      "file": "results/tables/s7_as_reported_comparisons.csv",
+      "bytes": 1548,
+      "sha256": "900aaba480fa3bec917475c035f5062cf29f477c2731196041e52afd64b26f1e"
+    },
+    {
+      "file": "results/tables/s7_availability_rule_sensitivity.csv",
+      "bytes": 1772,
+      "sha256": "36f7d4049d718c2d46bd1c3af68e2e8ca089e9fd28cdf1fbb35229d43d8f9157"
+    },
+    {
+      "file": "results/tables/s7_diagnoses_care_limitation_by_timing.csv",
+      "bytes": 1731,
+      "sha256": "2e57f8f75e01ea10158948ab58299e14b3c65b75135a38816f7bc80d46300731"
+    },
+    {
+      "file": "results/tables/s7_inflation_aki.csv",
+      "bytes": 20513,
+      "sha256": "d799940b624e8f4cb73aa7b3f8b4dc87c3710ae4388e874f7d43f4278793dc04"
+    },
+    {
+      "file": "results/tables/s7_inflation_long_stay.csv",
+      "bytes": 18653,
+      "sha256": "598e43025e7d65a6a3699468f21822fc8db50daf8fb63e4561a34dae7ce694de"
+    },
+    {
+      "file": "results/tables/s7_inflation_mortality.csv",
+      "bytes": 18567,
+      "sha256": "5c863b49a0f3c932bc4c907263a6da50ff3da5f1c7b84f0d961c00a00087111a"
+    },
+    {
+      "file": "results/tables/s7_lookahead_decomposition.csv",
+      "bytes": 2503,
+      "sha256": "7ce70b76b26c2b7147b9ef019eb9bb2b1dea416222ebbe2932c217eff6a52d3e"
+    },
+    {
+      "file": "results/tables/s7_threshold_on_test.csv",
+      "bytes": 1759,
+      "sha256": "67be6ea937970ad4c89dd655d0e5b47f41a101f303d0800c42e4e20e43eb0af1"
+    },
+    {
+      "file": "results/tables/s8_reviewer_map.csv",
+      "bytes": 2443,
+      "sha256": "deb3b239b3845bb76633f8dccc275c6971c95ffcb9a04411408b028710219ae9"
+    }
+  ]
+}

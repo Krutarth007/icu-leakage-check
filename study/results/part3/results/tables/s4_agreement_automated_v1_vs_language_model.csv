@@ -1,0 +1,20 @@
+comparison,item,name,kind,n,tp,fn,tn,fp,sensitivity,sens 95% CI,specificity,spec 95% CI,kappa
+"automated rules (version 1) vs language-model coding, random sample",I01,Split allows the same patient in training and test,practice,100,1,7,62,30,0.125,0.01 to 0.45,0.673913,0.57 to 0.76,-0.0869565
+"automated rules (version 1) vs language-model coding, random sample",I02,Features summarised over the whole stay,practice,100,0,28,72,0,0,0.00 to 0.09,1,0.97 to 1.00,0
+"automated rules (version 1) vs language-model coding, random sample",I03,Result availability time not handled,safeguard,100,100,0,0,0,1,0.98 to 1.00,,,
+"automated rules (version 1) vs language-model coding, random sample",I04,Running infusions or ventilation not truncated at the prediction time,safeguard,61,22,0,0,39,1,0.89 to 1.00,0,0.00 to 0.06,0
+"automated rules (version 1) vs language-model coding, random sample",I05,Length of stay or discharge information used as a predictor,practice,99,5,6,78,10,0.454545,0.20 to 0.73,0.886364,0.81 to 0.94,0.294118
+"automated rules (version 1) vs language-model coding, random sample",I06,Observed-outcome or discharge-status field used as a predictor (eICU-CRD),practice,33,0,0,32,1,,,0.969697,0.87 to 1.00,0
+"automated rules (version 1) vs language-model coding, random sample",I07,Diagnosis codes not available at the prediction time,practice,100,27,25,47,1,0.519231,0.39 to 0.65,0.979167,0.91 to 1.00,0.488994
+"automated rules (version 1) vs language-model coding, random sample",I08,Code status or care limitation used as a predictor,practice,100,0,0,100,0,,,1,0.98 to 1.00,
+"automated rules (version 1) vs language-model coding, random sample",I09,First-day severity scores or APACHE predicted mortality in an earlier prediction,practice,51,0,2,47,2,0,0.00 to 0.67,0.959184,0.88 to 0.99,-0.0408163
+"automated rules (version 1) vs language-model coding, random sample",I10,Patients with the outcome at the prediction time not excluded,safeguard,38,15,0,2,21,1,0.85 to 1.00,0.0869565,0.02 to 0.25,0.0699301
+"automated rules (version 1) vs language-model coding, random sample",I11,Imputation or scaling fitted on all data,practice,100,0,23,75,2,0,0.00 to 0.10,0.974026,0.92 to 0.99,-0.038206
+"automated rules (version 1) vs language-model coding, random sample",I12,Feature selection on all data,practice,100,0,26,73,1,0,0.00 to 0.09,0.986486,0.94 to 1.00,-0.0196375
+"automated rules (version 1) vs language-model coding, random sample",I13,Resampling before the split,practice,100,0,6,94,0,0,0.00 to 0.33,1,0.97 to 1.00,0
+"automated rules (version 1) vs language-model coding, random sample",I14,Threshold chosen on the test set,practice,100,4,8,85,3,0.333333,0.12 to 0.61,0.965909,0.91 to 0.99,0.364896
+"automated rules (version 1) vs language-model coding, random sample",I15,Hyperparameters or final model chosen on the test set,practice,100,0,31,69,0,0,0.00 to 0.08,1,0.96 to 1.00,0
+"automated rules (version 1) vs language-model coding, random sample",I16,Temporal validation on shifted MIMIC-IV dates,practice,86,0,0,85,1,,,0.988372,0.95 to 1.00,0
+"automated rules (version 1) vs language-model coding, random sample",I17,Overlapping data presented as external validation,custom,51,4,4,41,2,0.5,0.20 to 0.80,0.953488,0.86 to 0.99,0.504854
+"automated rules (version 1) vs language-model coding, random sample",all practice items,,,1220,41,166,960,53,0.198068,0.15 to 0.26,0.94768,0.93 to 0.96,0.186181
+"automated rules (version 1) vs language-model coding, random sample",all reporting-safeguard items,,,199,137,0,2,60,1,0.98 to 1.00,0.0322581,0.01 to 0.10,0.0438821

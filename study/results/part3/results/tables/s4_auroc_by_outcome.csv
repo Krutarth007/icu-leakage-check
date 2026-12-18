@@ -1,0 +1,5 @@
+outcome,studies,with,without,median with,median without,difference
+aki,79,16,63,0.8705,0.82,0.0505
+mortality,351,84,267,0.8305,0.818,0.0125
+other,148,38,110,0.8075,0.849,-0.0415
+sepsis,61,15,46,0.804,0.834,-0.03

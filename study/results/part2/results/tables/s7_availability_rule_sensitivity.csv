@@ -1,0 +1,13 @@
+database,task,model,P_registry_clock,P_recorded_only,P_assumed_lag
+MIMIC-IV,aki,gradient boosting,-0.002 (-0.005 to +0.000),-0.003 (-0.006 to -0.001),identical by construction (every value has a recorded time)
+MIMIC-IV,aki,logistic regression,+0.001 (-0.001 to +0.003),+0.000 (-0.003 to +0.003),identical by construction (every value has a recorded time)
+MIMIC-IV,long_stay,gradient boosting,-0.003 (-0.006 to -0.000),-0.013 (-0.017 to -0.009),identical by construction (every value has a recorded time)
+MIMIC-IV,long_stay,logistic regression,-0.005 (-0.007 to -0.002),-0.011 (-0.015 to -0.007),identical by construction (every value has a recorded time)
+MIMIC-IV,mortality,gradient boosting,+0.001 (-0.001 to +0.002),-0.001 (-0.004 to +0.000),identical by construction (every value has a recorded time)
+MIMIC-IV,mortality,logistic regression,+0.000 (-0.001 to +0.001),-0.002 (-0.004 to +0.001),identical by construction (every value has a recorded time)
+eICU-CRD,aki,gradient boosting,identical by construction (no override clock),-0.008 (-0.015 to -0.001),+0.004 (-0.001 to +0.009)
+eICU-CRD,aki,logistic regression,identical by construction (no override clock),-0.016 (-0.021 to -0.010),-0.000 (-0.003 to +0.003)
+eICU-CRD,long_stay,gradient boosting,identical by construction (no override clock),-0.021 (-0.025 to -0.018),+0.001 (-0.001 to +0.002)
+eICU-CRD,long_stay,logistic regression,identical by construction (no override clock),-0.015 (-0.018 to -0.011),-0.000 (-0.001 to +0.001)
+eICU-CRD,mortality,gradient boosting,identical by construction (no override clock),-0.022 (-0.027 to -0.017),+0.001 (-0.001 to +0.003)
+eICU-CRD,mortality,logistic regression,identical by construction (no override clock),-0.024 (-0.028 to -0.019),-0.000 (-0.001 to +0.001)

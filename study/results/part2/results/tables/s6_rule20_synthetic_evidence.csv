@@ -1,0 +1,11 @@
+database,case,flagged split,2.0: tested-class rows on a segment,2.0: tested-class fractional in integer columns,2.0: continuous columns tested,2.1: status,2.1: tested-class rows on a segment,2.1: reference-class rows on a segment,2.1: tied summary columns counted once,adjudication
+MIMIC-IV,E00,valid,0.6622,0.0045,2,pass,,,1,"rule set 2.0 segment-test false finding (no synthetic rows exist; not flagged under 2.1; Part 1, Section 11.3)"
+MIMIC-IV,E07n,valid,0.6622,0.0045,2,pass,,,1,"rule set 2.0 segment-test false finding (no synthetic rows exist; not flagged under 2.1; Part 1, Section 11.3)"
+MIMIC-IV,E08b,valid,0.6622,0.0045,2,pass,,,1,"rule set 2.0 segment-test false finding (no synthetic rows exist; not flagged under 2.1; Part 1, Section 11.3)"
+MIMIC-IV,E00a,valid,0.16,0.0074,2,pass,0,0,3,"rule set 2.0 segment-test false finding (no synthetic rows exist; not flagged under 2.1; Part 1, Section 11.3)"
+MIMIC-IV,E16n,valid,0.65,0.002,2,pass,,,1,"rule set 2.0 segment-test false finding (no synthetic rows exist; not flagged under 2.1; Part 1, Section 11.3)"
+eICU-CRD,E00,valid,0.1118,0,2,pass,,,1,"rule set 2.0 segment-test false finding (no synthetic rows exist; not flagged under 2.1; Part 1, Section 11.3)"
+eICU-CRD,E06p,valid,0.1118,0,2,pass,,,1,"rule set 2.0 segment-test false finding (no synthetic rows exist; not flagged under 2.1; Part 1, Section 11.3)"
+eICU-CRD,E07n,valid,0.1118,0,2,pass,,,1,"rule set 2.0 segment-test false finding (no synthetic rows exist; not flagged under 2.1; Part 1, Section 11.3)"
+eICU-CRD,E08b,valid,0.1118,0,2,pass,,,1,"rule set 2.0 segment-test false finding (no synthetic rows exist; not flagged under 2.1; Part 1, Section 11.3)"
+eICU-CRD,E17n,test,0.1467,0,2,pass,,,1,"rule set 2.0 segment-test false finding (no synthetic rows exist; not flagged under 2.1; Part 1, Section 11.3)"
