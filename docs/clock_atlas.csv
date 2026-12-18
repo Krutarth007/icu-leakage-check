@@ -1,0 +1,139 @@
+dataset,table,timing,clinical_time,availability_time,end_time,hindsight_or_outcome,availability_note
+mimic-iv,admissions,static,admittime,start of record; hindsight columns at discharge,,"deathtime, hospital_expire_flag, dischtime, discharge_location, edouttime","discharge_location includes DIED and HOSPICE, so it encodes the outcome."
+mimic-iv,patients,static,none,start of record; hindsight columns at discharge,,dod,dod includes out-of-hospital deaths up to one year after the last discharge.
+mimic-iv,transfers,timed,intime,none recorded (clinical time assumed),outtime,,Rows with eventtype 'discharge' are only known at discharge.
+mimic-iv,labevents,timed,charttime,storetime,,,charttime is close to specimen collection; storetime is when the result was stored. Preliminary and corrected results are not distinguished.
+mimic-iv,microbiologyevents,timed,charttime (else chartdate),storetime (else storedate),,,Organism and susceptibility results are stored hours to days after the specimen time.
+mimic-iv,diagnoses_icd,untimed,none,none (finalised at or after discharge),,seq_num,Assigned after discharge for billing; available for the same admission only after it ends. Codes of earlier admissions are legitimate predictors.
+mimic-iv,procedures_icd,date_only,chartdate,end of the recorded day,,seq_num,Coded after discharge; chartdate has day resolution only.
+mimic-iv,drgcodes,untimed,none,none (finalised at or after discharge),,"drg_type, drg_code, description, drg_severity, drg_mortality",Assigned after discharge; drg_mortality is a risk-of-mortality grade.
+mimic-iv,hcpcsevents,date_only,chartdate,end of the recorded day,,,Coded for billing; day resolution only.
+mimic-iv,prescriptions,timed,starttime,none recorded (clinical time assumed),stoptime,,No separate entry time; the pharmacy table holds entertime for the same orders.
+mimic-iv,pharmacy,timed,starttime,entertime,stoptime,status,status reflects the final state of the order.
+mimic-iv,emar,timed,charttime,storetime,,,"eMAR was implemented during 2011 to 2013, so it is missing for earlier admissions."
+mimic-iv,emar_detail,linked,none,parent table,,,
+mimic-iv,poe,timed,ordertime,none recorded (clinical time assumed),,"order_status, discontinued_by_poe_id",order_status and discontinued_by_poe_id reflect what happened after the order.
+mimic-iv,poe_detail,linked,none,parent table,,,Contains code status orders; see find_proxy_items().
+mimic-iv,omr,date_only,chartdate,end of the recorded day,,,"Mostly outpatient; day resolution only, so same-day values may postdate the prediction."
+mimic-iv,services,timed,transfertime,none recorded (clinical time assumed),,,
+mimic-iv,icustays,static,intime,start of record; hindsight columns at discharge,,"outtime, los, last_careunit",los and outtime are only known when the patient leaves the unit.
+mimic-iv,chartevents,timed,charttime,storetime,,,storetime is when staff entered or validated the value; device values may be validated in batches. Contains code status items; see find_proxy_items().
+mimic-iv,datetimeevents,timed,charttime,storetime,,,
+mimic-iv,inputevents,timed,starttime,storetime,endtime,statusdescription,"storetime is written when the record is saved, which for running infusions and procedures is often when they are completed; starttime is when the rate or state became known at the bedside. Pass available_time='starttime' to events_from_table to model a rate or state known at its start, and report that choice."
+mimic-iv,ingredientevents,timed,starttime,storetime,endtime,statusdescription,"storetime is written when the record is saved, which for running infusions and procedures is often when they are completed; starttime is when the rate or state became known at the bedside. Pass available_time='starttime' to events_from_table to model a rate or state known at its start, and report that choice."
+mimic-iv,outputevents,timed,charttime,storetime,,,
+mimic-iv,procedureevents,timed,starttime,storetime,endtime,statusdescription,"storetime is written when the record is saved, which for running infusions and procedures is often when they are completed; starttime is when the rate or state became known at the bedside. Pass available_time='starttime' to events_from_table to model a rate or state known at its start, and report that choice."
+mimic-iv,discharge,timed,charttime,storetime,,text,Written at the end of the admission and summarising all of it; for the same admission the text is hindsight whatever the prediction time.
+mimic-iv,radiology,timed,charttime,storetime,,,charttime is close to the examination; the report is available at storetime.
+eicu,patient,static,hospitaladmitoffset,start of record; hindsight columns at discharge,,"hospitaldischargestatus, unitdischargestatus, hospitaldischargeoffset, hospitaldischargelocation, hospitaldischargetime24, unitdischargeoffset, unitdischargelocation, unitdischargetime24, dischargeweight","Discharge fields are known only at discharge; discharge status encodes death. Excluding stays with a missing hospitaldischargestatus restricts the cohort on outcome completeness, which is not known at the prediction time."
+eicu,hospital,static,none,start of record; hindsight columns at discharge,,,
+eicu,vitalPeriodic,timed,observationoffset,none recorded (clinical time assumed),,,
+eicu,vitalAperiodic,timed,observationoffset,none recorded (clinical time assumed),,,
+eicu,lab,timed,labresultoffset,labresultrevisedoffset,,,"labresultoffset is when the specimen was drawn; labresultrevisedoffset is when the value was entered (for a revised value, when the latest revision was entered). Both are populated for virtually every row. For revised values the entry time is that of the latest revision, so the original value may have been available earlier."
+eicu,customLab,timed,labotheroffset,none recorded (clinical time assumed),,,
+eicu,microLab,timed,culturetakenoffset,none recorded (clinical time assumed),,"organism, antibiotic, sensitivitylevel",Only the culture time is recorded; organisms are reported later at an unrecorded time.
+eicu,medication,timed,drugstartoffset,drugorderoffset,drugstopoffset,drugordercancelled,
+eicu,infusionDrug,timed,infusionoffset,none recorded (clinical time assumed),,,
+eicu,intakeOutput,timed,intakeoutputoffset,intakeoutputentryoffset,,,
+eicu,nurseCharting,timed,nursingchartoffset,nursingchartentryoffset,,,
+eicu,nurseAssessment,timed,nurseassessoffset,nurseassessentryoffset,,,
+eicu,nurseCare,timed,nursecareoffset,nursecareentryoffset,,,
+eicu,respiratoryCharting,timed,respchartoffset,respchartentryoffset,,,
+eicu,respiratoryCare,timed,respcarestatusoffset,none recorded (clinical time assumed),ventendoffset,,ventstartoffset and ventendoffset describe ventilation episodes that may extend past the prediction time.
+eicu,physicalExam,timed,physicalexamoffset,none recorded (clinical time assumed),,,
+eicu,pastHistory,timed,pasthistoryoffset,pasthistoryenteredoffset,,,
+eicu,admissionDx,timed,admitdxenteredoffset,none recorded (clinical time assumed),,,
+eicu,diagnosis,timed,diagnosisoffset,none recorded (clinical time assumed),,activeupondischarge,"diagnosisoffset is the entry time, so diagnoses entered at or before the prediction time are legitimate current-admission predictors; those entered later are not. activeupondischarge is only known at discharge."
+eicu,treatment,timed,treatmentoffset,none recorded (clinical time assumed),,activeupondischarge,
+eicu,admissionDrug,timed,drugoffset,drugenteredoffset,,,
+eicu,allergy,timed,allergyoffset,allergyenteredoffset,,,
+eicu,note,timed,noteoffset,noteenteredoffset,,,
+eicu,carePlanGeneral,timed,cplitemoffset,none recorded (clinical time assumed),,activeupondischarge,The 'Care Limitation' group records do-not-resuscitate and comfort-care decisions.
+eicu,carePlanEOL,timed,cpleolsaveoffset (else cpleoldiscussionoffset),none recorded (clinical time assumed),,activeupondischarge,Any record in this table documents an end-of-life discussion.
+eicu,carePlanGoal,timed,cplgoaloffset,none recorded (clinical time assumed),,"activeupondischarge, cplgoalstatus",
+eicu,carePlanCareProvider,timed,careprovidersaveoffset,none recorded (clinical time assumed),,activeupondischarge,
+eicu,carePlanInfectiousDisease,timed,cplinfectdiseaseoffset,none recorded (clinical time assumed),,"activeupondischarge, responsetotherapy",
+eicu,apacheApsVar,first_day,first-day window,end of window (minute 1440); outcome columns never,,,Values summarise the first day and are complete only 24 hours after unit admission.
+eicu,apachePredVar,first_day,first-day window,end of window (minute 1440); outcome columns never,,"diedinhospital, dischargelocation",diedinhospital is the hospital mortality outcome stored alongside the predictors.
+eicu,apachePatientResult,first_day,first-day window,end of window (minute 1440); outcome columns never,,"actualicumortality, actualhospitalmortality, actualiculos, actualhospitallos, unabridgedunitlos, unabridgedhosplos, actualventdays, unabridgedactualventdays",Scores and predicted* values summarise the first 24 hours of the unit stay and are available from minute 1440; actual* and unabridged* columns are observed outcomes and are never available at prediction time.
+mimic-iii,patients,static,none,start of record; hindsight columns at discharge,,"dod, dod_hosp, dod_ssn, expire_flag",dod_ssn includes deaths recorded in the social security death index after discharge.
+mimic-iii,admissions,static,admittime,start of record; hindsight columns at discharge,,"deathtime, hospital_expire_flag, dischtime, discharge_location, edouttime","discharge_location includes DEAD/EXPIRED and hospice, so it encodes the outcome."
+mimic-iii,icustays,static,intime,start of record; hindsight columns at discharge,,"outtime, los, last_careunit, last_wardid",
+mimic-iii,callout,timed,createtime,createtime,,"callout_outcome, outcometime, discharge_wardid",A call-out signals planned ICU discharge; its outcome fields are known later.
+mimic-iii,chartevents,timed,charttime,storetime,,,storetime is when staff entered or validated the value.
+mimic-iii,datetimeevents,timed,charttime,storetime,,,
+mimic-iii,inputevents_cv,timed,charttime,storetime,,,CareVue amounts are charted at the end of the period they cover.
+mimic-iii,inputevents_mv,timed,starttime,storetime,endtime,statusdescription,amount covers the interval to endtime; storetime may be written when the record is completed.
+mimic-iii,outputevents,timed,charttime,storetime,,,
+mimic-iii,procedureevents_mv,timed,starttime,storetime,endtime,statusdescription,
+mimic-iii,labevents,timed,charttime,none recorded (clinical time assumed),,,"charttime is the specimen time; no result time is recorded, so availability is assumed equal to charttime and cannot be verified."
+mimic-iii,microbiologyevents,timed,charttime (else chartdate),none recorded (clinical time assumed),,"org_name, ab_name, interpretation",Only the specimen time is recorded; organisms and susceptibilities are reported days later.
+mimic-iii,noteevents,timed,charttime (else chartdate),storetime,,,Discharge summaries have only chartdate and summarise the whole admission.
+mimic-iii,diagnoses_icd,untimed,none,none (finalised at or after discharge),,seq_num,Assigned after discharge; codes of earlier admissions are legitimate predictors.
+mimic-iii,procedures_icd,untimed,none,none (finalised at or after discharge),,seq_num,
+mimic-iii,drgcodes,untimed,none,none (finalised at or after discharge),,"drg_type, drg_code, description, drg_severity, drg_mortality",
+mimic-iii,cptevents,date_only,chartdate,end of the recorded day,,,chartdate is often missing; billing events are coded after the service.
+mimic-iii,prescriptions,date_only,startdate,end of the recorded day,enddate,,
+mimic-iii,services,timed,transfertime,none recorded (clinical time assumed),,,
+mimic-iii,transfers,timed,intime,none recorded (clinical time assumed),outtime,los,
+mimic-iv-ed,edstays,static,intime,start of record; hindsight columns at discharge,,"outtime, disposition, hadm_id","disposition (for example ADMITTED, HOME or EXPIRED) and the presence of hadm_id are known at ED discharge."
+mimic-iv-ed,triage,static,none,start of record; hindsight columns at discharge,,,
+mimic-iv-ed,vitalsign,timed,charttime,none recorded (clinical time assumed),,,
+mimic-iv-ed,medrecon,timed,charttime,none recorded (clinical time assumed),,,
+mimic-iv-ed,pyxis,timed,charttime,none recorded (clinical time assumed),,,
+mimic-iv-ed,diagnosis,untimed,none,none (finalised at or after discharge),,"seq_num, icd_title",Assigned at ED discharge.
+amsterdamumcdb,admissions,static,admittedat,start of record; hindsight columns at discharge,,"dateofdeath, dischargedat, lengthofstay, destination",destination 'Overleden' (died) encodes the outcome; lengthofstay is in hours.
+amsterdamumcdb,numericitems,timed,measuredat,registeredat,,,"registeredat is when the result was stored; for automatic laboratory results it equals measuredat. updatedat records the last edit, which can be after the prediction time."
+amsterdamumcdb,listitems,timed,measuredat,registeredat,,,
+amsterdamumcdb,freetextitems,timed,measuredat,registeredat,,,
+amsterdamumcdb,drugitems,timed,start,none recorded (clinical time assumed),stop,,No separate entry time; administered amounts cover the interval from start to stop and must be prorated at the prediction time.
+amsterdamumcdb,procedureorderitems,timed,registeredat,registeredat,,,
+amsterdamumcdb,processitems,timed,start,none recorded (clinical time assumed),stop,duration,"duration covers the whole process, including time after the prediction time."
+hirid,general_table,static,admissiontime,start of record; hindsight columns at discharge,,discharge_status,
+hirid,observation_tables,timed,datetime,entertime,,,entertime is when the value was entered; laboratory values can be entered hours after datetime.
+hirid,pharma_records,timed,givenat,enteredentryat,,"cumulativedose, cumulfluidamount_calc",cumulative columns accumulate over the infusion and include later administrations.
+hirid,merged_stage,timed,datetime,none recorded (clinical time assumed),,,"One time per row; entry times of the raw data are lost, so availability is assumed."
+hirid,imputed_stage,timed,datetime,none recorded (clinical time assumed),,,Imputation can carry values forward or backward; backward filling uses future values.
+sicdb,cases,static,none,start of record; hindsight columns at discharge,,"offsetofdeath, dischargestate, timeofstay, hospitaldischargetype, hospitaldischargeday, hospitalstaydays, dischargeunit, hoursofcrrt, icd10main, icd10maintext, interventionstext","TimeOfStay, discharge type, day and unit, HoursOfCRRT and the coded main diagnosis are known only at or after discharge. DischargeState is the ICU discharge status and encodes death."
+sicdb,laboratory,timed,offset,none recorded (clinical time assumed),,,Only one time is recorded; result availability cannot be verified.
+sicdb,medication,timed,offset,none recorded (clinical time assumed),offsetdrugend,,Boluses (IsSingleDose = 1) have OffsetDrugEnd set 60 seconds after Offset.
+sicdb,data_float_h,timed,offset,clinical time + 60 min (fixed delay),,,"An hourly aggregate is complete only at the end of its hour, so availability is set 60 minutes after Offset."
+sicdb,data_range,timed,offset,none recorded (clinical time assumed),offsetend,,
+sicdb,data_ref,untimed,none,none (finalised at or after discharge),,,No time is recorded; treat as known only at the end of the case unless documented otherwise.
+sicdb,unitlog,timed,offset,none recorded (clinical time assumed),,,
+zigong,dtBaseline,static,none,start of record; hindsight columns at discharge,,"icu_discharge_time, discharge_date_time",ICU and hospital discharge times are offsets known only at discharge.
+zigong,dtNursingChart,timed,charttime,none recorded (clinical time assumed),,,"One time per row; entry time is not recorded, so availability is assumed."
+zigong,dtLab,timed,report_time,none recorded (clinical time assumed),,,Confirm with schema-check whether the time column is the report or the sampling time.
+zigong,dtDrugs,timed,drug_time,none recorded (clinical time assumed),,,"The time is the prescription time, not the administration time. If the local copy has no INP_NO, pass entity_column='patient_id' and map events to admissions by time."
+zigong,dtICD,untimed,none,none (finalised at or after discharge),,status_discharge,Diagnoses are discharge diagnoses; Status_Discharge records death.
+zigong,dtTransfer,timed,starttime,none recorded (clinical time assumed),stoptime,,
+zigong,dtOutCome,static,none,start of record; hindsight columns at discharge,,"death_date, follow_date",Death_Date is hours from admission for in-hospital deaths and a date for later deaths.
+omop,person,static,none,start of record; hindsight columns at discharge,,,
+omop,observation_period,static,observation_period_start_date,start of record; hindsight columns at discharge,,observation_period_end_date,Requiring follow-up to the end of the period selects patients by their future.
+omop,visit_occurrence,static,visit_start_datetime,start of record; hindsight columns at discharge,,"visit_end_date, visit_end_datetime, discharged_to_concept_id, discharged_to_source_value",
+omop,visit_detail,static,visit_detail_start_datetime,start of record; hindsight columns at discharge,,"visit_detail_end_date, visit_detail_end_datetime, discharged_to_concept_id",
+omop,condition_occurrence,timed,condition_start_datetime (else condition_start_date),none recorded (clinical time assumed),condition_end_datetime,"condition_end_date, condition_end_datetime, stop_reason","The start date is a clinical or assigned date, not an entry time. Billing-derived rows (see condition_type_concept_id) are often dated to the visit start but coded after discharge."
+omop,drug_exposure,timed,drug_exposure_start_datetime (else drug_exposure_start_date),none recorded (clinical time assumed),drug_exposure_end_datetime,"verbatim_end_date, stop_reason",
+omop,procedure_occurrence,timed,procedure_datetime (else procedure_date),none recorded (clinical time assumed),procedure_end_datetime,,Billing-derived procedures may be coded after discharge; check procedure_type_concept_id.
+omop,device_exposure,timed,device_exposure_start_datetime (else device_exposure_start_date),none recorded (clinical time assumed),device_exposure_end_datetime,,
+omop,measurement,timed,measurement_datetime (else measurement_date),none recorded (clinical time assumed),,,No result time is recorded; availability is assumed equal to the measurement time.
+omop,observation,timed,observation_datetime (else observation_date),none recorded (clinical time assumed),,,
+omop,note,timed,note_datetime (else note_date),none recorded (clinical time assumed),,,Discharge summaries are dated near discharge and summarise the stay.
+omop,specimen,timed,specimen_datetime (else specimen_date),none recorded (clinical time assumed),,,
+omop,death,static,none,start of record; hindsight columns at discharge,,"death_date, death_datetime, death_type_concept_id, cause_concept_id, cause_source_value, cause_source_concept_id",
+omop,condition_era,timed,condition_era_start_date,none recorded (clinical time assumed),,"condition_era_end_date, condition_occurrence_count",Eras are derived from the whole record; end dates and counts include later events.
+omop,drug_era,timed,drug_era_start_date,none recorded (clinical time assumed),,"drug_era_end_date, drug_exposure_count, gap_days",Eras are derived from the whole record; end dates and counts include later events.
+omop,cost,untimed,none,none (finalised at or after discharge),,,Costs and paid amounts are settled after the encounter.
+meds,data,timed,time,none recorded (clinical time assumed),,,One time per event; whether it is the clinical or storage time depends on the ETL.
+meds,labels,static,prediction_time,start of record; hindsight columns at discharge,,"boolean_value, integer_value, float_value, categorical_value",
+meds,subject_splits,static,none,start of record; hindsight columns at discharge,,,
+fhir,patient,static,none,start of record; hindsight columns at discharge,,"deceased, deceased_time",
+fhir,encounter,static,start_time,start of record; hindsight columns at discharge,,"end_time, discharge_disposition, length_minutes",
+fhir,observation,timed,effective_time,issued,effective_end,,"issued is the time the result was made available to providers, usually after verification."
+fhir,diagnosticreport,timed,effective_time,issued,,,
+fhir,condition,timed,onset_time,recorded_time,,abatement_time,recordedDate is when the condition was recorded; encounter diagnoses without it are usually finalised at discharge.
+fhir,medicationadministration,timed,effective_time,none recorded (clinical time assumed),effective_end,,
+fhir,medicationrequest,timed,authored_time,authored_time,,,
+fhir,procedure,timed,performed_time,none recorded (clinical time assumed),performed_end,,
+fhir,claim,timed,billable_start,created,,,Claims are created after the service; their diagnoses are billing codes.
+fhir,explanationofbenefit,timed,billable_start,created,,,Adjudicated after the claim; diagnoses are billing codes.

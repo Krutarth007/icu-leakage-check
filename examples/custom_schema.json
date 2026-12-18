@@ -1,0 +1,43 @@
+{
+  "name": "hospital-ehr-example",
+  "title": "Example hospital EHR extract",
+  "version": "example",
+  "verification": "documented",
+  "time_kind": "datetime",
+  "date_shift": "none",
+  "patient_id": "person_id",
+  "encounter_id": "visit_id",
+  "stay_id": null,
+  "site_id": "hospital_id",
+  "calendar_columns": ["admit_year"],
+  "notes": "A small illustrative registry: laboratory results have a collection and a result time, billing diagnoses are coded after discharge, and the visits table holds discharge-time fields.",
+  "tables": [
+    {
+      "name": "visits",
+      "timing": "static",
+      "entity_column": "visit_id",
+      "event_time": "admit_at",
+      "hindsight_columns": ["discharge_at", "discharge_disposition", "length_of_stay_days"],
+      "outcome_columns": ["died_in_hospital"],
+      "description": "One row per hospital visit."
+    },
+    {
+      "name": "labs",
+      "timing": "timed",
+      "entity_column": "visit_id",
+      "event_time": "collected_at",
+      "available_time": "resulted_at",
+      "variable_column": "test",
+      "value_column": "value",
+      "aliases": {"resulted_at": ["result_time", "verified_at"]},
+      "description": "Laboratory results: collected_at is when the sample was drawn, resulted_at when the result was filed."
+    },
+    {
+      "name": "billing_dx",
+      "timing": "untimed",
+      "entity_column": "visit_id",
+      "variable_column": "icd10",
+      "description": "Billing diagnoses, coded after discharge and dated to the visit."
+    }
+  ]
+}

@@ -1,0 +1,510 @@
+<!doctype html><html lang='en'><head><meta charset='utf-8'><meta name='viewport' content='width=device-width, initial-scale=1'><title>Leakage audit report</title><style>body{margin:0;background:var(--bg)}
+:root{--bg:#ffffff;--fg:#1d2433;--muted:#5b6475;--line:#e3e6ec;--card:#f7f8fa;
+--fail:#b42318;--failbg:#fde8e7;--warn:#8a5a00;--warnbg:#fff3d6;--pass:#1a7f37;--passbg:#e6f4ea;--skip:#5b6475;--skipbg:#eef0f3;--err:#6d28d9;--errbg:#efe7fd}
+@media (prefers-color-scheme: dark){:root{--bg:#12151b;--fg:#e6e9ef;--muted:#9aa3b2;--line:#2a303b;--card:#1a1f27;
+--fail:#ff8a80;--failbg:#3a1714;--warn:#ffd27a;--warnbg:#3a2c0d;--pass:#7ee2a0;--passbg:#12301d;--skip:#a9b1bf;--skipbg:#232934;--err:#c4b5fd;--errbg:#2a2140}}
+.ilc{font-family:-apple-system,Segoe UI,Roboto,Helvetica,Arial,sans-serif;color:var(--fg);background:var(--bg);line-height:1.45;max-width:1100px;margin:0 auto;padding:16px}
+.ilc h1{font-size:1.5rem;margin:0 0 4px}.ilc h2{font-size:1.15rem;margin:28px 0 8px}
+.ilc .meta{color:var(--muted);font-size:.9rem}
+.ilc .verdict{font-size:1.1rem;font-weight:600;margin:14px 0;padding:10px 14px;border-radius:8px;background:var(--card);border:1px solid var(--line)}
+.ilc .tiles{display:flex;gap:10px;flex-wrap:wrap;margin:10px 0}
+.ilc .tile{flex:1 1 120px;background:var(--card);border:1px solid var(--line);border-radius:8px;padding:10px 12px}
+.ilc .tile b{display:block;font-size:1.4rem}
+.ilc table{border-collapse:collapse;width:100%;font-size:.9rem}
+.ilc th,.ilc td{border-bottom:1px solid var(--line);padding:8px 6px;text-align:left;vertical-align:top}
+.ilc th{color:var(--muted);font-weight:600}
+.ilc .chip{display:inline-block;padding:1px 8px;border-radius:999px;font-size:.78rem;font-weight:600;white-space:nowrap}
+.ilc .fail{color:var(--fail);background:var(--failbg)}.ilc .warn{color:var(--warn);background:var(--warnbg)}
+.ilc .pass{color:var(--pass);background:var(--passbg)}.ilc .skipped{color:var(--skip);background:var(--skipbg)}
+.ilc .error{color:var(--err);background:var(--errbg)}
+.ilc details{margin-top:6px}.ilc summary{cursor:pointer;color:var(--muted)}
+.ilc pre{white-space:pre-wrap;word-break:break-word;background:var(--card);border:1px solid var(--line);border-radius:6px;padding:8px;font-size:.8rem;max-height:320px;overflow:auto}
+.ilc .fix{color:var(--muted);font-size:.85rem;margin-top:4px}
+.ilc .wrap{overflow-x:auto}
+</style></head><body>
+<div class="ilc">
+<h1>Leakage audit report</h1>
+<div class="meta">icu-leakage-check 2.1.0 · rule set 2.1 sha256:a7e2c03d0d1d · 2026-12-16T07:28:25Z · dataset: benchmark-icu
+ · rows: 1724 · features: 24 · label: died · split strategy: random
+ · mode: auto · evidence tier: provenance</div>
+<div class="verdict">Leakage detected</div>
+<div class="tiles">
+ <div class="tile"><span class="chip fail">FAIL</span><b>4</b></div>
+ <div class="tile"><span class="chip warn">WARN</span><b>0</b></div>
+ <div class="tile"><span class="chip pass">PASS</span><b>11</b></div>
+ <div class="tile"><span class="chip skipped">NOT RUN</span><b>5</b></div>
+ <div class="tile"><span class="chip error">ERROR</span><b>0</b></div>
+</div>
+<div class="meta">Tiles count checks. Checks: 15 of 20 ran (4 fail, 0 warn, 11 pass); 5 not run; 0 error.</div>
+<h2>Splits</h2><div class='wrap'><table><tr><th>Split</th><th>Rows</th><th>Prevalence</th></tr><tr><td>train</td><td>1215</td><td>0.0584</td></tr><tr><td>valid</td><td>175</td><td>0.0343</td></tr><tr><td>test</td><td>334</td><td>0.0689</td></tr></table></div>
+<h2>Findings</h2>
+<div class="wrap"><table>
+<tr><th>Status</th><th>Severity</th><th>Basis</th><th>Check</th><th>Finding</th><th>Affected</th></tr>
+<tr><td><span class='chip fail'>FAIL</span></td><td>critical</td><td>provenance</td><td><b>Features use events after the prediction time</b><div class='meta'>event_timing · Information recorded after the prediction time</div></td><td>37,148 events recorded after the prediction time (50.5% of events, 1,706 prediction units), feeding 20 features.<div class='fix'>Fix: Restrict every feature to events at or before the prediction time.</div><details><summary>Evidence</summary><pre>{
+  &quot;events_flagged&quot;: 37148,
+  &quot;events_checked&quot;: 73512,
+  &quot;fraction_of_events&quot;: 0.5053,
+  &quot;entities_affected&quot;: 1706,
+  &quot;events_by_source&quot;: {
+    &quot;creatinine__&quot;: 9332,
+    &quot;potassium__&quot;: 9264,
+    &quot;lactate__&quot;: 9153,
+    &quot;wbc__&quot;: 9096,
+    &quot;norepinephrine__&quot;: 303
+  },
+  &quot;affected_kind&quot;: &quot;feature&quot;,
+  &quot;median_hours_after_prediction&quot;: 18.28
+}</pre></details></td><td>creatinine__last, creatinine__max, creatinine__mean, creatinine__sum, potassium__last, potassium__max, potassium__mean, potassium__sum, lactate__last, lactate__max, lactate__mean, lactate__sum <span class='meta'>(+8 more)</span></td></tr><tr><td><span class='chip fail'>FAIL</span></td><td>critical</td><td>provenance</td><td><b>Features use events after the outcome</b><div class='meta'>event_timing · Information recorded after the prediction time</div></td><td>4 events are recorded at or after the outcome itself.<div class='fix'>Fix: Restrict every feature to events at or before the prediction time.</div><details><summary>Evidence</summary><pre>{
+  &quot;events_flagged&quot;: 4,
+  &quot;events_by_source&quot;: {
+    &quot;norepinephrine__&quot;: 4
+  },
+  &quot;affected_kind&quot;: &quot;feature&quot;
+}</pre></details></td><td>norepinephrine__last, norepinephrine__max, norepinephrine__mean, norepinephrine__sum</td></tr><tr><td><span class='chip fail'>FAIL</span></td><td>critical</td><td>provenance</td><td><b>Features only known in hindsight</b><div class='meta'>hindsight_features · Hindsight variable</div></td><td>1 feature(s) flagged: unit_los_hours<div class='fix'>Fix: Remove the variable or replace it with a version truncated at the prediction time.</div><details><summary>Evidence</summary><pre>{
+  &quot;reasons&quot;: {
+    &quot;unit_los_hours&quot;: &quot;stays.unit_los_min is only known in hindsight&quot;
+  },
+  &quot;affected_kind&quot;: &quot;feature&quot;
+}</pre></details></td><td>unit_los_hours</td></tr><tr><td><span class='chip fail'>FAIL</span></td><td>critical</td><td>provenance</td><td><b>Learned preprocessing fitted on evaluation data</b><div class='meta'>preprocessing_fit · Preprocessing or feature selection fitted on evaluation data</div></td><td>3 learned statistic(s) match all rows, including evaluation rows, rather than the training rows: impute.statistics_, scale.mean_, scale.var_<div class='fix'>Fix: Fit every learned transformation on the training split only, ideally inside a Pipeline.</div><details><summary>Evidence</summary><pre>{
+  &quot;steps&quot;: [
+    {
+      &quot;step&quot;: &quot;impute&quot;,
+      &quot;transformer&quot;: &quot;SimpleImputer&quot;,
+      &quot;attribute&quot;: &quot;statistics_&quot;,
+      &quot;matches&quot;: &quot;all rows&quot;,
+      &quot;distinguishable_columns&quot;: 21
+    },
+    {
+      &quot;step&quot;: &quot;scale&quot;,
+      &quot;transformer&quot;: &quot;StandardScaler&quot;,
+      &quot;attribute&quot;: &quot;mean_&quot;,
+      &quot;matches&quot;: &quot;all rows&quot;,
+      &quot;distinguishable_columns&quot;: 24
+    },
+    {
+      &quot;step&quot;: &quot;scale&quot;,
+      &quot;transformer&quot;: &quot;StandardScaler&quot;,
+      &quot;attribute&quot;: &quot;var_&quot;,
+      &quot;matches&quot;: &quot;all rows&quot;,
+      &quot;distinguishable_columns&quot;: 24
+    }
+  ],
+  &quot;affected_kind&quot;: &quot;step&quot;
+}</pre></details></td><td>impute.statistics_, scale.mean_, scale.var_</td></tr><tr><td><span class='chip fail'>FAIL</span></td><td>high</td><td>data</td><td><b>Patients or encounters shared between splits</b><div class='meta'>entity_overlap · Entity overlap across splits</div></td><td>60 patient identifiers (patient_id) appear in both &#x27;train&#x27; and &#x27;valid&#x27;; 61 rows (34.9%) of &#x27;valid&#x27; are affected.<div class='fix'>Fix: Split at the patient level (or higher) and keep all of a patient&#x27;s records in one split.</div><details><summary>Evidence</summary><pre>{
+  &quot;level&quot;: &quot;patient&quot;,
+  &quot;column&quot;: &quot;patient_id&quot;,
+  &quot;splits&quot;: [
+    &quot;train&quot;,
+    &quot;valid&quot;
+  ],
+  &quot;shared_ids&quot;: 60,
+  &quot;rows_in_valid_affected&quot;: 61,
+  &quot;fraction_of_valid_rows&quot;: 0.3486,
+  &quot;example_ids&quot;: [
+    &quot;P00097&quot;,
+    &quot;P00113&quot;,
+    &quot;P00136&quot;,
+    &quot;P00188&quot;,
+    &quot;P00191&quot;,
+    &quot;P00193&quot;,
+    &quot;P00220&quot;,
+    &quot;P00222&quot;,
+    &quot;P00245&quot;,
+    &quot;P00288&quot;
+  ],
+  &quot;affected_kind&quot;: &quot;id&quot;
+}</pre></details></td><td>P00097, P00113, P00136, P00188, P00191, P00193, P00220, P00222, P00245, P00288</td></tr><tr><td><span class='chip fail'>FAIL</span></td><td>high</td><td>data</td><td><b>Patients or encounters shared between splits</b><div class='meta'>entity_overlap · Entity overlap across splits</div></td><td>125 patient identifiers (patient_id) appear in both &#x27;train&#x27; and &#x27;test&#x27;; 130 rows (38.9%) of &#x27;test&#x27; are affected.<div class='fix'>Fix: Split at the patient level (or higher) and keep all of a patient&#x27;s records in one split.</div><details><summary>Evidence</summary><pre>{
+  &quot;level&quot;: &quot;patient&quot;,
+  &quot;column&quot;: &quot;patient_id&quot;,
+  &quot;splits&quot;: [
+    &quot;train&quot;,
+    &quot;test&quot;
+  ],
+  &quot;shared_ids&quot;: 125,
+  &quot;rows_in_test_affected&quot;: 130,
+  &quot;fraction_of_test_rows&quot;: 0.3892,
+  &quot;example_ids&quot;: [
+    &quot;P00009&quot;,
+    &quot;P00027&quot;,
+    &quot;P00038&quot;,
+    &quot;P00040&quot;,
+    &quot;P00046&quot;,
+    &quot;P00074&quot;,
+    &quot;P00101&quot;,
+    &quot;P00111&quot;,
+    &quot;P00116&quot;,
+    &quot;P00124&quot;
+  ],
+  &quot;affected_kind&quot;: &quot;id&quot;
+}</pre></details></td><td>P00009, P00027, P00038, P00040, P00046, P00074, P00101, P00111, P00116, P00124</td></tr><tr><td><span class='chip fail'>FAIL</span></td><td>high</td><td>data</td><td><b>Patients or encounters shared between splits</b><div class='meta'>entity_overlap · Entity overlap across splits</div></td><td>18 patient identifiers (patient_id) appear in both &#x27;valid&#x27; and &#x27;test&#x27;; 20 rows (6.0%) of &#x27;test&#x27; are affected.<div class='fix'>Fix: Split at the patient level (or higher) and keep all of a patient&#x27;s records in one split.</div><details><summary>Evidence</summary><pre>{
+  &quot;level&quot;: &quot;patient&quot;,
+  &quot;column&quot;: &quot;patient_id&quot;,
+  &quot;splits&quot;: [
+    &quot;valid&quot;,
+    &quot;test&quot;
+  ],
+  &quot;shared_ids&quot;: 18,
+  &quot;rows_in_test_affected&quot;: 20,
+  &quot;fraction_of_test_rows&quot;: 0.0599,
+  &quot;example_ids&quot;: [
+    &quot;P00002&quot;,
+    &quot;P00019&quot;,
+    &quot;P00128&quot;,
+    &quot;P00193&quot;,
+    &quot;P00201&quot;,
+    &quot;P00289&quot;,
+    &quot;P00334&quot;,
+    &quot;P00355&quot;,
+    &quot;P00403&quot;,
+    &quot;P00442&quot;
+  ],
+  &quot;affected_kind&quot;: &quot;id&quot;
+}</pre></details></td><td>P00002, P00019, P00128, P00193, P00201, P00289, P00334, P00355, P00403, P00442</td></tr><tr><td><span class='chip fail'>FAIL</span></td><td>high</td><td>provenance</td><td><b>Features use results not yet available</b><div class='meta'>event_timing · Charted before but not available at prediction time</div></td><td>3,139 events charted before the prediction time but only available after it (4.3% of events, 1,347 prediction units), feeding 16 features.<div class='fix'>Fix: Filter on the storage, entry or issue time rather than the clinical time.</div><details><summary>Evidence</summary><pre>{
+  &quot;events_flagged&quot;: 3139,
+  &quot;events_checked&quot;: 73512,
+  &quot;fraction_of_events&quot;: 0.0427,
+  &quot;entities_affected&quot;: 1347,
+  &quot;events_by_source&quot;: {
+    &quot;wbc__&quot;: 828,
+    &quot;creatinine__&quot;: 823,
+    &quot;lactate__&quot;: 746,
+    &quot;potassium__&quot;: 742
+  },
+  &quot;affected_kind&quot;: &quot;feature&quot;,
+  &quot;median_hours_until_available&quot;: 1.18
+}</pre></details></td><td>wbc__last, wbc__max, wbc__mean, wbc__sum, creatinine__last, creatinine__max, creatinine__mean, creatinine__sum, lactate__last, lactate__max, lactate__mean, lactate__sum <span class='meta'>(+4 more)</span></td></tr><tr><td><span class='chip fail'>FAIL</span></td><td>medium</td><td>provenance</td><td><b>Interval events cross the prediction time</b><div class='meta'>event_timing · Interval events crossing the prediction time</div></td><td>636 interval events still running at the prediction time (0.9% of events, 636 prediction units), feeding 4 features.<div class='fix'>Fix: Truncate interval events at the prediction time or prorate their amounts.</div><details><summary>Evidence</summary><pre>{
+  &quot;events_flagged&quot;: 636,
+  &quot;events_checked&quot;: 73512,
+  &quot;fraction_of_events&quot;: 0.0087,
+  &quot;entities_affected&quot;: 636,
+  &quot;events_by_source&quot;: {
+    &quot;norepinephrine__&quot;: 636
+  },
+  &quot;affected_kind&quot;: &quot;feature&quot;
+}</pre></details></td><td>norepinephrine__last, norepinephrine__max, norepinephrine__mean, norepinephrine__sum</td></tr><tr><td><span class='chip pass'>PASS</span></td><td></td><td>provenance</td><td><b>Cohort criteria and the time their information is known</b><div class='meta'>cohort_selection · Eligibility decided with future information</div></td><td>Every cohort criterion uses information known at or before the prediction time.<details><summary>Evidence</summary><pre>{
+  &quot;steps&quot;: [
+    {
+      &quot;step&quot;: &quot;All records&quot;,
+      &quot;information&quot;: &quot;&quot;,
+      &quot;known_at_prediction&quot;: &quot;&quot;,
+      &quot;applies_to&quot;: &quot;&quot;,
+      &quot;rows&quot;: 2308,
+      &quot;patients&quot;: 1500,
+      &quot;excluded&quot;: 0,
+      &quot;note&quot;: &quot;&quot;
+    },
+    {
+      &quot;step&quot;: &quot;Aged 18 years or older&quot;,
+      &quot;information&quot;: &quot;baseline&quot;,
+      &quot;known_at_prediction&quot;: &quot;yes&quot;,
+      &quot;applies_to&quot;: &quot;all outcomes&quot;,
+      &quot;rows&quot;: 2308,
+      &quot;patients&quot;: 1500,
+      &quot;excluded&quot;: 0,
+      &quot;note&quot;: &quot;&quot;
+    },
+    {
+      &quot;step&quot;: &quot;In the unit and alive at 24 h&quot;,
+      &quot;information&quot;: &quot;at_prediction&quot;,
+      &quot;known_at_prediction&quot;: &quot;yes&quot;,
+      &quot;applies_to&quot;: &quot;all outcomes&quot;,
+      &quot;rows&quot;: 1724,
+      &quot;patients&quot;: 1248,
+      &quot;excluded&quot;: 584,
+      &quot;note&quot;: &quot;&quot;
+    }
+  ],
+  &quot;affected_kind&quot;: &quot;step&quot;
+}</pre></details></td><td></td></tr><tr><td><span class='chip pass'>PASS</span></td><td></td><td>provenance</td><td><b>Cohort criteria and the time their information is known</b><div class='meta'>cohort_selection · Cohort restricted to instances with a recorded outcome</div></td><td>No cohort step restricts the cohort on outcome completeness.<details><summary>Evidence</summary><pre>{
+  &quot;steps&quot;: [
+    {
+      &quot;step&quot;: &quot;All records&quot;,
+      &quot;information&quot;: &quot;&quot;,
+      &quot;known_at_prediction&quot;: &quot;&quot;,
+      &quot;applies_to&quot;: &quot;&quot;,
+      &quot;rows&quot;: 2308,
+      &quot;patients&quot;: 1500,
+      &quot;excluded&quot;: 0,
+      &quot;note&quot;: &quot;&quot;
+    },
+    {
+      &quot;step&quot;: &quot;Aged 18 years or older&quot;,
+      &quot;information&quot;: &quot;baseline&quot;,
+      &quot;known_at_prediction&quot;: &quot;yes&quot;,
+      &quot;applies_to&quot;: &quot;all outcomes&quot;,
+      &quot;rows&quot;: 2308,
+      &quot;patients&quot;: 1500,
+      &quot;excluded&quot;: 0,
+      &quot;note&quot;: &quot;&quot;
+    },
+    {
+      &quot;step&quot;: &quot;In the unit and alive at 24 h&quot;,
+      &quot;information&quot;: &quot;at_prediction&quot;,
+      &quot;known_at_prediction&quot;: &quot;yes&quot;,
+      &quot;applies_to&quot;: &quot;all outcomes&quot;,
+      &quot;rows&quot;: 1724,
+      &quot;patients&quot;: 1248,
+      &quot;excluded&quot;: 584,
+      &quot;note&quot;: &quot;&quot;
+    }
+  ],
+  &quot;affected_kind&quot;: &quot;step&quot;
+}</pre></details></td><td></td></tr><tr><td><span class='chip pass'>PASS</span></td><td></td><td>data</td><td><b>Identical feature vectors in training and evaluation</b><div class='meta'>duplicate_records · Duplicate records across splits</div></td><td>No row of &#x27;valid&#x27; duplicates a training row.<details><summary>Evidence</summary><pre>{
+  &quot;duplicates&quot;: 0,
+  &quot;valid_rows&quot;: 175,
+  &quot;fraction&quot;: 0.0,
+  &quot;affected_kind&quot;: &quot;row&quot;,
+  &quot;training_rows_sharing_vector_with_another_owner&quot;: 0.0
+}</pre></details></td><td></td></tr><tr><td><span class='chip pass'>PASS</span></td><td></td><td>data</td><td><b>Identical feature vectors in training and evaluation</b><div class='meta'>duplicate_records · Duplicate records across splits</div></td><td>No row of &#x27;test&#x27; duplicates a training row.<details><summary>Evidence</summary><pre>{
+  &quot;duplicates&quot;: 0,
+  &quot;test_rows&quot;: 334,
+  &quot;fraction&quot;: 0.0,
+  &quot;affected_kind&quot;: &quot;row&quot;,
+  &quot;training_rows_sharing_vector_with_another_owner&quot;: 0.0
+}</pre></details></td><td></td></tr><tr><td><span class='chip pass'>PASS</span></td><td></td><td>provenance</td><td><b>Cohort eligibility decided after prediction time</b><div class='meta'>eligibility_timing · Eligibility decided with future information</div></td><td>Eligibility was known at or before every prediction time.<details><summary>Evidence</summary><pre>{
+  &quot;rows_checked&quot;: 1724,
+  &quot;eligibility_after_prediction&quot;: 0,
+  &quot;fraction&quot;: 0.0,
+  &quot;affected_kind&quot;: &quot;row&quot;
+}</pre></details></td><td></td></tr><tr><td><span class='chip pass'>PASS</span></td><td></td><td>provenance</td><td><b>Timing of the events used to build features</b><div class='meta'>event_timing · Undated or day-resolution sources</div></td><td>No events without any time stamp.<details><summary>Evidence</summary><pre>{
+  &quot;events_checked&quot;: 73512
+}</pre></details></td><td></td></tr><tr><td><span class='chip pass'>PASS</span></td><td></td><td>provenance</td><td><b>Negative labels from incomplete ascertainment</b><div class='meta'>label_ascertainment · Negative labels from incomplete ascertainment</div></td><td>Negative labels were ascertained (0 of 1,624 incomplete, below 1%).<details><summary>Evidence</summary><pre>{
+  &quot;negatives&quot;: 1624,
+  &quot;incomplete_negatives&quot;: 0,
+  &quot;fraction_of_negatives&quot;: 0.0,
+  &quot;by_reason&quot;: {},
+  &quot;source&quot;: &quot;status column &#x27;status&#x27;&quot;,
+  &quot;affected_kind&quot;: &quot;row&quot;
+}</pre></details></td><td></td></tr><tr><td><span class='chip pass'>PASS</span></td><td></td><td>data</td><td><b>Missingness patterns that predict the outcome</b><div class='meta'>missingness_proxy · Missingness pattern encodes the outcome</div></td><td>No missingness indicator reaches an AUROC of 0.8.<details><summary>Evidence</summary><pre>{
+  &quot;features_scored&quot;: 4,
+  &quot;top_missingness_auroc&quot;: {
+    &quot;norepinephrine__last&quot;: {
+      &quot;auroc&quot;: 0.602,
+      &quot;missing_rate&quot;: 0.3893
+    },
+    &quot;norepinephrine__max&quot;: {
+      &quot;auroc&quot;: 0.602,
+      &quot;missing_rate&quot;: 0.3893
+    },
+    &quot;norepinephrine__mean&quot;: {
+      &quot;auroc&quot;: 0.602,
+      &quot;missing_rate&quot;: 0.3893
+    },
+    &quot;norepinephrine__sum&quot;: {
+      &quot;auroc&quot;: 0.602,
+      &quot;missing_rate&quot;: 0.3893
+    }
+  },
+  &quot;affected_kind&quot;: &quot;feature&quot;
+}</pre></details></td><td></td></tr><tr><td><span class='chip pass'>PASS</span></td><td></td><td>data</td><td><b>Features that act as proxies for the outcome</b><div class='meta'>outcome_proxies · Outcome proxy</div></td><td>No outcome proxies recognised among 24 features.<details><summary>Evidence</summary><pre>{}</pre></details></td><td></td></tr><tr><td><span class='chip pass'>PASS</span></td><td></td><td>provenance</td><td><b>Outcome already present at prediction time</b><div class='meta'>outcome_timing · Outcome already present at prediction time</div></td><td>Every positive instance has its outcome after the prediction time.<details><summary>Evidence</summary><pre>{
+  &quot;positives_with_time&quot;: 100,
+  &quot;outcome_at_or_before_prediction&quot;: 0,
+  &quot;fraction&quot;: 0.0,
+  &quot;median_lead_hours&quot;: 18.24,
+  &quot;lead_hours_quantiles&quot;: {
+    &quot;0.1&quot;: 3.73,
+    &quot;0.25&quot;: 9.18,
+    &quot;0.5&quot;: 18.24,
+    &quot;0.75&quot;: 37.02
+  },
+  &quot;affected_kind&quot;: &quot;row&quot;
+}</pre></details></td><td></td></tr><tr><td><span class='chip pass'>PASS</span></td><td></td><td>data</td><td><b>Single features that separate the outcome almost perfectly</b><div class='meta'>single_feature_dominance · Implausibly strong single feature</div></td><td>No single feature exceeds a univariate AUROC of 0.9 (highest: wbc__mean at 0.881).<details><summary>Evidence</summary><pre>{
+  &quot;features_scored&quot;: 24,
+  &quot;top_univariate_auroc&quot;: {
+    &quot;wbc__mean&quot;: 0.8815,
+    &quot;wbc__last&quot;: 0.8746,
+    &quot;lactate__last&quot;: 0.8637,
+    &quot;creatinine__last&quot;: 0.8543,
+    &quot;creatinine__mean&quot;: 0.8518,
+    &quot;potassium__last&quot;: 0.8453,
+    &quot;wbc__max&quot;: 0.8308,
+    &quot;creatinine__max&quot;: 0.8236,
+    &quot;potassium__mean&quot;: 0.8227,
+    &quot;lactate__mean&quot;: 0.8202,
+    &quot;lactate__max&quot;: 0.8201,
+    &quot;potassium__max&quot;: 0.7878,
+    &quot;lactate__sum&quot;: 0.7599,
+    &quot;creatinine__sum&quot;: 0.6962,
+    &quot;gcs&quot;: 0.6841
+  },
+  &quot;rows_used&quot;: 1215,
+  &quot;affected_kind&quot;: &quot;feature&quot;
+}</pre></details></td><td></td></tr><tr><td><span class='chip pass'>PASS</span></td><td></td><td>data</td><td><b>Sites shared between training and evaluation</b><div class='meta'>site_overlap · Site overlap in a claimed external validation</div></td><td>&#x27;valid&#x27; shares 30 sites with training, so it measures internal rather than external performance.<details><summary>Evidence</summary><pre>{
+  &quot;train_sites&quot;: 30,
+  &quot;valid_sites&quot;: 30,
+  &quot;shared_sites&quot;: 30,
+  &quot;split_strategy&quot;: &quot;random&quot;,
+  &quot;example_sites&quot;: [
+    &quot;1&quot;,
+    &quot;10&quot;,
+    &quot;11&quot;,
+    &quot;12&quot;,
+    &quot;13&quot;,
+    &quot;14&quot;,
+    &quot;15&quot;,
+    &quot;16&quot;,
+    &quot;17&quot;,
+    &quot;18&quot;
+  ],
+  &quot;affected_kind&quot;: &quot;id&quot;
+}</pre></details></td><td></td></tr><tr><td><span class='chip pass'>PASS</span></td><td></td><td>data</td><td><b>Sites shared between training and evaluation</b><div class='meta'>site_overlap · Site overlap in a claimed external validation</div></td><td>&#x27;test&#x27; shares 30 sites with training, so it measures internal rather than external performance.<details><summary>Evidence</summary><pre>{
+  &quot;train_sites&quot;: 30,
+  &quot;test_sites&quot;: 30,
+  &quot;shared_sites&quot;: 30,
+  &quot;split_strategy&quot;: &quot;random&quot;,
+  &quot;example_sites&quot;: [
+    &quot;1&quot;,
+    &quot;10&quot;,
+    &quot;11&quot;,
+    &quot;12&quot;,
+    &quot;13&quot;,
+    &quot;14&quot;,
+    &quot;15&quot;,
+    &quot;16&quot;,
+    &quot;17&quot;,
+    &quot;18&quot;
+  ],
+  &quot;affected_kind&quot;: &quot;id&quot;
+}</pre></details></td><td></td></tr><tr><td><span class='chip pass'>PASS</span></td><td></td><td>data</td><td><b>Synthetic minority records in evaluation data</b><div class='meta'>synthetic_samples · Synthetic or resampled records in evaluation data</div></td><td>No synthetic-record signature in evaluation data.<details><summary>Evidence</summary><pre>{
+  &quot;tested_class&quot;: 1.0,
+  &quot;integer_valued_columns_used&quot;: [
+    &quot;age&quot;,
+    &quot;gcs&quot;,
+    &quot;vent&quot;
+  ],
+  &quot;continuous_columns_used&quot;: [
+    &quot;unit_los_hours&quot;,
+    &quot;creatinine__last&quot;,
+    &quot;creatinine__mean&quot;,
+    &quot;creatinine__sum&quot;,
+    &quot;lactate__last&quot;,
+    &quot;lactate__mean&quot;,
+    &quot;lactate__sum&quot;,
+    &quot;potassium__last&quot;,
+    &quot;potassium__mean&quot;,
+    &quot;potassium__sum&quot;,
+    &quot;wbc__last&quot;,
+    &quot;wbc__mean&quot;,
+    &quot;wbc__sum&quot;
+  ],
+  &quot;continuous_columns_counted_once_as_tied&quot;: [
+    &quot;creatinine__max&quot;,
+    &quot;lactate__max&quot;,
+    &quot;potassium__max&quot;,
+    &quot;wbc__max&quot;
+  ],
+  &quot;segment_test_run&quot;: true,
+  &quot;by_split&quot;: {
+    &quot;train&quot;: {
+      &quot;tested_class_rows&quot;: 71,
+      &quot;tested_class_fractional_in_integer_columns&quot;: 0.0,
+      &quot;reference_class_fractional_in_integer_columns&quot;: 0.0,
+      &quot;tested_class_on_segment_between_neighbours&quot;: 0.0,
+      &quot;reference_class_on_segment_between_neighbours&quot;: 0.0,
+      &quot;prevalence&quot;: 0.0584
+    },
+    &quot;valid&quot;: {
+      &quot;tested_class_rows&quot;: 6,
+      &quot;tested_class_fractional_in_integer_columns&quot;: 0.0,
+      &quot;reference_class_fractional_in_integer_columns&quot;: 0.0,
+      &quot;tested_class_on_segment_between_neighbours&quot;: 0.0,
+      &quot;reference_class_on_segment_between_neighbours&quot;: 0.0,
+      &quot;prevalence&quot;: 0.0343
+    },
+    &quot;test&quot;: {
+      &quot;tested_class_rows&quot;: 23,
+      &quot;tested_class_fractional_in_integer_columns&quot;: 0.0,
+      &quot;reference_class_fractional_in_integer_columns&quot;: 0.0,
+      &quot;tested_class_on_segment_between_neighbours&quot;: 0.0,
+      &quot;reference_class_on_segment_between_neighbours&quot;: 0.0,
+      &quot;prevalence&quot;: 0.0689
+    }
+  },
+  &quot;affected_kind&quot;: &quot;split&quot;,
+  &quot;other_class&quot;: {
+    &quot;tested_class&quot;: 0.0,
+    &quot;integer_valued_columns_used&quot;: [
+      &quot;age&quot;,
+      &quot;gcs&quot;,
+      &quot;vent&quot;
+    ],
+    &quot;continuous_columns_used&quot;: [
+      &quot;unit_los_hours&quot;,
+      &quot;creatinine__last&quot;,
+      &quot;creatinine__mean&quot;,
+      &quot;creatinine__sum&quot;,
+      &quot;lactate__last&quot;,
+      &quot;lactate__mean&quot;,
+      &quot;lactate__sum&quot;,
+      &quot;potassium__last&quot;,
+      &quot;potassium__mean&quot;,
+      &quot;potassium__sum&quot;,
+      &quot;wbc__last&quot;,
+      &quot;wbc__mean&quot;,
+      &quot;wbc__sum&quot;
+    ],
+    &quot;continuous_columns_counted_once_as_tied&quot;: [
+      &quot;creatinine__max&quot;,
+      &quot;lactate__max&quot;,
+      &quot;potassium__max&quot;,
+      &quot;wbc__max&quot;
+    ],
+    &quot;segment_test_run&quot;: true,
+    &quot;by_split&quot;: {
+      &quot;train&quot;: {
+        &quot;tested_class_rows&quot;: 1144,
+        &quot;tested_class_fractional_in_integer_columns&quot;: 0.0,
+        &quot;reference_class_fractional_in_integer_columns&quot;: 0.0,
+        &quot;tested_class_on_segment_between_neighbours&quot;: 0.0,
+        &quot;reference_class_on_segment_between_neighbours&quot;: 0.0,
+        &quot;prevalence&quot;: 0.0584
+      },
+      &quot;valid&quot;: {
+        &quot;tested_class_rows&quot;: 169,
+        &quot;tested_class_fractional_in_integer_columns&quot;: 0.0,
+        &quot;reference_class_fractional_in_integer_columns&quot;: 0.0,
+        &quot;tested_class_on_segment_between_neighbours&quot;: 0.0,
+        &quot;reference_class_on_segment_between_neighbours&quot;: 0.0,
+        &quot;prevalence&quot;: 0.0343
+      },
+      &quot;test&quot;: {
+        &quot;tested_class_rows&quot;: 311,
+        &quot;tested_class_fractional_in_integer_columns&quot;: 0.0,
+        &quot;reference_class_fractional_in_integer_columns&quot;: 0.0,
+        &quot;tested_class_on_segment_between_neighbours&quot;: 0.0,
+        &quot;reference_class_on_segment_between_neighbours&quot;: 0.0,
+        &quot;prevalence&quot;: 0.0689
+      }
+    },
+    &quot;affected_kind&quot;: &quot;split&quot;
+  }
+}</pre></details></td><td></td></tr><tr><td><span class='chip pass'>PASS</span></td><td></td><td>data</td><td><b>Temporal order of training and evaluation periods</b><div class='meta'>temporal_order · Temporal order violation</div></td><td>Periods recorded for information; the split is not described as temporal (&#x27;valid&#x27;).<details><summary>Evidence</summary><pre>{
+  &quot;time_column&quot;: &quot;year&quot;,
+  &quot;train_range&quot;: [
+    &quot;2014&quot;,
+    &quot;2016&quot;
+  ],
+  &quot;valid_range&quot;: [
+    &quot;2014&quot;,
+    &quot;2016&quot;
+  ],
+  &quot;train_rows_at_or_after_eval_start&quot;: 1215,
+  &quot;fraction_train_at_or_after_eval_start&quot;: 1.0
+}</pre></details></td><td></td></tr><tr><td><span class='chip pass'>PASS</span></td><td></td><td>data</td><td><b>Temporal order of training and evaluation periods</b><div class='meta'>temporal_order · Temporal order violation</div></td><td>Periods recorded for information; the split is not described as temporal (&#x27;test&#x27;).<details><summary>Evidence</summary><pre>{
+  &quot;time_column&quot;: &quot;year&quot;,
+  &quot;train_range&quot;: [
+    &quot;2014&quot;,
+    &quot;2016&quot;
+  ],
+  &quot;test_range&quot;: [
+    &quot;2014&quot;,
+    &quot;2016&quot;
+  ],
+  &quot;train_rows_at_or_after_eval_start&quot;: 1215,
+  &quot;fraction_train_at_or_after_eval_start&quot;: 1.0
+}</pre></details></td><td></td></tr>
+</table></div>
+<h2>Leakage types</h2><div class='wrap'><table><tr><th>Family</th><th>Leakage type</th><th>Verification</th><th>Status</th></tr><tr><td>Split integrity</td><td>ENTITY_OVERLAP</td><td>verified</td><td><span class='chip fail'>FAIL</span></td></tr><tr><td>Split integrity</td><td>DUPLICATE_RECORD</td><td>verified</td><td><span class='chip pass'>PASS</span></td></tr><tr><td>Split integrity</td><td>SITE_OVERLAP</td><td>verified</td><td><span class='chip pass'>PASS</span></td></tr><tr><td>Split integrity</td><td>DATASET_OVERLAP</td><td>not verified</td><td><span class='chip skipped'>SKIP</span></td></tr><tr><td>Split integrity</td><td>SPLIT_ORDER</td><td>verified</td><td><span class='chip pass'>PASS</span></td></tr><tr><td>Timing and event sequence</td><td>FUTURE_EVENT</td><td>verified</td><td><span class='chip fail'>FAIL</span></td></tr><tr><td>Timing and event sequence</td><td>AVAILABILITY_LAG</td><td>verified</td><td><span class='chip fail'>FAIL</span></td></tr><tr><td>Timing and event sequence</td><td>INTERVAL_CROSSING</td><td>verified</td><td><span class='chip fail'>FAIL</span></td></tr><tr><td>Timing and event sequence</td><td>UNDATED_SOURCE</td><td>verified</td><td><span class='chip pass'>PASS</span></td></tr><tr><td>Feature content and hindsight</td><td>HINDSIGHT_VARIABLE</td><td>verified</td><td><span class='chip fail'>FAIL</span></td></tr><tr><td>Feature content and hindsight</td><td>OUTCOME_ENCODING</td><td>verified</td><td><span class='chip pass'>PASS</span></td></tr><tr><td>Feature content and hindsight</td><td>OUTCOME_PROXY</td><td>verified</td><td><span class='chip pass'>PASS</span></td></tr><tr><td>Feature content and hindsight</td><td>FIRST_DAY_SUMMARY</td><td>not verified</td><td><span class='chip skipped'>SKIP</span></td></tr><tr><td>Feature content and hindsight</td><td>SINGLE_FEATURE_DOMINANCE</td><td>verified</td><td><span class='chip pass'>PASS</span></td></tr><tr><td>Feature content and hindsight</td><td>MISSINGNESS_PROXY</td><td>verified</td><td><span class='chip pass'>PASS</span></td></tr><tr><td>Cohort and label definition</td><td>POST_OUTCOME_INSTANCE</td><td>verified</td><td><span class='chip pass'>PASS</span></td></tr><tr><td>Cohort and label definition</td><td>COHORT_FUTURE_INFORMATION</td><td>verified</td><td><span class='chip pass'>PASS</span></td></tr><tr><td>Cohort and label definition</td><td>COHORT_OUTCOME_COMPLETENESS</td><td>verified</td><td><span class='chip pass'>PASS</span></td></tr><tr><td>Cohort and label definition</td><td>LABEL_ASCERTAINMENT</td><td>verified</td><td><span class='chip pass'>PASS</span></td></tr><tr><td>Pipeline and evaluation</td><td>PREPROCESSING_FIT</td><td>verified</td><td><span class='chip fail'>FAIL</span></td></tr><tr><td>Pipeline and evaluation</td><td>SYNTHETIC_IN_EVALUATION</td><td>verified</td><td><span class='chip pass'>PASS</span></td></tr><tr><td>Pipeline and evaluation</td><td>EVALUATION_REUSE</td><td>not verified</td><td><span class='chip skipped'>SKIP</span></td></tr></table></div>
+<h2>Coverage</h2><div class='wrap'><table><tr><th>Check</th><th>Family</th><th>Covers</th><th>Basis</th><th>Status</th><th>Missing inputs or error</th></tr><tr><td>entity_overlap</td><td>Split integrity</td><td>ENTITY_OVERLAP</td><td>data</td><td><span class='chip fail'>FAIL</span></td><td></td></tr><tr><td>site_overlap</td><td>Split integrity</td><td>SITE_OVERLAP</td><td>data</td><td><span class='chip pass'>PASS</span></td><td></td></tr><tr><td>duplicate_records</td><td>Split integrity</td><td>DUPLICATE_RECORD</td><td>data</td><td><span class='chip pass'>PASS</span></td><td></td></tr><tr><td>temporal_order</td><td>Split integrity</td><td>SPLIT_ORDER</td><td>data</td><td><span class='chip pass'>PASS</span></td><td></td></tr><tr><td>event_timing</td><td>Timing and event sequence</td><td>FUTURE_EVENT, AVAILABILITY_LAG, INTERVAL_CROSSING, UNDATED_SOURCE</td><td>provenance</td><td><span class='chip fail'>FAIL</span></td><td></td></tr><tr><td>truncation_invariance</td><td>Timing and event sequence</td><td>FUTURE_EVENT</td><td>provenance</td><td><span class='chip skipped'>SKIP</span></td><td>feature_builder; raw_events</td></tr><tr><td>hindsight_features</td><td>Feature content and hindsight</td><td>HINDSIGHT_VARIABLE, OUTCOME_ENCODING, UNDATED_SOURCE, FIRST_DAY_SUMMARY</td><td>data</td><td><span class='chip fail'>FAIL</span></td><td></td></tr><tr><td>outcome_proxies</td><td>Feature content and hindsight</td><td>OUTCOME_PROXY</td><td>data</td><td><span class='chip pass'>PASS</span></td><td></td></tr><tr><td>single_feature_dominance</td><td>Feature content and hindsight</td><td>SINGLE_FEATURE_DOMINANCE, OUTCOME_ENCODING</td><td>data</td><td><span class='chip pass'>PASS</span></td><td></td></tr><tr><td>missingness_proxy</td><td>Feature content and hindsight</td><td>MISSINGNESS_PROXY</td><td>data</td><td><span class='chip pass'>PASS</span></td><td></td></tr><tr><td>outcome_timing</td><td>Cohort and label definition</td><td>POST_OUTCOME_INSTANCE</td><td>provenance</td><td><span class='chip pass'>PASS</span></td><td></td></tr><tr><td>eligibility_timing</td><td>Cohort and label definition</td><td>COHORT_FUTURE_INFORMATION</td><td>provenance</td><td><span class='chip pass'>PASS</span></td><td></td></tr><tr><td>cohort_selection</td><td>Cohort and label definition</td><td>COHORT_FUTURE_INFORMATION, COHORT_OUTCOME_COMPLETENESS</td><td>provenance</td><td><span class='chip pass'>PASS</span></td><td></td></tr><tr><td>label_ascertainment</td><td>Cohort and label definition</td><td>LABEL_ASCERTAINMENT</td><td>provenance</td><td><span class='chip pass'>PASS</span></td><td></td></tr><tr><td>preprocessing_fit</td><td>Pipeline and evaluation</td><td>PREPROCESSING_FIT</td><td>provenance</td><td><span class='chip fail'>FAIL</span></td><td></td></tr><tr><td>feature_selection</td><td>Pipeline and evaluation</td><td>PREPROCESSING_FIT</td><td>provenance</td><td><span class='chip skipped'>SKIP</span></td><td>feature_selection with &#x27;selected&#x27;</td></tr><tr><td>synthetic_samples</td><td>Pipeline and evaluation</td><td>SYNTHETIC_IN_EVALUATION</td><td>data</td><td><span class='chip pass'>PASS</span></td><td></td></tr><tr><td>model_selection</td><td>Pipeline and evaluation</td><td>EVALUATION_REUSE</td><td>provenance</td><td><span class='chip skipped'>SKIP</span></td><td>tuning_log</td></tr><tr><td>threshold_selection</td><td>Pipeline and evaluation</td><td>EVALUATION_REUSE</td><td>provenance</td><td><span class='chip skipped'>SKIP</span></td><td>threshold</td></tr><tr><td>declarations</td><td>Pipeline and evaluation</td><td>COHORT_FUTURE_INFORMATION, DATASET_OVERLAP, EVALUATION_REUSE, FUTURE_EVENT, LABEL_ASCERTAINMENT, POST_OUTCOME_INSTANCE, PREPROCESSING_FIT, SYNTHETIC_IN_EVALUATION</td><td>declaration</td><td><span class='chip skipped'>SKIP</span></td><td>declarations</td></tr></table></div>
+<p class="meta">An audit card records what was checked and what could not be verified with the inputs supplied. Checks that did not run verified nothing. A card is not a certificate of clinical safety or of regulatory compliance.</p>
+</div></body></html>

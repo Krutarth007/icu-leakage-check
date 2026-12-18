@@ -1,0 +1,93 @@
+[build-system]
+requires = ["setuptools>=77", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "icu-leakage-check"
+dynamic = ["version"]
+description = "Audit clinical prediction pipelines for data leakage: split integrity, two-clock event timing, hindsight features, cohort and label definition, and pipeline fitting, with timing registries for MIMIC-IV, eICU-CRD, MIMIC-III, AmsterdamUMCdb, HiRID, SICdb, OMOP, MEDS and FHIR."
+readme = "README.md"
+requires-python = ">=3.9"
+license = "MIT"
+license-files = ["LICENSE"]
+authors = [{ name = "Krutarth Patel" }]
+keywords = [
+    "data leakage",
+    "clinical prediction",
+    "electronic health records",
+    "intensive care",
+    "algorithmovigilance",
+    "model governance",
+    "machine learning validation",
+    "reproducibility",
+    "MIMIC-IV",
+    "eICU",
+    "AmsterdamUMCdb",
+    "HiRID",
+    "SICdb",
+    "OMOP",
+    "MEDS",
+    "FHIR",
+    "critical care",
+    "ICU",
+    "target leakage",
+    "temporal leakage",
+    "look-ahead bias",
+    "TRIPOD+AI",
+    "PROBAST+AI",
+    "model audit",
+]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Developers",
+    "Intended Audience :: Healthcare Industry",
+    "Intended Audience :: Science/Research",
+    "Operating System :: OS Independent",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3 :: Only",
+    "Programming Language :: Python :: 3.9",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
+    "Topic :: Scientific/Engineering :: Medical Science Apps.",
+    "Topic :: Scientific/Engineering :: Artificial Intelligence",
+    "Topic :: Scientific/Engineering :: Information Analysis",
+    "Typing :: Typed",
+]
+dependencies = [
+    "numpy>=1.22",
+    "pandas>=1.4",
+    "scikit-learn>=1.1",
+]
+
+[project.optional-dependencies]
+fast = ["duckdb>=0.9", "pyarrow>=12"]
+yaml = ["PyYAML>=6"]
+all = ["duckdb>=0.9", "pyarrow>=12", "PyYAML>=6"]
+dev = ["pytest>=7", "duckdb>=0.9", "pyarrow>=12", "PyYAML>=6", "imbalanced-learn>=0.11", "build", "twine"]
+
+[project.scripts]
+icu-leakage-check = "icu_leakage_check.cli:main"
+
+[project.urls]
+Homepage = "https://github.com/Krutarth007/icu-leakage-check"
+Source = "https://github.com/Krutarth007/icu-leakage-check"
+Documentation = "https://github.com/Krutarth007/icu-leakage-check/tree/main/docs"
+Changelog = "https://github.com/Krutarth007/icu-leakage-check/blob/main/CHANGELOG.md"
+Issues = "https://github.com/Krutarth007/icu-leakage-check/issues"
+Citation = "https://github.com/Krutarth007/icu-leakage-check/blob/main/CITATION.cff"
+Study = "https://github.com/Krutarth007/icu-leakage-check/tree/main/study"
+
+[tool.setuptools.dynamic]
+version = { attr = "icu_leakage_check._version.__version__" }
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+icu_leakage_check = ["py.typed"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"

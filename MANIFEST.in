@@ -1,0 +1,5 @@
+include README.md CHANGELOG.md CITATION.cff LICENSE pyproject.toml
+recursive-include docs *.md *.html *.csv *.py
+recursive-include examples *.py *.json *.md
+recursive-include tests *.py
+global-exclude __pycache__ *.py[cod] .DS_Store

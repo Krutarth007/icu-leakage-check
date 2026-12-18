@@ -1,0 +1,759 @@
+mechanism,detected,detected_verified,least_basis,types,checks,worst_severity,other_types,seed,mode
+E01,True,True,data,ENTITY_OVERLAP,entity_overlap,high,,201,table
+E02,False,False,,,,,,201,table
+E03,False,False,,,,,,201,table
+E04,False,False,,,,,,201,table
+E05,True,True,data,HINDSIGHT_VARIABLE,hindsight_features,medium,,201,table
+E06,True,True,data,OUTCOME_ENCODING,"hindsight_features, single_feature_dominance",critical,,201,table
+E07,False,False,,,,,OUTCOME_PROXY,201,table
+E08,True,True,data,OUTCOME_PROXY,outcome_proxies,high,,201,table
+E09,True,True,data,FIRST_DAY_SUMMARY,hindsight_features,high,,201,table
+E10,False,False,,,,,,201,table
+E11,False,False,,,,,,201,table
+E12,False,False,,,,,,201,table
+E13,True,True,data,SYNTHETIC_IN_EVALUATION,synthetic_samples,critical,,201,table
+E14,False,False,,,,,,201,table
+E15,False,False,,,,,,201,table
+E16,True,True,data,SPLIT_ORDER,temporal_order,high,,201,table
+E17,True,True,data,SITE_OVERLAP,site_overlap,critical,,201,table
+S01,False,False,,,,,,201,table
+S02,False,False,,,,,,201,table
+E01,True,True,data,ENTITY_OVERLAP,entity_overlap,high,,201,full
+E02,True,True,provenance,FUTURE_EVENT,"event_timing, truncation_invariance",critical,"AVAILABILITY_LAG, INTERVAL_CROSSING",201,full
+E03,True,True,provenance,AVAILABILITY_LAG,event_timing,high,FUTURE_EVENT,201,full
+E04,True,True,provenance,INTERVAL_CROSSING,event_timing,medium,FUTURE_EVENT,201,full
+E05,True,True,provenance,HINDSIGHT_VARIABLE,hindsight_features,critical,,201,full
+E06,True,True,data,OUTCOME_ENCODING,"hindsight_features, single_feature_dominance",critical,,201,full
+E07,True,True,provenance,UNDATED_SOURCE,hindsight_features,critical,OUTCOME_PROXY,201,full
+E08,True,True,data,OUTCOME_PROXY,outcome_proxies,high,,201,full
+E09,True,True,provenance,"COHORT_FUTURE_INFORMATION, FIRST_DAY_SUMMARY","eligibility_timing, hindsight_features",high,,201,full
+E10,True,True,provenance,POST_OUTCOME_INSTANCE,outcome_timing,critical,,201,full
+E11,True,True,provenance,PREPROCESSING_FIT,preprocessing_fit,critical,,201,full
+E12,True,True,provenance,PREPROCESSING_FIT,feature_selection,high,,201,full
+E13,True,True,data,SYNTHETIC_IN_EVALUATION,synthetic_samples,critical,,201,full
+E14,True,True,provenance,EVALUATION_REUSE,threshold_selection,medium,,201,full
+E15,True,True,provenance,EVALUATION_REUSE,model_selection,high,,201,full
+E16,True,True,data,SPLIT_ORDER,temporal_order,high,,201,full
+E17,True,True,data,SITE_OVERLAP,site_overlap,critical,,201,full
+S01,True,True,provenance,COHORT_OUTCOME_COMPLETENESS,cohort_selection,medium,,201,full
+S02,True,True,provenance,LABEL_ASCERTAINMENT,label_ascertainment,medium,,201,full
+E01,True,True,data,ENTITY_OVERLAP,entity_overlap,high,,202,table
+E02,False,False,,,,,,202,table
+E03,False,False,,,,,,202,table
+E04,False,False,,,,,,202,table
+E05,True,True,data,HINDSIGHT_VARIABLE,hindsight_features,medium,,202,table
+E06,True,True,data,OUTCOME_ENCODING,"hindsight_features, single_feature_dominance",critical,,202,table
+E07,False,False,,,,,OUTCOME_PROXY,202,table
+E08,True,True,data,OUTCOME_PROXY,outcome_proxies,high,,202,table
+E09,True,True,data,FIRST_DAY_SUMMARY,hindsight_features,high,,202,table
+E10,False,False,,,,,,202,table
+E11,False,False,,,,,,202,table
+E12,False,False,,,,,,202,table
+E13,True,True,data,SYNTHETIC_IN_EVALUATION,synthetic_samples,critical,,202,table
+E14,False,False,,,,,,202,table
+E15,False,False,,,,,,202,table
+E16,True,True,data,SPLIT_ORDER,temporal_order,high,,202,table
+E17,True,True,data,SITE_OVERLAP,site_overlap,critical,,202,table
+S01,False,False,,,,,,202,table
+S02,False,False,,,,,,202,table
+E01,True,True,data,ENTITY_OVERLAP,entity_overlap,high,,202,full
+E02,True,True,provenance,FUTURE_EVENT,"event_timing, truncation_invariance",critical,"AVAILABILITY_LAG, INTERVAL_CROSSING",202,full
+E03,True,True,provenance,AVAILABILITY_LAG,event_timing,high,FUTURE_EVENT,202,full
+E04,True,True,provenance,INTERVAL_CROSSING,event_timing,medium,FUTURE_EVENT,202,full
+E05,True,True,provenance,HINDSIGHT_VARIABLE,hindsight_features,critical,,202,full
+E06,True,True,data,OUTCOME_ENCODING,"hindsight_features, single_feature_dominance",critical,,202,full
+E07,True,True,provenance,UNDATED_SOURCE,hindsight_features,critical,OUTCOME_PROXY,202,full
+E08,True,True,data,OUTCOME_PROXY,outcome_proxies,high,,202,full
+E09,True,True,provenance,"COHORT_FUTURE_INFORMATION, FIRST_DAY_SUMMARY","eligibility_timing, hindsight_features",high,,202,full
+E10,True,True,provenance,POST_OUTCOME_INSTANCE,outcome_timing,critical,,202,full
+E11,True,True,provenance,PREPROCESSING_FIT,preprocessing_fit,critical,,202,full
+E12,True,True,provenance,PREPROCESSING_FIT,feature_selection,high,,202,full
+E13,True,True,data,SYNTHETIC_IN_EVALUATION,synthetic_samples,critical,,202,full
+E14,True,True,provenance,EVALUATION_REUSE,threshold_selection,medium,,202,full
+E15,True,True,provenance,EVALUATION_REUSE,model_selection,high,,202,full
+E16,True,True,data,SPLIT_ORDER,temporal_order,high,,202,full
+E17,True,True,data,SITE_OVERLAP,site_overlap,critical,,202,full
+S01,True,True,provenance,COHORT_OUTCOME_COMPLETENESS,cohort_selection,medium,,202,full
+S02,True,True,provenance,LABEL_ASCERTAINMENT,label_ascertainment,medium,,202,full
+E01,True,True,data,ENTITY_OVERLAP,entity_overlap,high,,203,table
+E02,False,False,,,,,,203,table
+E03,False,False,,,,,,203,table
+E04,False,False,,,,,,203,table
+E05,True,True,data,HINDSIGHT_VARIABLE,hindsight_features,medium,,203,table
+E06,True,True,data,OUTCOME_ENCODING,"hindsight_features, single_feature_dominance",critical,,203,table
+E07,False,False,,,,,OUTCOME_PROXY,203,table
+E08,True,True,data,OUTCOME_PROXY,outcome_proxies,high,,203,table
+E09,True,True,data,FIRST_DAY_SUMMARY,hindsight_features,high,,203,table
+E10,False,False,,,,,,203,table
+E11,False,False,,,,,,203,table
+E12,False,False,,,,,,203,table
+E13,True,True,data,SYNTHETIC_IN_EVALUATION,synthetic_samples,critical,,203,table
+E14,False,False,,,,,,203,table
+E16,True,True,data,SPLIT_ORDER,temporal_order,high,,203,table
+E17,True,True,data,SITE_OVERLAP,site_overlap,critical,,203,table
+S01,False,False,,,,,,203,table
+S02,False,False,,,,,,203,table
+E01,True,True,data,ENTITY_OVERLAP,entity_overlap,high,,203,full
+E02,True,True,provenance,FUTURE_EVENT,"event_timing, truncation_invariance",critical,"AVAILABILITY_LAG, INTERVAL_CROSSING",203,full
+E03,True,True,provenance,AVAILABILITY_LAG,event_timing,high,FUTURE_EVENT,203,full
+E04,True,True,provenance,INTERVAL_CROSSING,event_timing,medium,FUTURE_EVENT,203,full
+E05,True,True,provenance,HINDSIGHT_VARIABLE,hindsight_features,critical,,203,full
+E06,True,True,data,OUTCOME_ENCODING,"hindsight_features, single_feature_dominance",critical,,203,full
+E07,True,True,provenance,UNDATED_SOURCE,hindsight_features,critical,OUTCOME_PROXY,203,full
+E08,True,True,data,OUTCOME_PROXY,outcome_proxies,high,,203,full
+E09,True,True,provenance,"COHORT_FUTURE_INFORMATION, FIRST_DAY_SUMMARY","eligibility_timing, hindsight_features",high,,203,full
+E10,True,True,provenance,POST_OUTCOME_INSTANCE,outcome_timing,critical,,203,full
+E11,True,True,provenance,PREPROCESSING_FIT,preprocessing_fit,critical,,203,full
+E12,True,True,provenance,PREPROCESSING_FIT,feature_selection,high,,203,full
+E13,True,True,data,SYNTHETIC_IN_EVALUATION,synthetic_samples,critical,,203,full
+E14,True,True,provenance,EVALUATION_REUSE,threshold_selection,medium,,203,full
+E16,True,True,data,SPLIT_ORDER,temporal_order,high,,203,full
+E17,True,True,data,SITE_OVERLAP,site_overlap,critical,,203,full
+S01,True,True,provenance,COHORT_OUTCOME_COMPLETENESS,cohort_selection,medium,,203,full
+S02,True,True,provenance,LABEL_ASCERTAINMENT,label_ascertainment,medium,,203,full
+E01,True,True,data,ENTITY_OVERLAP,entity_overlap,high,,204,table
+E02,False,False,,,,,,204,table
+E03,False,False,,,,,,204,table
+E04,False,False,,,,,,204,table
+E05,True,True,data,HINDSIGHT_VARIABLE,hindsight_features,medium,,204,table
+E06,True,True,data,OUTCOME_ENCODING,"hindsight_features, single_feature_dominance",critical,,204,table
+E07,False,False,,,,,OUTCOME_PROXY,204,table
+E08,True,True,data,OUTCOME_PROXY,outcome_proxies,high,,204,table
+E09,True,True,data,FIRST_DAY_SUMMARY,hindsight_features,high,,204,table
+E10,False,False,,,,,,204,table
+E11,False,False,,,,,,204,table
+E12,False,False,,,,,,204,table
+E13,True,True,data,SYNTHETIC_IN_EVALUATION,synthetic_samples,critical,,204,table
+E14,False,False,,,,,,204,table
+E15,False,False,,,,,,204,table
+E16,True,True,data,SPLIT_ORDER,temporal_order,high,,204,table
+E17,True,True,data,SITE_OVERLAP,site_overlap,critical,,204,table
+S01,False,False,,,,,,204,table
+S02,False,False,,,,,,204,table
+E01,True,True,data,ENTITY_OVERLAP,entity_overlap,high,,204,full
+E02,True,True,provenance,FUTURE_EVENT,"event_timing, truncation_invariance",critical,"AVAILABILITY_LAG, INTERVAL_CROSSING",204,full
+E03,True,True,provenance,AVAILABILITY_LAG,event_timing,high,FUTURE_EVENT,204,full
+E04,True,True,provenance,INTERVAL_CROSSING,event_timing,medium,FUTURE_EVENT,204,full
+E05,True,True,provenance,HINDSIGHT_VARIABLE,hindsight_features,critical,,204,full
+E06,True,True,data,OUTCOME_ENCODING,"hindsight_features, single_feature_dominance",critical,,204,full
+E07,True,True,provenance,UNDATED_SOURCE,hindsight_features,critical,OUTCOME_PROXY,204,full
+E08,True,True,data,OUTCOME_PROXY,outcome_proxies,high,,204,full
+E09,True,True,provenance,"COHORT_FUTURE_INFORMATION, FIRST_DAY_SUMMARY","eligibility_timing, hindsight_features",high,,204,full
+E10,True,True,provenance,POST_OUTCOME_INSTANCE,outcome_timing,critical,,204,full
+E11,True,True,provenance,PREPROCESSING_FIT,preprocessing_fit,critical,,204,full
+E12,True,True,provenance,PREPROCESSING_FIT,feature_selection,high,,204,full
+E13,True,True,data,SYNTHETIC_IN_EVALUATION,synthetic_samples,critical,,204,full
+E14,True,True,provenance,EVALUATION_REUSE,threshold_selection,medium,,204,full
+E15,True,True,provenance,EVALUATION_REUSE,model_selection,high,,204,full
+E16,True,True,data,SPLIT_ORDER,temporal_order,high,,204,full
+E17,True,True,data,SITE_OVERLAP,site_overlap,critical,,204,full
+S01,True,True,provenance,COHORT_OUTCOME_COMPLETENESS,cohort_selection,medium,,204,full
+S02,True,True,provenance,LABEL_ASCERTAINMENT,label_ascertainment,medium,,204,full
+E01,True,True,data,ENTITY_OVERLAP,entity_overlap,high,,205,table
+E02,False,False,,,,,,205,table
+E03,False,False,,,,,,205,table
+E04,False,False,,,,,,205,table
+E05,True,True,data,HINDSIGHT_VARIABLE,hindsight_features,medium,,205,table
+E06,True,True,data,OUTCOME_ENCODING,"hindsight_features, single_feature_dominance",critical,,205,table
+E07,False,False,,,,,OUTCOME_PROXY,205,table
+E08,True,True,data,OUTCOME_PROXY,outcome_proxies,high,,205,table
+E09,True,True,data,FIRST_DAY_SUMMARY,hindsight_features,high,,205,table
+E10,False,False,,,,,,205,table
+E11,False,False,,,,,,205,table
+E12,False,False,,,,,,205,table
+E13,True,True,data,SYNTHETIC_IN_EVALUATION,synthetic_samples,medium,,205,table
+E14,False,False,,,,,,205,table
+E15,False,False,,,,,,205,table
+E16,True,True,data,SPLIT_ORDER,temporal_order,high,,205,table
+E17,True,True,data,SITE_OVERLAP,site_overlap,critical,,205,table
+S01,False,False,,,,,,205,table
+S02,False,False,,,,,,205,table
+E01,True,True,data,ENTITY_OVERLAP,entity_overlap,high,,205,full
+E02,True,True,provenance,FUTURE_EVENT,"event_timing, truncation_invariance",critical,"AVAILABILITY_LAG, INTERVAL_CROSSING",205,full
+E03,True,True,provenance,AVAILABILITY_LAG,event_timing,high,FUTURE_EVENT,205,full
+E04,True,True,provenance,INTERVAL_CROSSING,event_timing,medium,FUTURE_EVENT,205,full
+E05,True,True,provenance,HINDSIGHT_VARIABLE,hindsight_features,critical,,205,full
+E06,True,True,data,OUTCOME_ENCODING,"hindsight_features, single_feature_dominance",critical,,205,full
+E07,True,True,provenance,UNDATED_SOURCE,hindsight_features,critical,OUTCOME_PROXY,205,full
+E08,True,True,data,OUTCOME_PROXY,outcome_proxies,high,,205,full
+E09,True,True,provenance,"COHORT_FUTURE_INFORMATION, FIRST_DAY_SUMMARY","eligibility_timing, hindsight_features",high,,205,full
+E10,True,True,provenance,POST_OUTCOME_INSTANCE,outcome_timing,critical,,205,full
+E11,True,True,provenance,PREPROCESSING_FIT,preprocessing_fit,critical,,205,full
+E12,True,True,provenance,PREPROCESSING_FIT,feature_selection,high,,205,full
+E13,True,True,data,SYNTHETIC_IN_EVALUATION,synthetic_samples,medium,,205,full
+E14,True,True,provenance,EVALUATION_REUSE,threshold_selection,medium,,205,full
+E15,True,True,provenance,EVALUATION_REUSE,model_selection,high,,205,full
+E16,True,True,data,SPLIT_ORDER,temporal_order,high,,205,full
+E17,True,True,data,SITE_OVERLAP,site_overlap,critical,,205,full
+S01,True,True,provenance,COHORT_OUTCOME_COMPLETENESS,cohort_selection,medium,,205,full
+S02,True,True,provenance,LABEL_ASCERTAINMENT,label_ascertainment,medium,,205,full
+E01,True,True,data,ENTITY_OVERLAP,entity_overlap,high,,206,table
+E02,False,False,,,,,,206,table
+E03,False,False,,,,,,206,table
+E04,False,False,,,,,,206,table
+E05,True,True,data,HINDSIGHT_VARIABLE,hindsight_features,medium,,206,table
+E06,True,True,data,OUTCOME_ENCODING,"hindsight_features, single_feature_dominance",critical,,206,table
+E07,False,False,,,,,OUTCOME_PROXY,206,table
+E08,True,True,data,OUTCOME_PROXY,outcome_proxies,high,,206,table
+E09,True,True,data,FIRST_DAY_SUMMARY,hindsight_features,high,,206,table
+E10,False,False,,,,,,206,table
+E11,False,False,,,,,,206,table
+E12,False,False,,,,,,206,table
+E13,True,True,data,SYNTHETIC_IN_EVALUATION,synthetic_samples,critical,,206,table
+E14,False,False,,,,,,206,table
+E15,False,False,,,,,,206,table
+E16,True,True,data,SPLIT_ORDER,temporal_order,high,,206,table
+E17,True,True,data,SITE_OVERLAP,site_overlap,critical,,206,table
+S01,False,False,,,,,,206,table
+S02,False,False,,,,,,206,table
+E01,True,True,data,ENTITY_OVERLAP,entity_overlap,high,,206,full
+E02,True,True,provenance,FUTURE_EVENT,"event_timing, truncation_invariance",critical,"AVAILABILITY_LAG, INTERVAL_CROSSING",206,full
+E03,True,True,provenance,AVAILABILITY_LAG,event_timing,high,FUTURE_EVENT,206,full
+E04,True,True,provenance,INTERVAL_CROSSING,event_timing,medium,FUTURE_EVENT,206,full
+E05,True,True,provenance,HINDSIGHT_VARIABLE,hindsight_features,critical,,206,full
+E06,True,True,data,OUTCOME_ENCODING,"hindsight_features, single_feature_dominance",critical,,206,full
+E07,True,True,provenance,UNDATED_SOURCE,hindsight_features,critical,OUTCOME_PROXY,206,full
+E08,True,True,data,OUTCOME_PROXY,outcome_proxies,high,,206,full
+E09,True,True,provenance,"COHORT_FUTURE_INFORMATION, FIRST_DAY_SUMMARY","eligibility_timing, hindsight_features",high,,206,full
+E10,True,True,provenance,POST_OUTCOME_INSTANCE,outcome_timing,critical,,206,full
+E11,True,True,provenance,PREPROCESSING_FIT,preprocessing_fit,critical,,206,full
+E12,True,True,provenance,PREPROCESSING_FIT,feature_selection,high,,206,full
+E13,True,True,data,SYNTHETIC_IN_EVALUATION,synthetic_samples,critical,,206,full
+E14,True,True,provenance,EVALUATION_REUSE,threshold_selection,medium,,206,full
+E15,True,True,provenance,EVALUATION_REUSE,model_selection,high,,206,full
+E16,True,True,data,SPLIT_ORDER,temporal_order,high,,206,full
+E17,True,True,data,SITE_OVERLAP,site_overlap,critical,,206,full
+S01,True,True,provenance,COHORT_OUTCOME_COMPLETENESS,cohort_selection,medium,,206,full
+S02,True,True,provenance,LABEL_ASCERTAINMENT,label_ascertainment,medium,,206,full
+E01,True,True,data,ENTITY_OVERLAP,entity_overlap,high,,207,table
+E02,False,False,,,,,,207,table
+E03,False,False,,,,,,207,table
+E04,False,False,,,,,,207,table
+E05,True,True,data,HINDSIGHT_VARIABLE,hindsight_features,medium,,207,table
+E06,True,True,data,OUTCOME_ENCODING,"hindsight_features, single_feature_dominance",critical,,207,table
+E07,False,False,,,,,OUTCOME_PROXY,207,table
+E08,True,True,data,OUTCOME_PROXY,outcome_proxies,high,,207,table
+E09,True,True,data,FIRST_DAY_SUMMARY,hindsight_features,high,,207,table
+E10,False,False,,,,,,207,table
+E11,False,False,,,,,,207,table
+E12,False,False,,,,,,207,table
+E13,True,True,data,SYNTHETIC_IN_EVALUATION,synthetic_samples,critical,,207,table
+E14,False,False,,,,,,207,table
+E15,False,False,,,,,,207,table
+E16,True,True,data,SPLIT_ORDER,temporal_order,high,,207,table
+E17,True,True,data,SITE_OVERLAP,site_overlap,critical,,207,table
+S01,False,False,,,,,,207,table
+S02,False,False,,,,,,207,table
+E01,True,True,data,ENTITY_OVERLAP,entity_overlap,high,,207,full
+E02,True,True,provenance,FUTURE_EVENT,"event_timing, truncation_invariance",critical,"AVAILABILITY_LAG, INTERVAL_CROSSING",207,full
+E03,True,True,provenance,AVAILABILITY_LAG,event_timing,high,FUTURE_EVENT,207,full
+E04,True,True,provenance,INTERVAL_CROSSING,event_timing,medium,FUTURE_EVENT,207,full
+E05,True,True,provenance,HINDSIGHT_VARIABLE,hindsight_features,critical,,207,full
+E06,True,True,data,OUTCOME_ENCODING,"hindsight_features, single_feature_dominance",critical,,207,full
+E07,True,True,provenance,UNDATED_SOURCE,hindsight_features,critical,OUTCOME_PROXY,207,full
+E08,True,True,data,OUTCOME_PROXY,outcome_proxies,high,,207,full
+E09,True,True,provenance,"COHORT_FUTURE_INFORMATION, FIRST_DAY_SUMMARY","eligibility_timing, hindsight_features",high,,207,full
+E10,True,True,provenance,POST_OUTCOME_INSTANCE,outcome_timing,critical,,207,full
+E11,True,True,provenance,PREPROCESSING_FIT,preprocessing_fit,critical,,207,full
+E12,True,True,provenance,PREPROCESSING_FIT,feature_selection,high,,207,full
+E13,True,True,data,SYNTHETIC_IN_EVALUATION,synthetic_samples,critical,,207,full
+E14,True,True,provenance,EVALUATION_REUSE,threshold_selection,medium,,207,full
+E15,True,True,provenance,EVALUATION_REUSE,model_selection,high,,207,full
+E16,True,True,data,SPLIT_ORDER,temporal_order,high,,207,full
+E17,True,True,data,SITE_OVERLAP,site_overlap,critical,,207,full
+S01,True,True,provenance,COHORT_OUTCOME_COMPLETENESS,cohort_selection,medium,,207,full
+S02,True,True,provenance,LABEL_ASCERTAINMENT,label_ascertainment,medium,,207,full
+E01,True,True,data,ENTITY_OVERLAP,entity_overlap,high,,208,table
+E02,False,False,,,,,,208,table
+E03,False,False,,,,,,208,table
+E04,False,False,,,,,,208,table
+E05,True,True,data,HINDSIGHT_VARIABLE,hindsight_features,medium,,208,table
+E06,True,True,data,OUTCOME_ENCODING,"hindsight_features, single_feature_dominance",critical,,208,table
+E07,False,False,,,,,OUTCOME_PROXY,208,table
+E08,True,True,data,OUTCOME_PROXY,outcome_proxies,high,,208,table
+E09,True,True,data,FIRST_DAY_SUMMARY,hindsight_features,high,,208,table
+E10,False,False,,,,,,208,table
+E11,False,False,,,,,,208,table
+E12,False,False,,,,,,208,table
+E13,True,True,data,SYNTHETIC_IN_EVALUATION,synthetic_samples,critical,,208,table
+E14,False,False,,,,,,208,table
+E15,False,False,,,,,,208,table
+E16,True,True,data,SPLIT_ORDER,temporal_order,high,,208,table
+E17,True,True,data,SITE_OVERLAP,site_overlap,critical,,208,table
+S01,False,False,,,,,,208,table
+S02,False,False,,,,,,208,table
+E01,True,True,data,ENTITY_OVERLAP,entity_overlap,high,,208,full
+E02,True,True,provenance,FUTURE_EVENT,"event_timing, truncation_invariance",critical,"AVAILABILITY_LAG, INTERVAL_CROSSING",208,full
+E03,True,True,provenance,AVAILABILITY_LAG,event_timing,high,FUTURE_EVENT,208,full
+E04,True,True,provenance,INTERVAL_CROSSING,event_timing,medium,FUTURE_EVENT,208,full
+E05,True,True,provenance,HINDSIGHT_VARIABLE,hindsight_features,critical,,208,full
+E06,True,True,data,OUTCOME_ENCODING,"hindsight_features, single_feature_dominance",critical,,208,full
+E07,True,True,provenance,UNDATED_SOURCE,hindsight_features,critical,OUTCOME_PROXY,208,full
+E08,True,True,data,OUTCOME_PROXY,outcome_proxies,high,,208,full
+E09,True,True,provenance,"COHORT_FUTURE_INFORMATION, FIRST_DAY_SUMMARY","eligibility_timing, hindsight_features",high,,208,full
+E10,True,True,provenance,POST_OUTCOME_INSTANCE,outcome_timing,critical,,208,full
+E11,True,True,provenance,PREPROCESSING_FIT,preprocessing_fit,critical,,208,full
+E12,True,True,provenance,PREPROCESSING_FIT,feature_selection,high,,208,full
+E13,True,True,data,SYNTHETIC_IN_EVALUATION,synthetic_samples,critical,,208,full
+E14,True,True,provenance,EVALUATION_REUSE,threshold_selection,medium,,208,full
+E15,True,True,provenance,EVALUATION_REUSE,model_selection,high,,208,full
+E16,True,True,data,SPLIT_ORDER,temporal_order,high,,208,full
+E17,True,True,data,SITE_OVERLAP,site_overlap,critical,,208,full
+S01,True,True,provenance,COHORT_OUTCOME_COMPLETENESS,cohort_selection,medium,,208,full
+S02,True,True,provenance,LABEL_ASCERTAINMENT,label_ascertainment,medium,,208,full
+E01,True,True,data,ENTITY_OVERLAP,entity_overlap,high,,209,table
+E02,False,False,,,,,,209,table
+E03,False,False,,,,,,209,table
+E04,False,False,,,,,,209,table
+E05,True,True,data,HINDSIGHT_VARIABLE,hindsight_features,medium,,209,table
+E06,True,True,data,OUTCOME_ENCODING,"hindsight_features, single_feature_dominance",critical,,209,table
+E07,False,False,,,,,OUTCOME_PROXY,209,table
+E08,True,True,data,OUTCOME_PROXY,outcome_proxies,high,,209,table
+E09,True,True,data,FIRST_DAY_SUMMARY,hindsight_features,high,,209,table
+E10,False,False,,,,,,209,table
+E11,False,False,,,,,,209,table
+E12,False,False,,,,,,209,table
+E13,True,True,data,SYNTHETIC_IN_EVALUATION,synthetic_samples,critical,,209,table
+E14,False,False,,,,,,209,table
+E15,False,False,,,,,,209,table
+E16,True,True,data,SPLIT_ORDER,temporal_order,high,,209,table
+E17,True,True,data,SITE_OVERLAP,site_overlap,critical,,209,table
+S01,False,False,,,,,,209,table
+S02,False,False,,,,,,209,table
+E01,True,True,data,ENTITY_OVERLAP,entity_overlap,high,,209,full
+E02,True,True,provenance,FUTURE_EVENT,"event_timing, truncation_invariance",critical,"AVAILABILITY_LAG, INTERVAL_CROSSING",209,full
+E03,True,True,provenance,AVAILABILITY_LAG,event_timing,high,FUTURE_EVENT,209,full
+E04,True,True,provenance,INTERVAL_CROSSING,event_timing,medium,FUTURE_EVENT,209,full
+E05,True,True,provenance,HINDSIGHT_VARIABLE,hindsight_features,critical,,209,full
+E06,True,True,data,OUTCOME_ENCODING,"hindsight_features, single_feature_dominance",critical,,209,full
+E07,True,True,provenance,UNDATED_SOURCE,hindsight_features,critical,OUTCOME_PROXY,209,full
+E08,True,True,data,OUTCOME_PROXY,outcome_proxies,high,,209,full
+E09,True,True,provenance,"COHORT_FUTURE_INFORMATION, FIRST_DAY_SUMMARY","eligibility_timing, hindsight_features",high,,209,full
+E10,True,True,provenance,POST_OUTCOME_INSTANCE,outcome_timing,critical,,209,full
+E11,True,True,provenance,PREPROCESSING_FIT,preprocessing_fit,critical,,209,full
+E12,True,True,provenance,PREPROCESSING_FIT,feature_selection,high,,209,full
+E13,True,True,data,SYNTHETIC_IN_EVALUATION,synthetic_samples,critical,,209,full
+E14,True,True,provenance,EVALUATION_REUSE,threshold_selection,medium,,209,full
+E15,True,True,provenance,EVALUATION_REUSE,model_selection,high,,209,full
+E16,True,True,data,SPLIT_ORDER,temporal_order,high,,209,full
+E17,True,True,data,SITE_OVERLAP,site_overlap,critical,,209,full
+S01,True,True,provenance,COHORT_OUTCOME_COMPLETENESS,cohort_selection,medium,,209,full
+S02,True,True,provenance,LABEL_ASCERTAINMENT,label_ascertainment,medium,,209,full
+E01,True,True,data,ENTITY_OVERLAP,entity_overlap,high,,210,table
+E02,False,False,,,,,,210,table
+E03,False,False,,,,,,210,table
+E04,False,False,,,,,,210,table
+E05,True,True,data,HINDSIGHT_VARIABLE,hindsight_features,medium,,210,table
+E06,True,True,data,OUTCOME_ENCODING,"hindsight_features, single_feature_dominance",critical,,210,table
+E07,False,False,,,,,OUTCOME_PROXY,210,table
+E08,True,True,data,OUTCOME_PROXY,outcome_proxies,high,,210,table
+E09,True,True,data,FIRST_DAY_SUMMARY,hindsight_features,high,,210,table
+E10,False,False,,,,,,210,table
+E11,False,False,,,,,,210,table
+E12,False,False,,,,,,210,table
+E13,True,True,data,SYNTHETIC_IN_EVALUATION,synthetic_samples,critical,,210,table
+E14,False,False,,,,,,210,table
+E15,False,False,,,,,,210,table
+E16,True,True,data,SPLIT_ORDER,temporal_order,high,,210,table
+E17,True,True,data,SITE_OVERLAP,site_overlap,critical,,210,table
+S01,False,False,,,,,,210,table
+S02,False,False,,,,,,210,table
+E01,True,True,data,ENTITY_OVERLAP,entity_overlap,high,,210,full
+E02,True,True,provenance,FUTURE_EVENT,"event_timing, truncation_invariance",critical,"AVAILABILITY_LAG, INTERVAL_CROSSING",210,full
+E03,True,True,provenance,AVAILABILITY_LAG,event_timing,high,FUTURE_EVENT,210,full
+E04,True,True,provenance,INTERVAL_CROSSING,event_timing,medium,FUTURE_EVENT,210,full
+E05,True,True,provenance,HINDSIGHT_VARIABLE,hindsight_features,critical,,210,full
+E06,True,True,data,OUTCOME_ENCODING,"hindsight_features, single_feature_dominance",critical,,210,full
+E07,True,True,provenance,UNDATED_SOURCE,hindsight_features,critical,OUTCOME_PROXY,210,full
+E08,True,True,data,OUTCOME_PROXY,outcome_proxies,high,,210,full
+E09,True,True,provenance,"COHORT_FUTURE_INFORMATION, FIRST_DAY_SUMMARY","eligibility_timing, hindsight_features",high,,210,full
+E10,True,True,provenance,POST_OUTCOME_INSTANCE,outcome_timing,critical,,210,full
+E11,True,True,provenance,PREPROCESSING_FIT,preprocessing_fit,critical,,210,full
+E12,True,True,provenance,PREPROCESSING_FIT,feature_selection,high,,210,full
+E13,True,True,data,SYNTHETIC_IN_EVALUATION,synthetic_samples,critical,,210,full
+E14,True,True,provenance,EVALUATION_REUSE,threshold_selection,medium,,210,full
+E15,True,True,provenance,EVALUATION_REUSE,model_selection,high,,210,full
+E16,True,True,data,SPLIT_ORDER,temporal_order,high,,210,full
+E17,True,True,data,SITE_OVERLAP,site_overlap,critical,,210,full
+S01,True,True,provenance,COHORT_OUTCOME_COMPLETENESS,cohort_selection,medium,,210,full
+S02,True,True,provenance,LABEL_ASCERTAINMENT,label_ascertainment,medium,,210,full
+E01,True,True,data,ENTITY_OVERLAP,entity_overlap,high,,211,table
+E02,False,False,,,,,,211,table
+E03,False,False,,,,,,211,table
+E04,False,False,,,,,,211,table
+E05,True,True,data,HINDSIGHT_VARIABLE,hindsight_features,medium,,211,table
+E06,True,True,data,OUTCOME_ENCODING,"hindsight_features, single_feature_dominance",critical,,211,table
+E07,False,False,,,,,OUTCOME_PROXY,211,table
+E08,True,True,data,OUTCOME_PROXY,outcome_proxies,high,,211,table
+E09,True,True,data,FIRST_DAY_SUMMARY,hindsight_features,high,,211,table
+E10,False,False,,,,,,211,table
+E11,False,False,,,,,,211,table
+E12,False,False,,,,,,211,table
+E13,True,True,data,SYNTHETIC_IN_EVALUATION,synthetic_samples,critical,,211,table
+E14,False,False,,,,,,211,table
+E15,False,False,,,,,,211,table
+E16,True,True,data,SPLIT_ORDER,temporal_order,high,,211,table
+E17,True,True,data,SITE_OVERLAP,site_overlap,critical,,211,table
+S01,False,False,,,,,,211,table
+S02,False,False,,,,,,211,table
+E01,True,True,data,ENTITY_OVERLAP,entity_overlap,high,,211,full
+E02,True,True,provenance,FUTURE_EVENT,"event_timing, truncation_invariance",critical,"AVAILABILITY_LAG, INTERVAL_CROSSING",211,full
+E03,True,True,provenance,AVAILABILITY_LAG,event_timing,high,FUTURE_EVENT,211,full
+E04,True,True,provenance,INTERVAL_CROSSING,event_timing,medium,FUTURE_EVENT,211,full
+E05,True,True,provenance,HINDSIGHT_VARIABLE,hindsight_features,critical,,211,full
+E06,True,True,data,OUTCOME_ENCODING,"hindsight_features, single_feature_dominance",critical,,211,full
+E07,True,True,provenance,UNDATED_SOURCE,hindsight_features,critical,OUTCOME_PROXY,211,full
+E08,True,True,data,OUTCOME_PROXY,outcome_proxies,high,,211,full
+E09,True,True,provenance,"COHORT_FUTURE_INFORMATION, FIRST_DAY_SUMMARY","eligibility_timing, hindsight_features",high,,211,full
+E10,True,True,provenance,POST_OUTCOME_INSTANCE,outcome_timing,critical,,211,full
+E11,True,True,provenance,PREPROCESSING_FIT,preprocessing_fit,critical,,211,full
+E12,True,True,provenance,PREPROCESSING_FIT,feature_selection,high,,211,full
+E13,True,True,data,SYNTHETIC_IN_EVALUATION,synthetic_samples,critical,,211,full
+E14,True,True,provenance,EVALUATION_REUSE,threshold_selection,medium,,211,full
+E15,True,True,provenance,EVALUATION_REUSE,model_selection,high,,211,full
+E16,True,True,data,SPLIT_ORDER,temporal_order,high,,211,full
+E17,True,True,data,SITE_OVERLAP,site_overlap,critical,,211,full
+S01,True,True,provenance,COHORT_OUTCOME_COMPLETENESS,cohort_selection,medium,,211,full
+S02,True,True,provenance,LABEL_ASCERTAINMENT,label_ascertainment,medium,,211,full
+E01,True,True,data,ENTITY_OVERLAP,entity_overlap,high,,212,table
+E02,False,False,,,,,,212,table
+E03,False,False,,,,,,212,table
+E04,False,False,,,,,,212,table
+E05,True,True,data,HINDSIGHT_VARIABLE,hindsight_features,medium,,212,table
+E06,True,True,data,OUTCOME_ENCODING,"hindsight_features, single_feature_dominance",critical,,212,table
+E07,False,False,,,,,OUTCOME_PROXY,212,table
+E08,True,True,data,OUTCOME_PROXY,outcome_proxies,high,,212,table
+E09,True,True,data,FIRST_DAY_SUMMARY,hindsight_features,high,,212,table
+E10,False,False,,,,,,212,table
+E11,False,False,,,,,,212,table
+E12,False,False,,,,,,212,table
+E13,True,True,data,SYNTHETIC_IN_EVALUATION,synthetic_samples,critical,,212,table
+E14,False,False,,,,,,212,table
+E15,False,False,,,,,,212,table
+E16,True,True,data,SPLIT_ORDER,temporal_order,high,,212,table
+E17,True,True,data,SITE_OVERLAP,site_overlap,critical,,212,table
+S01,False,False,,,,,,212,table
+S02,False,False,,,,,,212,table
+E01,True,True,data,ENTITY_OVERLAP,entity_overlap,high,,212,full
+E02,True,True,provenance,FUTURE_EVENT,"event_timing, truncation_invariance",critical,"AVAILABILITY_LAG, INTERVAL_CROSSING",212,full
+E03,True,True,provenance,AVAILABILITY_LAG,event_timing,high,FUTURE_EVENT,212,full
+E04,True,True,provenance,INTERVAL_CROSSING,event_timing,medium,FUTURE_EVENT,212,full
+E05,True,True,provenance,HINDSIGHT_VARIABLE,hindsight_features,critical,,212,full
+E06,True,True,data,OUTCOME_ENCODING,"hindsight_features, single_feature_dominance",critical,,212,full
+E07,True,True,provenance,UNDATED_SOURCE,hindsight_features,critical,OUTCOME_PROXY,212,full
+E08,True,True,data,OUTCOME_PROXY,outcome_proxies,high,,212,full
+E09,True,True,provenance,"COHORT_FUTURE_INFORMATION, FIRST_DAY_SUMMARY","eligibility_timing, hindsight_features",high,,212,full
+E10,True,True,provenance,POST_OUTCOME_INSTANCE,outcome_timing,critical,,212,full
+E11,True,True,provenance,PREPROCESSING_FIT,preprocessing_fit,critical,,212,full
+E12,True,True,provenance,PREPROCESSING_FIT,feature_selection,high,,212,full
+E13,True,True,data,SYNTHETIC_IN_EVALUATION,synthetic_samples,critical,,212,full
+E14,True,True,provenance,EVALUATION_REUSE,threshold_selection,medium,,212,full
+E15,True,True,provenance,EVALUATION_REUSE,model_selection,high,,212,full
+E16,True,True,data,SPLIT_ORDER,temporal_order,high,,212,full
+E17,True,True,data,SITE_OVERLAP,site_overlap,critical,,212,full
+S01,True,True,provenance,COHORT_OUTCOME_COMPLETENESS,cohort_selection,medium,,212,full
+S02,True,True,provenance,LABEL_ASCERTAINMENT,label_ascertainment,medium,,212,full
+E01,True,True,data,ENTITY_OVERLAP,entity_overlap,high,,213,table
+E02,False,False,,,,,,213,table
+E03,False,False,,,,,,213,table
+E04,False,False,,,,,,213,table
+E05,True,True,data,HINDSIGHT_VARIABLE,hindsight_features,medium,,213,table
+E06,True,True,data,OUTCOME_ENCODING,"hindsight_features, single_feature_dominance",critical,,213,table
+E07,False,False,,,,,OUTCOME_PROXY,213,table
+E08,True,True,data,OUTCOME_PROXY,outcome_proxies,high,,213,table
+E09,True,True,data,FIRST_DAY_SUMMARY,hindsight_features,high,,213,table
+E10,False,False,,,,,,213,table
+E11,False,False,,,,,,213,table
+E12,False,False,,,,,,213,table
+E13,True,True,data,SYNTHETIC_IN_EVALUATION,synthetic_samples,medium,,213,table
+E14,False,False,,,,,,213,table
+E15,False,False,,,,,,213,table
+E16,True,True,data,SPLIT_ORDER,temporal_order,high,,213,table
+E17,True,True,data,SITE_OVERLAP,site_overlap,critical,,213,table
+S01,False,False,,,,,,213,table
+S02,False,False,,,,,,213,table
+E01,True,True,data,ENTITY_OVERLAP,entity_overlap,high,,213,full
+E02,True,True,provenance,FUTURE_EVENT,"event_timing, truncation_invariance",critical,"AVAILABILITY_LAG, INTERVAL_CROSSING",213,full
+E03,True,True,provenance,AVAILABILITY_LAG,event_timing,high,FUTURE_EVENT,213,full
+E04,True,True,provenance,INTERVAL_CROSSING,event_timing,medium,FUTURE_EVENT,213,full
+E05,True,True,provenance,HINDSIGHT_VARIABLE,hindsight_features,critical,,213,full
+E06,True,True,data,OUTCOME_ENCODING,"hindsight_features, single_feature_dominance",critical,,213,full
+E07,True,True,provenance,UNDATED_SOURCE,hindsight_features,critical,OUTCOME_PROXY,213,full
+E08,True,True,data,OUTCOME_PROXY,outcome_proxies,high,,213,full
+E09,True,True,provenance,"COHORT_FUTURE_INFORMATION, FIRST_DAY_SUMMARY","eligibility_timing, hindsight_features",high,,213,full
+E10,True,True,provenance,POST_OUTCOME_INSTANCE,outcome_timing,critical,,213,full
+E11,True,True,provenance,PREPROCESSING_FIT,preprocessing_fit,critical,,213,full
+E12,True,True,provenance,PREPROCESSING_FIT,feature_selection,high,,213,full
+E13,True,True,data,SYNTHETIC_IN_EVALUATION,synthetic_samples,medium,,213,full
+E14,True,True,provenance,EVALUATION_REUSE,threshold_selection,medium,,213,full
+E15,True,True,provenance,EVALUATION_REUSE,model_selection,high,,213,full
+E16,True,True,data,SPLIT_ORDER,temporal_order,high,,213,full
+E17,True,True,data,SITE_OVERLAP,site_overlap,critical,,213,full
+S01,True,True,provenance,COHORT_OUTCOME_COMPLETENESS,cohort_selection,medium,,213,full
+S02,True,True,provenance,LABEL_ASCERTAINMENT,label_ascertainment,medium,,213,full
+E01,True,True,data,ENTITY_OVERLAP,entity_overlap,high,,214,table
+E02,False,False,,,,,,214,table
+E03,False,False,,,,,,214,table
+E04,False,False,,,,,,214,table
+E05,True,True,data,HINDSIGHT_VARIABLE,hindsight_features,medium,,214,table
+E06,True,True,data,OUTCOME_ENCODING,"hindsight_features, single_feature_dominance",critical,,214,table
+E07,False,False,,,,,OUTCOME_PROXY,214,table
+E08,True,True,data,OUTCOME_PROXY,outcome_proxies,high,,214,table
+E09,True,True,data,FIRST_DAY_SUMMARY,hindsight_features,high,,214,table
+E10,False,False,,,,,,214,table
+E11,False,False,,,,,,214,table
+E12,False,False,,,,,,214,table
+E13,False,False,,,,,,214,table
+E14,False,False,,,,,,214,table
+E15,False,False,,,,,,214,table
+E16,True,True,data,SPLIT_ORDER,temporal_order,high,,214,table
+E17,True,True,data,SITE_OVERLAP,site_overlap,critical,,214,table
+S01,False,False,,,,,,214,table
+S02,False,False,,,,,,214,table
+E01,True,True,data,ENTITY_OVERLAP,entity_overlap,high,,214,full
+E02,True,True,provenance,FUTURE_EVENT,"event_timing, truncation_invariance",critical,"AVAILABILITY_LAG, INTERVAL_CROSSING",214,full
+E03,True,True,provenance,AVAILABILITY_LAG,event_timing,high,FUTURE_EVENT,214,full
+E04,True,True,provenance,INTERVAL_CROSSING,event_timing,medium,FUTURE_EVENT,214,full
+E05,True,True,provenance,HINDSIGHT_VARIABLE,hindsight_features,critical,,214,full
+E06,True,True,data,OUTCOME_ENCODING,"hindsight_features, single_feature_dominance",critical,,214,full
+E07,True,True,provenance,UNDATED_SOURCE,hindsight_features,critical,OUTCOME_PROXY,214,full
+E08,True,True,data,OUTCOME_PROXY,outcome_proxies,high,,214,full
+E09,True,True,provenance,"COHORT_FUTURE_INFORMATION, FIRST_DAY_SUMMARY","eligibility_timing, hindsight_features",high,,214,full
+E10,True,True,provenance,POST_OUTCOME_INSTANCE,outcome_timing,critical,,214,full
+E11,True,True,provenance,PREPROCESSING_FIT,preprocessing_fit,critical,,214,full
+E12,True,True,provenance,PREPROCESSING_FIT,feature_selection,high,,214,full
+E13,False,False,,,,,,214,full
+E14,True,True,provenance,EVALUATION_REUSE,threshold_selection,medium,,214,full
+E15,True,True,provenance,EVALUATION_REUSE,model_selection,high,,214,full
+E16,True,True,data,SPLIT_ORDER,temporal_order,high,,214,full
+E17,True,True,data,SITE_OVERLAP,site_overlap,critical,,214,full
+S01,True,True,provenance,COHORT_OUTCOME_COMPLETENESS,cohort_selection,medium,,214,full
+S02,True,True,provenance,LABEL_ASCERTAINMENT,label_ascertainment,medium,,214,full
+E01,True,True,data,ENTITY_OVERLAP,entity_overlap,high,,215,table
+E02,False,False,,,,,,215,table
+E03,False,False,,,,,,215,table
+E04,False,False,,,,,,215,table
+E05,True,True,data,HINDSIGHT_VARIABLE,hindsight_features,medium,,215,table
+E06,True,True,data,OUTCOME_ENCODING,"hindsight_features, single_feature_dominance",critical,,215,table
+E07,False,False,,,,,OUTCOME_PROXY,215,table
+E08,True,True,data,OUTCOME_PROXY,outcome_proxies,high,,215,table
+E09,True,True,data,FIRST_DAY_SUMMARY,hindsight_features,high,,215,table
+E10,False,False,,,,,,215,table
+E11,False,False,,,,,,215,table
+E12,False,False,,,,,,215,table
+E13,True,True,data,SYNTHETIC_IN_EVALUATION,synthetic_samples,critical,,215,table
+E14,False,False,,,,,,215,table
+E15,False,False,,,,,,215,table
+E16,True,True,data,SPLIT_ORDER,temporal_order,high,,215,table
+E17,True,True,data,SITE_OVERLAP,site_overlap,critical,,215,table
+S01,False,False,,,,,,215,table
+S02,False,False,,,,,,215,table
+E01,True,True,data,ENTITY_OVERLAP,entity_overlap,high,,215,full
+E02,True,True,provenance,FUTURE_EVENT,"event_timing, truncation_invariance",critical,"AVAILABILITY_LAG, INTERVAL_CROSSING",215,full
+E03,True,True,provenance,AVAILABILITY_LAG,event_timing,high,FUTURE_EVENT,215,full
+E04,True,True,provenance,INTERVAL_CROSSING,event_timing,medium,FUTURE_EVENT,215,full
+E05,True,True,provenance,HINDSIGHT_VARIABLE,hindsight_features,critical,,215,full
+E06,True,True,data,OUTCOME_ENCODING,"hindsight_features, single_feature_dominance",critical,,215,full
+E07,True,True,provenance,UNDATED_SOURCE,hindsight_features,critical,OUTCOME_PROXY,215,full
+E08,True,True,data,OUTCOME_PROXY,outcome_proxies,high,,215,full
+E09,True,True,provenance,"COHORT_FUTURE_INFORMATION, FIRST_DAY_SUMMARY","eligibility_timing, hindsight_features",high,,215,full
+E10,True,True,provenance,POST_OUTCOME_INSTANCE,outcome_timing,critical,,215,full
+E11,True,True,provenance,PREPROCESSING_FIT,preprocessing_fit,critical,,215,full
+E12,True,True,provenance,PREPROCESSING_FIT,feature_selection,high,,215,full
+E13,True,True,data,SYNTHETIC_IN_EVALUATION,synthetic_samples,critical,,215,full
+E14,True,True,provenance,EVALUATION_REUSE,threshold_selection,medium,,215,full
+E15,True,True,provenance,EVALUATION_REUSE,model_selection,high,,215,full
+E16,True,True,data,SPLIT_ORDER,temporal_order,high,,215,full
+E17,True,True,data,SITE_OVERLAP,site_overlap,critical,,215,full
+S01,True,True,provenance,COHORT_OUTCOME_COMPLETENESS,cohort_selection,medium,,215,full
+S02,True,True,provenance,LABEL_ASCERTAINMENT,label_ascertainment,medium,,215,full
+E01,True,True,data,ENTITY_OVERLAP,entity_overlap,high,,216,table
+E02,False,False,,,,,,216,table
+E03,False,False,,,,,,216,table
+E04,False,False,,,,,,216,table
+E05,True,True,data,HINDSIGHT_VARIABLE,hindsight_features,medium,,216,table
+E06,True,True,data,OUTCOME_ENCODING,"hindsight_features, single_feature_dominance",critical,,216,table
+E07,False,False,,,,,OUTCOME_PROXY,216,table
+E08,True,True,data,OUTCOME_PROXY,outcome_proxies,high,,216,table
+E09,True,True,data,FIRST_DAY_SUMMARY,hindsight_features,high,,216,table
+E10,False,False,,,,,,216,table
+E11,False,False,,,,,,216,table
+E12,False,False,,,,,,216,table
+E13,True,True,data,SYNTHETIC_IN_EVALUATION,synthetic_samples,medium,,216,table
+E14,False,False,,,,,,216,table
+E15,False,False,,,,,,216,table
+E16,True,True,data,SPLIT_ORDER,temporal_order,high,,216,table
+E17,True,True,data,SITE_OVERLAP,site_overlap,critical,,216,table
+S01,False,False,,,,,,216,table
+S02,False,False,,,,,,216,table
+E01,True,True,data,ENTITY_OVERLAP,entity_overlap,high,,216,full
+E02,True,True,provenance,FUTURE_EVENT,"event_timing, truncation_invariance",critical,"AVAILABILITY_LAG, INTERVAL_CROSSING",216,full
+E03,True,True,provenance,AVAILABILITY_LAG,event_timing,high,FUTURE_EVENT,216,full
+E04,True,True,provenance,INTERVAL_CROSSING,event_timing,medium,FUTURE_EVENT,216,full
+E05,True,True,provenance,HINDSIGHT_VARIABLE,hindsight_features,critical,,216,full
+E06,True,True,data,OUTCOME_ENCODING,"hindsight_features, single_feature_dominance",critical,,216,full
+E07,True,True,provenance,UNDATED_SOURCE,hindsight_features,critical,OUTCOME_PROXY,216,full
+E08,True,True,data,OUTCOME_PROXY,outcome_proxies,high,,216,full
+E09,True,True,provenance,"COHORT_FUTURE_INFORMATION, FIRST_DAY_SUMMARY","eligibility_timing, hindsight_features",high,,216,full
+E10,True,True,provenance,POST_OUTCOME_INSTANCE,outcome_timing,critical,,216,full
+E11,True,True,provenance,PREPROCESSING_FIT,preprocessing_fit,critical,,216,full
+E12,True,True,provenance,PREPROCESSING_FIT,feature_selection,high,,216,full
+E13,True,True,data,SYNTHETIC_IN_EVALUATION,synthetic_samples,medium,,216,full
+E14,True,True,provenance,EVALUATION_REUSE,threshold_selection,medium,,216,full
+E15,True,True,provenance,EVALUATION_REUSE,model_selection,high,,216,full
+E16,True,True,data,SPLIT_ORDER,temporal_order,high,,216,full
+E17,True,True,data,SITE_OVERLAP,site_overlap,critical,,216,full
+S01,True,True,provenance,COHORT_OUTCOME_COMPLETENESS,cohort_selection,medium,,216,full
+S02,True,True,provenance,LABEL_ASCERTAINMENT,label_ascertainment,medium,,216,full
+E01,True,True,data,ENTITY_OVERLAP,entity_overlap,high,,217,table
+E02,False,False,,,,,,217,table
+E03,False,False,,,,,,217,table
+E04,False,False,,,,,,217,table
+E05,True,True,data,HINDSIGHT_VARIABLE,hindsight_features,medium,,217,table
+E06,True,True,data,OUTCOME_ENCODING,"hindsight_features, single_feature_dominance",critical,,217,table
+E07,False,False,,,,,OUTCOME_PROXY,217,table
+E08,True,True,data,OUTCOME_PROXY,outcome_proxies,high,,217,table
+E09,True,True,data,FIRST_DAY_SUMMARY,hindsight_features,high,,217,table
+E10,False,False,,,,,,217,table
+E11,False,False,,,,,,217,table
+E12,False,False,,,,,,217,table
+E13,True,True,data,SYNTHETIC_IN_EVALUATION,synthetic_samples,critical,,217,table
+E14,False,False,,,,,,217,table
+E15,False,False,,,,,,217,table
+E16,True,True,data,SPLIT_ORDER,temporal_order,high,,217,table
+E17,True,True,data,SITE_OVERLAP,site_overlap,critical,,217,table
+S01,False,False,,,,,,217,table
+S02,False,False,,,,,,217,table
+E01,True,True,data,ENTITY_OVERLAP,entity_overlap,high,,217,full
+E02,True,True,provenance,FUTURE_EVENT,"event_timing, truncation_invariance",critical,"AVAILABILITY_LAG, INTERVAL_CROSSING",217,full
+E03,True,True,provenance,AVAILABILITY_LAG,event_timing,high,FUTURE_EVENT,217,full
+E04,True,True,provenance,INTERVAL_CROSSING,event_timing,medium,FUTURE_EVENT,217,full
+E05,True,True,provenance,HINDSIGHT_VARIABLE,hindsight_features,critical,,217,full
+E06,True,True,data,OUTCOME_ENCODING,"hindsight_features, single_feature_dominance",critical,,217,full
+E07,True,True,provenance,UNDATED_SOURCE,hindsight_features,critical,OUTCOME_PROXY,217,full
+E08,True,True,data,OUTCOME_PROXY,outcome_proxies,high,,217,full
+E09,True,True,provenance,"COHORT_FUTURE_INFORMATION, FIRST_DAY_SUMMARY","eligibility_timing, hindsight_features",high,,217,full
+E10,True,True,provenance,POST_OUTCOME_INSTANCE,outcome_timing,critical,,217,full
+E11,True,True,provenance,PREPROCESSING_FIT,preprocessing_fit,critical,,217,full
+E12,True,True,provenance,PREPROCESSING_FIT,feature_selection,high,,217,full
+E13,True,True,data,SYNTHETIC_IN_EVALUATION,synthetic_samples,critical,,217,full
+E14,True,True,provenance,EVALUATION_REUSE,threshold_selection,medium,,217,full
+E15,True,True,provenance,EVALUATION_REUSE,model_selection,high,,217,full
+E16,True,True,data,SPLIT_ORDER,temporal_order,high,,217,full
+E17,True,True,data,SITE_OVERLAP,site_overlap,critical,,217,full
+S01,True,True,provenance,COHORT_OUTCOME_COMPLETENESS,cohort_selection,medium,,217,full
+S02,True,True,provenance,LABEL_ASCERTAINMENT,label_ascertainment,medium,,217,full
+E01,True,True,data,ENTITY_OVERLAP,entity_overlap,high,,218,table
+E02,False,False,,,,,,218,table
+E03,False,False,,,,,,218,table
+E04,False,False,,,,,,218,table
+E05,True,True,data,HINDSIGHT_VARIABLE,hindsight_features,medium,,218,table
+E06,True,True,data,OUTCOME_ENCODING,"hindsight_features, single_feature_dominance",critical,,218,table
+E07,False,False,,,,,OUTCOME_PROXY,218,table
+E08,True,True,data,OUTCOME_PROXY,outcome_proxies,high,,218,table
+E09,True,True,data,FIRST_DAY_SUMMARY,hindsight_features,high,,218,table
+E10,False,False,,,,,,218,table
+E11,False,False,,,,,,218,table
+E12,False,False,,,,,,218,table
+E13,True,True,data,SYNTHETIC_IN_EVALUATION,synthetic_samples,critical,,218,table
+E14,False,False,,,,,,218,table
+E15,False,False,,,,,,218,table
+E16,True,True,data,SPLIT_ORDER,temporal_order,high,,218,table
+E17,True,True,data,SITE_OVERLAP,site_overlap,critical,,218,table
+S01,False,False,,,,,,218,table
+S02,False,False,,,,,,218,table
+E01,True,True,data,ENTITY_OVERLAP,entity_overlap,high,,218,full
+E02,True,True,provenance,FUTURE_EVENT,"event_timing, truncation_invariance",critical,"AVAILABILITY_LAG, INTERVAL_CROSSING",218,full
+E03,True,True,provenance,AVAILABILITY_LAG,event_timing,high,FUTURE_EVENT,218,full
+E04,True,True,provenance,INTERVAL_CROSSING,event_timing,medium,FUTURE_EVENT,218,full
+E05,True,True,provenance,HINDSIGHT_VARIABLE,hindsight_features,critical,,218,full
+E06,True,True,data,OUTCOME_ENCODING,"hindsight_features, single_feature_dominance",critical,,218,full
+E07,True,True,provenance,UNDATED_SOURCE,hindsight_features,critical,OUTCOME_PROXY,218,full
+E08,True,True,data,OUTCOME_PROXY,outcome_proxies,high,,218,full
+E09,True,True,provenance,"COHORT_FUTURE_INFORMATION, FIRST_DAY_SUMMARY","eligibility_timing, hindsight_features",high,,218,full
+E10,True,True,provenance,POST_OUTCOME_INSTANCE,outcome_timing,critical,,218,full
+E11,True,True,provenance,PREPROCESSING_FIT,preprocessing_fit,critical,,218,full
+E12,True,True,provenance,PREPROCESSING_FIT,feature_selection,high,,218,full
+E13,True,True,data,SYNTHETIC_IN_EVALUATION,synthetic_samples,critical,,218,full
+E14,True,True,provenance,EVALUATION_REUSE,threshold_selection,medium,,218,full
+E15,True,True,provenance,EVALUATION_REUSE,model_selection,high,,218,full
+E16,True,True,data,SPLIT_ORDER,temporal_order,high,,218,full
+E17,True,True,data,SITE_OVERLAP,site_overlap,critical,,218,full
+S01,True,True,provenance,COHORT_OUTCOME_COMPLETENESS,cohort_selection,medium,,218,full
+S02,True,True,provenance,LABEL_ASCERTAINMENT,label_ascertainment,medium,,218,full
+E01,True,True,data,ENTITY_OVERLAP,entity_overlap,high,,219,table
+E02,False,False,,,,,,219,table
+E03,False,False,,,,,,219,table
+E04,False,False,,,,,,219,table
+E05,True,True,data,HINDSIGHT_VARIABLE,hindsight_features,medium,,219,table
+E06,True,True,data,OUTCOME_ENCODING,"hindsight_features, single_feature_dominance",critical,,219,table
+E07,False,False,,,,,OUTCOME_PROXY,219,table
+E08,True,True,data,OUTCOME_PROXY,outcome_proxies,high,,219,table
+E09,True,True,data,FIRST_DAY_SUMMARY,hindsight_features,high,,219,table
+E10,False,False,,,,,,219,table
+E11,False,False,,,,,,219,table
+E12,False,False,,,,,,219,table
+E13,True,True,data,SYNTHETIC_IN_EVALUATION,synthetic_samples,medium,,219,table
+E14,False,False,,,,,,219,table
+E15,False,False,,,,,,219,table
+E16,True,True,data,SPLIT_ORDER,temporal_order,high,,219,table
+E17,True,True,data,SITE_OVERLAP,site_overlap,critical,,219,table
+S01,False,False,,,,,,219,table
+S02,False,False,,,,,,219,table
+E01,True,True,data,ENTITY_OVERLAP,entity_overlap,high,,219,full
+E02,True,True,provenance,FUTURE_EVENT,"event_timing, truncation_invariance",critical,"AVAILABILITY_LAG, INTERVAL_CROSSING",219,full
+E03,True,True,provenance,AVAILABILITY_LAG,event_timing,high,FUTURE_EVENT,219,full
+E04,True,True,provenance,INTERVAL_CROSSING,event_timing,medium,FUTURE_EVENT,219,full
+E05,True,True,provenance,HINDSIGHT_VARIABLE,hindsight_features,critical,,219,full
+E06,True,True,data,OUTCOME_ENCODING,"hindsight_features, single_feature_dominance",critical,,219,full
+E07,True,True,provenance,UNDATED_SOURCE,hindsight_features,critical,OUTCOME_PROXY,219,full
+E08,True,True,data,OUTCOME_PROXY,outcome_proxies,high,,219,full
+E09,True,True,provenance,"COHORT_FUTURE_INFORMATION, FIRST_DAY_SUMMARY","eligibility_timing, hindsight_features",high,,219,full
+E10,True,True,provenance,POST_OUTCOME_INSTANCE,outcome_timing,critical,,219,full
+E11,True,True,provenance,PREPROCESSING_FIT,preprocessing_fit,critical,,219,full
+E12,True,True,provenance,PREPROCESSING_FIT,feature_selection,high,,219,full
+E13,True,True,data,SYNTHETIC_IN_EVALUATION,synthetic_samples,medium,,219,full
+E14,True,True,provenance,EVALUATION_REUSE,threshold_selection,medium,,219,full
+E15,True,True,provenance,EVALUATION_REUSE,model_selection,high,,219,full
+E16,True,True,data,SPLIT_ORDER,temporal_order,high,,219,full
+E17,True,True,data,SITE_OVERLAP,site_overlap,critical,,219,full
+S01,True,True,provenance,COHORT_OUTCOME_COMPLETENESS,cohort_selection,medium,,219,full
+S02,True,True,provenance,LABEL_ASCERTAINMENT,label_ascertainment,medium,,219,full
+E01,True,True,data,ENTITY_OVERLAP,entity_overlap,high,,220,table
+E02,False,False,,,,,,220,table
+E03,False,False,,,,,,220,table
+E04,False,False,,,,,,220,table
+E05,True,True,data,HINDSIGHT_VARIABLE,hindsight_features,medium,,220,table
+E06,True,True,data,OUTCOME_ENCODING,"hindsight_features, single_feature_dominance",critical,,220,table
+E07,False,False,,,,,OUTCOME_PROXY,220,table
+E08,True,True,data,OUTCOME_PROXY,outcome_proxies,high,,220,table
+E09,True,True,data,FIRST_DAY_SUMMARY,hindsight_features,high,,220,table
+E10,False,False,,,,,,220,table
+E11,False,False,,,,,,220,table
+E12,False,False,,,,,,220,table
+E13,True,True,data,SYNTHETIC_IN_EVALUATION,synthetic_samples,critical,,220,table
+E14,False,False,,,,,,220,table
+E15,False,False,,,,,,220,table
+E16,True,True,data,SPLIT_ORDER,temporal_order,high,,220,table
+E17,True,True,data,SITE_OVERLAP,site_overlap,critical,,220,table
+S01,False,False,,,,,,220,table
+S02,False,False,,,,,,220,table
+E01,True,True,data,ENTITY_OVERLAP,entity_overlap,high,,220,full
+E02,True,True,provenance,FUTURE_EVENT,"event_timing, truncation_invariance",critical,"AVAILABILITY_LAG, INTERVAL_CROSSING",220,full
+E03,True,True,provenance,AVAILABILITY_LAG,event_timing,high,FUTURE_EVENT,220,full
+E04,True,True,provenance,INTERVAL_CROSSING,event_timing,medium,FUTURE_EVENT,220,full
+E05,True,True,provenance,HINDSIGHT_VARIABLE,hindsight_features,critical,,220,full
+E06,True,True,data,OUTCOME_ENCODING,"hindsight_features, single_feature_dominance",critical,,220,full
+E07,True,True,provenance,UNDATED_SOURCE,hindsight_features,critical,OUTCOME_PROXY,220,full
+E08,True,True,data,OUTCOME_PROXY,outcome_proxies,high,,220,full
+E09,True,True,provenance,"COHORT_FUTURE_INFORMATION, FIRST_DAY_SUMMARY","eligibility_timing, hindsight_features",high,,220,full
+E10,True,True,provenance,POST_OUTCOME_INSTANCE,outcome_timing,critical,,220,full
+E11,True,True,provenance,PREPROCESSING_FIT,preprocessing_fit,critical,,220,full
+E12,True,True,provenance,PREPROCESSING_FIT,feature_selection,high,,220,full
+E13,True,True,data,SYNTHETIC_IN_EVALUATION,synthetic_samples,critical,,220,full
+E14,True,True,provenance,EVALUATION_REUSE,threshold_selection,medium,,220,full
+E15,True,True,provenance,EVALUATION_REUSE,model_selection,high,,220,full
+E16,True,True,data,SPLIT_ORDER,temporal_order,high,,220,full
+E17,True,True,data,SITE_OVERLAP,site_overlap,critical,,220,full
+S01,True,True,provenance,COHORT_OUTCOME_COMPLETENESS,cohort_selection,medium,,220,full
+S02,True,True,provenance,LABEL_ASCERTAINMENT,label_ascertainment,medium,,220,full
