@@ -1,0 +1,10 @@
+field,class,available for a 24-h prediction,available for a 6-h prediction,share of stays with a value,AUROC alone for mortality
+apache_actual_hosp_mortality,observed outcome,never,no,0.842795,1
+apache_died_in_hospital,observed outcome,never,no,0.915928,1
+apache_actual_icu_mortality,observed outcome (ICU),never,no,0.842795,0.795548
+apache_actual_hosp_los,discharge-time field,never,no,0.842795,0.503882
+apache_actual_icu_los,discharge-time field,never,no,0.842795,0.636045
+apache_pred_hosp_mortality,first-day summary (prediction),at the end of the APACHE day (computation time not recorded),no,0.772556,0.831425
+apache_score,first-day summary,at the end of the APACHE day (computation time not recorded),no,0.836149,0.790596
+apache_aps,first-day summary,at the end of the APACHE day (computation time not recorded),no,0.836149,0.768135
+aps_creatinine,first-day summary (worst value),at the end of the APACHE day (computation time not recorded),no,0.766421,0.639117

@@ -1,0 +1,22 @@
+database,field,source,timing class,use
+mimic-iv,icu_los_days,icustays.los,discharge-time field,E05 discharge fields
+mimic-iv,hosp_discharge_min,admissions.dischtime,discharge-time field,E05 discharge fields
+mimic-iv,hosp_discharge_location,admissions.discharge_location,discharge-time field (encodes death),E05 discharge fields
+mimic-iv,"drg_severity, drg_mortality",drgcodes (APR),"undated, assigned after discharge",E05 discharge fields
+mimic-iv,"dx_same_<Charlson category>, dx_same_charlson_index, dx_same_n_codes",diagnoses_icd (current admission),"undated, assigned after discharge",E07 same-admission comorbidity codes
+mimic-iv,"dx_same_proxy, dx_same_dnr, dx_same_palliative",diagnoses_icd (current admission),"undated, assigned after discharge (outcome proxy)",E07 proxy subset / E08 family
+mimic-iv,"dx_prior_<Charlson category>, dx_prior_charlson_index, prior_admissions",diagnoses_icd (earlier admissions),known before the stay,E07r legitimate reference
+mimic-iv,code_limitation_any,chartevents 223758; poe 'Code status',timed; any time in the stay (includes after the prediction time),E08 outcome proxy
+mimic-iv,code_limitation_before_prediction,chartevents 223758; poe 'Code status',timed; documented by 24 h,E08b legitimate reference
+eicu,"unitdischargeoffset, hospitaldischargeoffset, unit/hospital discharge location, dischargeweight",patient,discharge-time field,E05 discharge fields
+eicu,"apache_actual_hosp_mortality, apache_actual_icu_mortality",apachePatientResult,observed outcome,E06 outcome encoding
+eicu,apache_died_in_hospital,apachePredVar.diedinhospital,observed outcome,E06 outcome encoding
+eicu,"apache_actual_icu_los, apache_actual_hosp_los, apache_unabridged_unit_los, apache_actual_vent_days",apachePatientResult,discharge-time field,E05 discharge fields
+eicu,"apache_score, apache_aps, apache_pred_hosp_mortality, apache_pred_icu_mortality, apache_pred_icu_los",apachePatientResult,first-day summary (complete only at the end of the APACHE day),E09 first-day summaries in a 6-h model
+eicu,"aps_<variable>, apache_vent_day1","apacheApsVar, apachePredVar",first-day summary (worst value of the APACHE day),E09 first-day summaries in a 6-h model
+eicu,"dx_any_<Charlson category>, dx_any_charlson_index, dx_n_any",diagnosis (all entries),timed; includes entries after the prediction time,E07 diagnoses ignoring entry time
+eicu,"dx_after_<Charlson category>, dx_n_after",diagnosis (entered after 24 h),timed; entered after the prediction time,E07 late diagnoses
+eicu,"dx_before_<Charlson category>, dx_n_before",diagnosis (entered by 24 h),timed; entered by the prediction time,E07r legitimate reference
+eicu,dx_active_upon_discharge,diagnosis.activeupondischarge,discharge-time field,E05 discharge fields
+eicu,"care_limitation_any, eol_any","carePlanGeneral, carePlanEOL",timed; any time in the stay,E08 outcome proxy
+eicu,"care_limitation_before_prediction, eol_before_prediction","carePlanGeneral, carePlanEOL",timed; documented by 24 h,E08b legitimate reference

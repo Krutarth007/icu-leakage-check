@@ -1,0 +1,5 @@
+feature,"reference (start-time rule, prorated)",registry clock (storetime),E04: full interval totals,E02: look-ahead to 48 h (only the horizon changes)
+norepinephrine_amount__sum,3.84,1.92,9.6,9.6
+norepinephrine_minutes__sum,360,240,720,720
+norepinephrine_rate__last,0.2,0.1,0.2,0
+norepinephrine_rate__max,0.2,0.1,0.2,0.2

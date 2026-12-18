@@ -1,0 +1,1064 @@
+{
+  "part": 1,
+  "revision": "R1",
+  "environment": {
+    "run_started_utc": "2026-12-16T23:35:53Z",
+    "python": "3.11.5",
+    "platform": "Windows-10-10.0.26300-SP0",
+    "processor": "Intel64 Family 6 Model 181 Stepping 0, GenuineIntel",
+    "icu_leakage_check": "2.1.0",
+    "pandas": "3.0.6",
+    "numpy": "2.4.6",
+    "scikit_learn": "1.9.1",
+    "duckdb": "1.5.6",
+    "pyarrow": "26.0.0",
+    "matplotlib": "3.11.2",
+    "cpu_count": 14
+  },
+  "dependency_lock": [
+    "asttokens==3.0.2",
+    "backports.tarfile==1.2.0",
+    "build==1.6.1",
+    "certifi==2026.7.22",
+    "charset-normalizer==3.5.2",
+    "cloudpickle==3.1.2",
+    "colorama==0.4.6",
+    "comm==0.2.3",
+    "contourpy==1.3.3",
+    "cycler==0.12.1",
+    "debugpy==1.8.22",
+    "docutils==0.23",
+    "duckdb==1.5.6",
+    "executing==2.3.0",
+    "fonttools==4.67.0",
+    "icu-leakage-check==2.1.0",
+    "id==1.6.1",
+    "idna==3.20",
+    "imbalanced-learn==0.14.2",
+    "importlib_metadata==9.0.1",
+    "iniconfig==2.3.1",
+    "ipykernel==7.4.0",
+    "ipython==9.17.1",
+    "ipython_pygments_lexers==1.1.1",
+    "jaraco.classes==3.4.0",
+    "jaraco.context==6.1.2",
+    "jaraco.functools==4.6.0",
+    "jedi==0.20.1",
+    "joblib==1.6.0",
+    "jupyter_client==8.10.0",
+    "jupyter_core==5.9.1",
+    "keyring==25.7.0",
+    "kiwisolver==1.5.1",
+    "markdown-it-py==4.2.0",
+    "matplotlib-inline==0.2.2",
+    "matplotlib==3.11.2",
+    "mdurl==0.1.2",
+    "more-itertools==11.2.1",
+    "narwhals==2.27.1",
+    "nest-asyncio2==1.7.4",
+    "nh3==0.3.7",
+    "numpy==2.4.6",
+    "packaging==26.3",
+    "pandas==3.0.6",
+    "parso==0.8.7",
+    "pillow==12.3.0",
+    "pip==26.2.1",
+    "platformdirs==4.13.0",
+    "pluggy==1.6.0",
+    "prompt_toolkit==3.0.53",
+    "psutil==7.2.2",
+    "pure_eval==0.2.4",
+    "pyarrow==26.0.0",
+    "Pygments==2.21.0",
+    "pyparsing==3.3.3",
+    "pyproject_hooks==1.3.3",
+    "pytest==9.1.1",
+    "python-dateutil==2.9.0.post0",
+    "pywin32-ctypes==0.2.3",
+    "PyYAML==6.0.5",
+    "pyzmq==27.2.0",
+    "readme_renderer==46.0",
+    "requests-toolbelt==1.0.0",
+    "requests==2.34.2",
+    "rfc3986==2.0.0",
+    "rich==15.0.0",
+    "scikit-learn==1.9.1",
+    "scipy==1.17.1",
+    "setuptools==65.5.0",
+    "six==1.17.0",
+    "sklearn-compat==0.1.6",
+    "stack-data==0.6.3",
+    "threadpoolctl==3.7.0",
+    "tornado==6.5.10",
+    "traitlets==5.16.1",
+    "twine==7.0.0",
+    "typing_extensions==4.16.0",
+    "tzdata==2026.5",
+    "urllib3==2.8.0",
+    "wcwidth==0.9.2",
+    "zipp==4.1.1"
+  ],
+  "configuration": {
+    "ROOTS": {
+      "mimic-iv": "C:\\icu_parquet\\mimic",
+      "eicu": "C:\\icu_parquet\\eicu"
+    },
+    "RAW_ROOTS": {
+      "mimic-iv": "C:\\mimic-iv-2.2",
+      "eicu": "C:\\Users\\kruta\\Downloads\\eicu-collaborative-research-database-2.0"
+    },
+    "MAX_STAYS": null,
+    "SEED": 20261015,
+    "INDEX_MIN": 1440,
+    "EARLY_INDEX_MIN": 360,
+    "EVENTS_UNTIL_MIN": 2880,
+    "LAB_FROM_MIN": -1440,
+    "LONG_STAY_MIN": 5760,
+    "AKI": {
+      "horizon_hours": 48,
+      "baseline": "landmark_min",
+      "baseline_lookback_hours": 192,
+      "absolute_window_hours": 48,
+      "relative_window_hours": 168,
+      "relative_reference": "rolling_min",
+      "relative_rise": 1.5,
+      "eligibility_clock": "available",
+      "exclude_baseline_at_or_above": 4.0,
+      "rrt_counts_as_aki": true,
+      "units": "mg/dL"
+    },
+    "CREAT_FROM_MIN": -10080,
+    "CREAT_UNTIL_MIN": 4320,
+    "EICU_FOLLOWUP": "unit",
+    "PATIENT_TEST": 0.2,
+    "PATIENT_VALID": 0.1,
+    "SITE_TEST_FRACTION": 0.2,
+    "USE_POE": true,
+    "ASSUMED_LAG_MIN": 60,
+    "LR_GRID": [
+      0.001,
+      0.01,
+      0.1,
+      1.0,
+      10.0
+    ],
+    "HGB_GRID": [
+      {
+        "learning_rate": 0.05,
+        "max_leaf_nodes": 15
+      },
+      {
+        "learning_rate": 0.1,
+        "max_leaf_nodes": 31
+      },
+      {
+        "learning_rate": 0.05,
+        "max_leaf_nodes": 63
+      }
+    ],
+    "SELECT_DECIMALS": 4,
+    "AUDIT_MAX_STAYS": null,
+    "MIN_CELL": 10,
+    "EXPECTED_RELEASE": {
+      "mimic-iv": [
+        "2.2",
+        73181
+      ],
+      "eicu": [
+        "2.0",
+        200859
+      ]
+    },
+    "RULESET": {
+      "2.0": "0870835e2dc986b9b726156e694ffea21d99e68fca365f12b2e9e271f3dcd6e2",
+      "2.1": "a7e2c03d0d1dbcf64761d26a68207e67dbd7b0442f1f29b9f923f48ad4b125eb"
+    },
+    "REGISTRY": {
+      "mimic-iv": {
+        "version": "2.2 and 3.x",
+        "verification": "validated",
+        "sha256": "a9901b86d664cb0c17906bf2a56ca0049e0de36bcb72a40b49e5733202822b82"
+      },
+      "eicu": {
+        "version": "2.0",
+        "verification": "validated",
+        "sha256": "0920ec72af59d75e245533ab41b7f2d0706c62028c833b82bd63e93957cf6f84"
+      }
+    }
+  },
+  "files": [
+    {
+      "file": "data/blocks_eicu.parquet",
+      "bytes": 8419547,
+      "sha256": "05ba0769d3240bce4751d53cf28f2fcf03a4db15cdc0bf90e22a16d888d13ab1"
+    },
+    {
+      "file": "data/blocks_mimic-iv.parquet",
+      "bytes": 1969635,
+      "sha256": "66dc2e952e7eefee2981f22b3e5646e22e28e167c3bd5978e6917b361a5ca47c"
+    },
+    {
+      "file": "data/cohort_eicu.parquet",
+      "bytes": 4511128,
+      "sha256": "5b05aa06a541253ebef9c0c2767990a57e99bd08ef05449ab0e2b3a687304af9"
+    },
+    {
+      "file": "data/cohort_mimic-iv.parquet",
+      "bytes": 3362640,
+      "sha256": "c6dc2897e29e594ab71fe99903513dab7ad1e943b98e558e106bc1839f9a8d59"
+    },
+    {
+      "file": "data/creatinine_eicu.parquet",
+      "bytes": 4415968,
+      "sha256": "96b708d552bc73ce4b1b46f9a5fb7dc325d1679879608b10cc15a73818ca5648"
+    },
+    {
+      "file": "data/creatinine_mimic-iv.parquet",
+      "bytes": 5425141,
+      "sha256": "6e12b5685c312ceeee5b93e64b8d764705b2377168f5239c52c01cedc602b242"
+    },
+    {
+      "file": "data/events_eicu.parquet",
+      "bytes": 136650182,
+      "sha256": "c4a667ed09adf4bdcda63ee65cf4c4989faf4c5864d309934d0decd37619e3f7"
+    },
+    {
+      "file": "data/events_mimic-iv.parquet",
+      "bytes": 124637527,
+      "sha256": "731cdfc7d2bf29fcb6f22908951489616fb372b86a58e2b67313eb821d32960e"
+    },
+    {
+      "file": "data/feature_spec.json",
+      "bytes": 5868,
+      "sha256": "4696f2d86363c545164813a1b92faad9800899c783bd8da937b2e1f0a367252f"
+    },
+    {
+      "file": "data/features_assumed_lag_24h_eicu.parquet",
+      "bytes": 14540489,
+      "sha256": "89fda2f5a04d58ae507817e5bd1ff3e56c65445d9fef730ae7a68c2af8bd1326"
+    },
+    {
+      "file": "data/features_assumed_lag_24h_mimic-iv.parquet",
+      "bytes": 6832538,
+      "sha256": "0859d31269ab3d44d871681b3d7ba3a72c59f7f89388f646705c4dc68d942715"
+    },
+    {
+      "file": "data/features_clean_24h_eicu.parquet",
+      "bytes": 14382506,
+      "sha256": "30157db73088f72a4f7be48fb095cae76f714481128a8193e473d9e7ff269651"
+    },
+    {
+      "file": "data/features_clean_24h_mimic-iv.parquet",
+      "bytes": 6832538,
+      "sha256": "0859d31269ab3d44d871681b3d7ba3a72c59f7f89388f646705c4dc68d942715"
+    },
+    {
+      "file": "data/features_clean_6h_eicu.parquet",
+      "bytes": 9631048,
+      "sha256": "d2ae06d2be8b6c093bc4de9422446a209c130dbc0b0b2edc1efd975e7858e066"
+    },
+    {
+      "file": "data/features_clean_6h_mimic-iv.parquet",
+      "bytes": 5284058,
+      "sha256": "e24233694d7d1b36a792c324401e3792c267b14a31a70c5812d3f05321b28369"
+    },
+    {
+      "file": "data/features_recorded_only_24h_eicu.parquet",
+      "bytes": 8429432,
+      "sha256": "d3bc96074089eb02ceec1d1bb70e2d1e867e9b136dcee0cd5a0755b6bc79e7f0"
+    },
+    {
+      "file": "data/features_recorded_only_24h_mimic-iv.parquet",
+      "bytes": 5926486,
+      "sha256": "c3243e287edddbee94122f3b0b749c5ccb26de39ed78554f8237b15bc68057f6"
+    },
+    {
+      "file": "data/features_registry_clock_24h_eicu.parquet",
+      "bytes": 14382506,
+      "sha256": "30157db73088f72a4f7be48fb095cae76f714481128a8193e473d9e7ff269651"
+    },
+    {
+      "file": "data/features_registry_clock_24h_mimic-iv.parquet",
+      "bytes": 6709970,
+      "sha256": "d6ef737da68d2e392719a40bfefd7d438e05f2bda0f4d3c2e46f518097f7023d"
+    },
+    {
+      "file": "data/provenance_clean_24h_eicu.parquet",
+      "bytes": 78312653,
+      "sha256": "463ff8a66bb0a99d0dbc5221a1414f8d9b71bf1edc5c9e9caa80a3129311063f"
+    },
+    {
+      "file": "data/provenance_clean_24h_mimic-iv.parquet",
+      "bytes": 62443050,
+      "sha256": "d3c5134d298a942cb492b378583a47139e9c099cdf535f90bb64c33e8731da81"
+    },
+    {
+      "file": "data/provenance_clean_6h_eicu.parquet",
+      "bytes": 23028990,
+      "sha256": "eaf8005ab5519ccf177dfa942f89556ddbfd47b6ef4d7af1de6650e8abaa4049"
+    },
+    {
+      "file": "data/provenance_clean_6h_mimic-iv.parquet",
+      "bytes": 17532290,
+      "sha256": "70bfeeb8c58b1d1173c4a9719deca936f826627b8ac1c89f486fb71b9a0e34eb"
+    },
+    {
+      "file": "data/reference_pipeline.json",
+      "bytes": 7284,
+      "sha256": "ffd9b28965fb5469c587d4276b8d5d171d36c76183400d6d082d50f927ef2d15"
+    },
+    {
+      "file": "data/reference_predictions.parquet",
+      "bytes": 12495124,
+      "sha256": "803cbd5dc6560038222cbcec85631f66cb4ee15e4da11775b73b99b8d22c3aca"
+    },
+    {
+      "file": "data/rrt_events_eicu.parquet",
+      "bytes": 174338,
+      "sha256": "b66fdb7185c98579e7d0323fc3c600b9262bbeec99ab02eec2ab4cbec598f6c9"
+    },
+    {
+      "file": "data/rrt_events_mimic-iv.parquet",
+      "bytes": 594840,
+      "sha256": "b3fbfb6a7977c6f1e6a0b13c592865d2ce144379db91c888361045bcebbe3473"
+    },
+    {
+      "file": "results/audit_card_reference_eicu_mortality.md",
+      "bytes": 4194,
+      "sha256": "286f665939d5042238dd085bb13d11a2e993892ae34dc997ef51bf57addd22d7"
+    },
+    {
+      "file": "results/audit_card_reference_eicu_mortality_rules2.0.md",
+      "bytes": 4209,
+      "sha256": "b241f019329600de3088898abb59e7b89dc5562e8f508b0045ff57bffc5a02f3"
+    },
+    {
+      "file": "results/audit_card_reference_eicu_mortality_rules2.1.md",
+      "bytes": 4209,
+      "sha256": "92dec6eaba5d8aad3ed80ccafd42ce16afe809d801256f56d03d26c837fe1ea4"
+    },
+    {
+      "file": "results/audit_card_reference_mimic-iv_mortality.md",
+      "bytes": 4270,
+      "sha256": "0dd9a7962981eb41e3956ad960113b297cda95dc153b2fe715db3650f198bbf7"
+    },
+    {
+      "file": "results/audit_card_reference_mimic-iv_mortality_rules2.0.md",
+      "bytes": 4285,
+      "sha256": "6605be9652814590c6f5df8d86925471af8d97501047f4603b55d2ecdb9066ec"
+    },
+    {
+      "file": "results/audit_card_reference_mimic-iv_mortality_rules2.1.md",
+      "bytes": 3963,
+      "sha256": "e18c7d6ae627ad93519dfd0784dfb4386db176c37754268a79bff1a0f31d82c6"
+    },
+    {
+      "file": "results/figures/fig_s12_availability_lag.pdf",
+      "bytes": 21696,
+      "sha256": "353be41bbb28391b534e03b66f1c4e8251ba1a28f1b95cea6b06a444eae0a231"
+    },
+    {
+      "file": "results/figures/fig_s12_availability_lag.png",
+      "bytes": 349047,
+      "sha256": "7a4786fe495392ba710679ca46154f98673c1166e5e86f39df2b9a5511ec9823"
+    },
+    {
+      "file": "results/figures/fig_s12_eicu_diagnosis_entry_time.pdf",
+      "bytes": 14361,
+      "sha256": "5bb5c84f6b4f366b916e0c83d9b6a374dc78b95b3d0565b7fe77cfa1758c15f2"
+    },
+    {
+      "file": "results/figures/fig_s12_eicu_diagnosis_entry_time.png",
+      "bytes": 63607,
+      "sha256": "e2a4bc7f18fca1bb4f849917f2e209894ef2eb87983ea2e918071d4dcbe06814"
+    },
+    {
+      "file": "results/figures/fig_s12_outcome_proxies.pdf",
+      "bytes": 21586,
+      "sha256": "d181d503f06c7e1b0d2db85ea89b211f7c67efabaa8cf628e598480f7b8c1c2d"
+    },
+    {
+      "file": "results/figures/fig_s12_outcome_proxies.png",
+      "bytes": 212627,
+      "sha256": "c5b4cfc505e5ec29a3cc521eb043cc19ba13f913dcc3caa3703779dc06b18c15"
+    },
+    {
+      "file": "results/figures/fig_s12_outcome_timing.pdf",
+      "bytes": 18908,
+      "sha256": "e461f912afef547f00b1cf5dd8035a94e805a44ffbcbe3148caaf2009ed22126"
+    },
+    {
+      "file": "results/figures/fig_s12_outcome_timing.png",
+      "bytes": 99052,
+      "sha256": "78862cb9ac27627d779b14b4d77824f0b6a5cb0f97d90f5318146255a22027db"
+    },
+    {
+      "file": "results/key_numbers_part1.json",
+      "bytes": 1874,
+      "sha256": "5a55a22dd33012028e8fd10079fc2abcecdded1402a0375db5d81f41a619f548"
+    },
+    {
+      "file": "results/tables/s0_identifiers_grouping_keys.csv",
+      "bytes": 367,
+      "sha256": "1a490623ff5b2f33a70e50ed67ba95840010f1a46409d62cadd021ac561a5ac1"
+    },
+    {
+      "file": "results/tables/s0_release_check.csv",
+      "bytes": 131,
+      "sha256": "c350403685886061bdde382e47222b033422fcd6b63860741c935202af3b8a7d"
+    },
+    {
+      "file": "results/tables/s0_table_inventory_schema_check.csv",
+      "bytes": 10546,
+      "sha256": "b91f4f5d7ba2885a5dcdc06623cb25b3e61ca38db0c3a6cc9e49016ec7fbe198"
+    },
+    {
+      "file": "results/tables/s10_reference_pipeline.csv",
+      "bytes": 1986,
+      "sha256": "b372bdf323fe31bcd387b31419e94a67bf382997114c4d3125075241422acfe1"
+    },
+    {
+      "file": "results/tables/s10_reference_tuning_log.csv",
+      "bytes": 5452,
+      "sha256": "f0bb13e5c6cfe8200725731009dfef81be407bf3f6487ae2857a3b907d1a1d12"
+    },
+    {
+      "file": "results/tables/s11_reference_audit_adjudication.csv",
+      "bytes": 7232,
+      "sha256": "5ef857f9221d6cccf2ccece2a00af98c77dcbc2b9ac380286a28fe994fc9d4ba"
+    },
+    {
+      "file": "results/tables/s11_reference_audit_coverage.csv",
+      "bytes": 182798,
+      "sha256": "c3476a71d1aa2aab4b492c34daea61f95b25680595319c366829a0c4423b563b"
+    },
+    {
+      "file": "results/tables/s11_reference_audit_metadata.csv",
+      "bytes": 23267,
+      "sha256": "73a967ce3fe3bb1e52eac664734ff7c9faf61b43ae73498ed91922734db17e36"
+    },
+    {
+      "file": "results/tables/s11_reference_audit_not_run.csv",
+      "bytes": 36458,
+      "sha256": "94bfeca8e7d13a77c1c89a7ef2cc58cf5b05570808783ce28be4128c580fba00"
+    },
+    {
+      "file": "results/tables/s11_reference_audit_verdicts.csv",
+      "bytes": 6347,
+      "sha256": "6805334755a521e23e8f871584b50c1c7d73a2a230b51f0a38880d8ffc966398"
+    },
+    {
+      "file": "results/tables/s11_synthetic_samples_diagnostic.csv",
+      "bytes": 9001,
+      "sha256": "57b34ddad523528ed3134fd880d9b861af8092159c2b37187c066daa6a618a1c"
+    },
+    {
+      "file": "results/tables/s12_apache_fields.csv",
+      "bytes": 978,
+      "sha256": "ef3510837cec3e58355e9819f0c773c5dcd72d9300735f45db4c5365bff9c1b2"
+    },
+    {
+      "file": "results/tables/s12_availability_at_prediction_time.csv",
+      "bytes": 4330,
+      "sha256": "9edec571ce12d5d58d06700f90887c208013127a1fe61fc82cd532880c5f1884"
+    },
+    {
+      "file": "results/tables/s12_availability_lag_by_variable.csv",
+      "bytes": 4414,
+      "sha256": "c2b5463a7b3a4c65003bd22fdefb55ce7d37d05593d6b3ed7555ff5d6fd87b57"
+    },
+    {
+      "file": "results/tables/s12_diagnoses_by_timing.csv",
+      "bytes": 1009,
+      "sha256": "e3dfd81c8641e7cf2039e3a091e3d1db4dd6057274ba6833cc6c444c8ae87234"
+    },
+    {
+      "file": "results/tables/s12_late_arrivals_by_value_type.csv",
+      "bytes": 324,
+      "sha256": "bf1c4a74efeead9a0bb0e270e39f1d2aa6eb85dc39588acce2d24b95d742ef1e"
+    },
+    {
+      "file": "results/tables/s12_mimic_date_shifting.csv",
+      "bytes": 227,
+      "sha256": "3337e91e1be6f4dee51bb6984a0fd5e7625d2fb726dc8035ad858d348b6f220a"
+    },
+    {
+      "file": "results/tables/s12_mimic_interval_record_clock.csv",
+      "bytes": 636,
+      "sha256": "6505cd796942388f8a5ab4fd2168e34d6940694021af8a8f859c18bbe9df39e1"
+    },
+    {
+      "file": "results/tables/s12_outcome_proxies.csv",
+      "bytes": 2421,
+      "sha256": "335bbd084665582ed8df4fdf4778103fe630dc489f11c2452377c86dc65e83b6"
+    },
+    {
+      "file": "results/tables/s12_outcome_timing.csv",
+      "bytes": 377,
+      "sha256": "3244e1f41325575caa4253de49ede795dff74d16f812ad2616660e936e293934"
+    },
+    {
+      "file": "results/tables/s12_repeat_stays_patient_overlap.csv",
+      "bytes": 644,
+      "sha256": "f5b9df9fdd16625a0ad985097c9b05efbff769ec2768f7a4a88e32b80493c9ef"
+    },
+    {
+      "file": "results/tables/s13_table1.csv",
+      "bytes": 844,
+      "sha256": "12484ada1df6262811eb15b19346ac1ab6db7088be09ffec59a1613ced9c390e"
+    },
+    {
+      "file": "results/tables/s14_reviewer_map_part1.csv",
+      "bytes": 2913,
+      "sha256": "06bcab1a85fcd2c8abf7ccb838a734358a969f8737da921ca652a22696d7bd48"
+    },
+    {
+      "file": "results/tables/s2_item_mappings.csv",
+      "bytes": 5724,
+      "sha256": "8e2e8acd9f4ab015464948f12aa28b2142742b1d3755f152fe64aab8e91d11a2"
+    },
+    {
+      "file": "results/tables/s2_item_mappings_eicu_drugs.csv",
+      "bytes": 4552,
+      "sha256": "e99b19bee34bd8c34671ac796ce4fc5dd34f3e5ecab337c53dd239bc5b0f37c2"
+    },
+    {
+      "file": "results/tables/s5_stay_level_field_inventory.csv",
+      "bytes": 3018,
+      "sha256": "b6fc335f4ada99c7969adbbba13c0141646d704c8a5013ed01a73dd2bcda0fcd"
+    },
+    {
+      "file": "results/tables/s6_cohort_flow_by_outcome.csv",
+      "bytes": 6773,
+      "sha256": "556d3f1f50e6f0aa76f39746d81fc7fe7a71c9b3b4946a46745a385fbefafdff"
+    },
+    {
+      "file": "results/tables/s6_eicu_lab_followup_check.csv",
+      "bytes": 161,
+      "sha256": "7721437eb2ab5a60f56d2556f9b953d185d799b1bd1fcf4471921a4b4c3c7469"
+    },
+    {
+      "file": "results/tables/s6_outcome_ascertainment.csv",
+      "bytes": 3266,
+      "sha256": "f444c05b5bd198279e72714cb6d25507daa20fd7479b8d14ea9a85d28192bd11"
+    },
+    {
+      "file": "results/tables/s7_split_grouping_check.csv",
+      "bytes": 636,
+      "sha256": "54a366eb5eaab40860036e421e8ab7a149ec2e59027e778e49907ed600839c43"
+    },
+    {
+      "file": "results/tables/s7_splits.csv",
+      "bytes": 1116,
+      "sha256": "803cdf24a3e087e452f405ccac46bb4e290b922001122c44c7e216b6f9fff234"
+    },
+    {
+      "file": "results/tables/s8_study_clock_table.csv",
+      "bytes": 2304,
+      "sha256": "c2759621a1ab6b2a1177fd042c115a79ae7763f9d056f53cdedcf75d48dc269e"
+    },
+    {
+      "file": "results/tables/s9_availability_policy_feature_effects.csv",
+      "bytes": 888,
+      "sha256": "3005e46902106cb6a2b887ed3f716e6683ae1ac0e810522d767ac0fb1adac300"
+    },
+    {
+      "file": "results/tables/s9_feature_dictionary.csv",
+      "bytes": 30692,
+      "sha256": "21b8bd738a21faffa0baf7dca88f21ff61ea2e18be812fd6bba660bb6a69e8f0"
+    },
+    {
+      "file": "results/tables/s9_presence_filter_replay.csv",
+      "bytes": 302,
+      "sha256": "1c97492b4dcea4d4f49aadb085b8a4653682265c459990e9b513171d87de2811"
+    },
+    {
+      "file": "results/tables/s9_worked_example_infusion.csv",
+      "bytes": 327,
+      "sha256": "f7eddcc7f2dfd5cce273d52110a61c2f53233393ffd17a6032139f3c26797fcf"
+    },
+    {
+      "file": "private_reports/audit_reference_eicu_aki_complete_hgb.html",
+      "bytes": 44573,
+      "sha256": "2c34b95c2000a2d71cf350f0ade0e721e4225f3019781376b9d599c96d778dba"
+    },
+    {
+      "file": "private_reports/audit_reference_eicu_aki_complete_hgb.json",
+      "bytes": 53458,
+      "sha256": "76996ed1e260f062482c684d4eb6c6c957575387518971d6b18df11eab9c3d41"
+    },
+    {
+      "file": "private_reports/audit_reference_eicu_aki_complete_hgb_rules2.0.html",
+      "bytes": 45214,
+      "sha256": "28f5b05b2fcb37d80b6c57bd05f6027fabfbcf0ea08d2d44919aa58d905d1ffb"
+    },
+    {
+      "file": "private_reports/audit_reference_eicu_aki_complete_hgb_rules2.0.json",
+      "bytes": 54059,
+      "sha256": "a5f212e6f4a082992e7cf13411870db58047f31bb878409b14f8710bdb21f899"
+    },
+    {
+      "file": "private_reports/audit_reference_eicu_aki_complete_hgb_rules2.1.html",
+      "bytes": 45214,
+      "sha256": "6af791b320d4ef80c17774e35aa222b0d1ac448b1bd735f1127f114816394f81"
+    },
+    {
+      "file": "private_reports/audit_reference_eicu_aki_complete_hgb_rules2.1.json",
+      "bytes": 54059,
+      "sha256": "e5ceda5b5334bfa1c4a13a08a51f0f051b685f1308d73f77dda63766195cba47"
+    },
+    {
+      "file": "private_reports/audit_reference_eicu_aki_complete_logistic.html",
+      "bytes": 45824,
+      "sha256": "f526724576be0a7122e2983539b573611c889ddd64f3704ea81f7d0e725487d0"
+    },
+    {
+      "file": "private_reports/audit_reference_eicu_aki_complete_logistic.json",
+      "bytes": 54086,
+      "sha256": "5670395ca94b5897dbf90295ae06612afbf66246de98f96a7f3972087bd13f82"
+    },
+    {
+      "file": "private_reports/audit_reference_eicu_aki_complete_logistic_rules2.0.html",
+      "bytes": 46464,
+      "sha256": "bbb621ebf8ffcbba6be8ba0e479a8e2531c1f1e8b1e27f973cf9ef5e8c8f0c9a"
+    },
+    {
+      "file": "private_reports/audit_reference_eicu_aki_complete_logistic_rules2.0.json",
+      "bytes": 54686,
+      "sha256": "ad36f7dad6140f15465becfb8b71f3435cd515993d77f7137b7fbc16c04dc70a"
+    },
+    {
+      "file": "private_reports/audit_reference_eicu_aki_complete_logistic_rules2.1.html",
+      "bytes": 46464,
+      "sha256": "9726909c46d33a646815343506a39d5ab990fdfd92be62427d97c7677fb35e57"
+    },
+    {
+      "file": "private_reports/audit_reference_eicu_aki_complete_logistic_rules2.1.json",
+      "bytes": 54686,
+      "sha256": "8939723d04449f529946bbd213aac36b7475c61b6128be7698e7b0fa6827930d"
+    },
+    {
+      "file": "private_reports/audit_reference_eicu_aki_hgb.html",
+      "bytes": 43652,
+      "sha256": "cdeb7e9aec7f8cda70b55da57eb6ef819461dd838062266c52fdb6959712916a"
+    },
+    {
+      "file": "private_reports/audit_reference_eicu_aki_hgb.json",
+      "bytes": 52770,
+      "sha256": "d8ab4624f549f63f834618b570af560270be1cde604bb26f7e0c3f2a0018b947"
+    },
+    {
+      "file": "private_reports/audit_reference_eicu_aki_hgb_rules2.0.html",
+      "bytes": 44294,
+      "sha256": "a27a212feb0d3b38112393cf0002a5aff785925f6b6948fef914dca35f6bcdea"
+    },
+    {
+      "file": "private_reports/audit_reference_eicu_aki_hgb_rules2.0.json",
+      "bytes": 53372,
+      "sha256": "8d849e9d037a0e44aa01387ad01d7f3b4d01511f40ad46a208d8375377c30970"
+    },
+    {
+      "file": "private_reports/audit_reference_eicu_aki_hgb_rules2.1.html",
+      "bytes": 44294,
+      "sha256": "2a4a2cb46334faeed853cd3cd4d73c87eba09c7aa4a05a230345d68c5a5f668c"
+    },
+    {
+      "file": "private_reports/audit_reference_eicu_aki_hgb_rules2.1.json",
+      "bytes": 53372,
+      "sha256": "2b9a08e9c72563799e4c7c12dfd70ad072c2e14d27fe35194bb3f0ce5af786b3"
+    },
+    {
+      "file": "private_reports/audit_reference_eicu_aki_logistic.html",
+      "bytes": 44901,
+      "sha256": "80feb31f97c1742372992d625b946d063203ff171352dba00026b4a9dd8b6888"
+    },
+    {
+      "file": "private_reports/audit_reference_eicu_aki_logistic.json",
+      "bytes": 53396,
+      "sha256": "1ab018e5fe30032a0cf37e34c5886b2c0bc15e13bf87aa24bee6b4db671488dd"
+    },
+    {
+      "file": "private_reports/audit_reference_eicu_aki_logistic_rules2.0.html",
+      "bytes": 45565,
+      "sha256": "cc828da9e70025d471c53457f40c0d9188e5618f3a2ed2108fb4f083c8d76b22"
+    },
+    {
+      "file": "private_reports/audit_reference_eicu_aki_logistic_rules2.0.json",
+      "bytes": 54016,
+      "sha256": "7a53dd8db3639fc1063514928af3e214733b6a5420367ce5011857cc4afe09f3"
+    },
+    {
+      "file": "private_reports/audit_reference_eicu_aki_logistic_rules2.1.html",
+      "bytes": 45565,
+      "sha256": "a1f8a4d641f94e9911f62a74b15e0644d901cf8085d95b2624692464f2da235f"
+    },
+    {
+      "file": "private_reports/audit_reference_eicu_aki_logistic_rules2.1.json",
+      "bytes": 54016,
+      "sha256": "b67282e5b26dce6af52637a57620418507aa7009f60bff2c668728742bdda716"
+    },
+    {
+      "file": "private_reports/audit_reference_eicu_long_stay_hgb.html",
+      "bytes": 39132,
+      "sha256": "51c164f5fe397d59be53976cbae0999218ea0e269d03cd1ea405872a79d2e4ae"
+    },
+    {
+      "file": "private_reports/audit_reference_eicu_long_stay_hgb.json",
+      "bytes": 48861,
+      "sha256": "d294c5f26662a20be68b8128b7972555ff904c375e944df878283cd27eec3518"
+    },
+    {
+      "file": "private_reports/audit_reference_eicu_long_stay_hgb_rules2.0.html",
+      "bytes": 39773,
+      "sha256": "f4c2c3d30ea0469925edc9c966559c93640f775c1cde4c694268a023eecae54f"
+    },
+    {
+      "file": "private_reports/audit_reference_eicu_long_stay_hgb_rules2.0.json",
+      "bytes": 49462,
+      "sha256": "c780a78c826e2e4aebd2833bb5ac383ebda45dbf9422a5df1795d99db288ff33"
+    },
+    {
+      "file": "private_reports/audit_reference_eicu_long_stay_hgb_rules2.1.html",
+      "bytes": 39773,
+      "sha256": "4ed75a2a04efd40f881a9c445dda07558b25b6135b9e629d2842d244511cad02"
+    },
+    {
+      "file": "private_reports/audit_reference_eicu_long_stay_hgb_rules2.1.json",
+      "bytes": 49462,
+      "sha256": "14efbcd0ae45c83491ecc5b5df4db521ad8bdab94c73f0fbb64ec2d44ed6203a"
+    },
+    {
+      "file": "private_reports/audit_reference_eicu_long_stay_logistic.html",
+      "bytes": 40379,
+      "sha256": "2483a042f910dd6dee83b553ea911d1c0586fb04a44fdcf0fc51c948810a183d"
+    },
+    {
+      "file": "private_reports/audit_reference_eicu_long_stay_logistic.json",
+      "bytes": 49485,
+      "sha256": "3ec8f7a13e700def048b1450b756b48674c7e2c68e8cc60424ff98b2d57dc514"
+    },
+    {
+      "file": "private_reports/audit_reference_eicu_long_stay_logistic_rules2.0.html",
+      "bytes": 41022,
+      "sha256": "02739105c5883215e4ebc22f22e251f3e0a23157057787b4b3ec1cc8f63d83de"
+    },
+    {
+      "file": "private_reports/audit_reference_eicu_long_stay_logistic_rules2.0.json",
+      "bytes": 50088,
+      "sha256": "c96958c197e535b8c4545ed2b8f016cc2dd20a5cbf30bfc7540da868bfb7d317"
+    },
+    {
+      "file": "private_reports/audit_reference_eicu_long_stay_logistic_rules2.1.html",
+      "bytes": 41022,
+      "sha256": "cbfa7e69b88f62024a28bef4081e19de90b4b498ac2515f27a7724f1474485d5"
+    },
+    {
+      "file": "private_reports/audit_reference_eicu_long_stay_logistic_rules2.1.json",
+      "bytes": 50088,
+      "sha256": "841e4648ee5b7411387c827fd4be117d01a7ddbfb36fd5199703d0f47de1efbb"
+    },
+    {
+      "file": "private_reports/audit_reference_eicu_mortality_hgb.html",
+      "bytes": 40373,
+      "sha256": "95d86f5dc762c87fd352991d65d63333d9cfc1729cf990e487076c7d0a317394"
+    },
+    {
+      "file": "private_reports/audit_reference_eicu_mortality_hgb.json",
+      "bytes": 49954,
+      "sha256": "6f25e6b048bbaabe7a255c999e8e04038e4415ff30bc07c2557419d0e751c70d"
+    },
+    {
+      "file": "private_reports/audit_reference_eicu_mortality_hgb_rules2.0.html",
+      "bytes": 41018,
+      "sha256": "5da56b031cce185bae3f65599567993ddcf35cca6a9dc8643f945f1e57ceb38f"
+    },
+    {
+      "file": "private_reports/audit_reference_eicu_mortality_hgb_rules2.0.json",
+      "bytes": 50559,
+      "sha256": "c918013333e2c88d27f6d2dffeab6c96756c8583b7cc7f871cdd0799be49e6d6"
+    },
+    {
+      "file": "private_reports/audit_reference_eicu_mortality_hgb_rules2.1.html",
+      "bytes": 41018,
+      "sha256": "036a924467337dd014650817c18449ae57a584f4d25cc76392ab2cf54431665e"
+    },
+    {
+      "file": "private_reports/audit_reference_eicu_mortality_hgb_rules2.1.json",
+      "bytes": 50559,
+      "sha256": "ad9477cdcd6bc7e15cf233f04c0adcad744b462a8f3e1ed8ce4e22bb5598a8a1"
+    },
+    {
+      "file": "private_reports/audit_reference_eicu_mortality_logistic.html",
+      "bytes": 41624,
+      "sha256": "d5b3b08458b800ddefad80fa314de671aa12ca39c06691c241a58e1ad2ef723a"
+    },
+    {
+      "file": "private_reports/audit_reference_eicu_mortality_logistic.json",
+      "bytes": 50582,
+      "sha256": "8c96209828bacacb24ab7901487cd4f9341a469cddcd75034549807aecafd28d"
+    },
+    {
+      "file": "private_reports/audit_reference_eicu_mortality_logistic_rules2.0.html",
+      "bytes": 42267,
+      "sha256": "16455ef264a4881ed8a816a0542f9dcd8c068cd2a26af8f339f1c5c30df25273"
+    },
+    {
+      "file": "private_reports/audit_reference_eicu_mortality_logistic_rules2.0.json",
+      "bytes": 51185,
+      "sha256": "14c97bfbe3f814fe578f1336f9ee7abcbf87964b340ef5184799915e3f8da8b1"
+    },
+    {
+      "file": "private_reports/audit_reference_eicu_mortality_logistic_rules2.1.html",
+      "bytes": 42267,
+      "sha256": "b43522c1e25015a2c7851cee63a6e2c8388f192b3ab862361a5e08730cd33e9a"
+    },
+    {
+      "file": "private_reports/audit_reference_eicu_mortality_logistic_rules2.1.json",
+      "bytes": 51185,
+      "sha256": "9df9f1566c1600f4ac07383261c0b81a564fa47cf14af2a0df6df9722c8f820f"
+    },
+    {
+      "file": "private_reports/audit_reference_mimic-iv_aki_complete_hgb.html",
+      "bytes": 42080,
+      "sha256": "1d7c99d4fa84ddca91d26ceb3a57d6b14bcd18f2793608b37602e6af4badb158"
+    },
+    {
+      "file": "private_reports/audit_reference_mimic-iv_aki_complete_hgb.json",
+      "bytes": 51544,
+      "sha256": "3ff054465f418fd8403df4ac0e0f92a0eaec8e4d061ed47c7f7d2cdf5ff564f9"
+    },
+    {
+      "file": "private_reports/audit_reference_mimic-iv_aki_complete_hgb_rules2.0.html",
+      "bytes": 42717,
+      "sha256": "23dac8e548e8c6eee0806ab6ecc25087aebe7c5e2ef0d49e4f5e47e6d00b14fa"
+    },
+    {
+      "file": "private_reports/audit_reference_mimic-iv_aki_complete_hgb_rules2.0.json",
+      "bytes": 52141,
+      "sha256": "ebb23e59572c289061adbe8cea5a1434b73af6af08daee8ea9d2116f1ad34c92"
+    },
+    {
+      "file": "private_reports/audit_reference_mimic-iv_aki_complete_hgb_rules2.1.html",
+      "bytes": 42388,
+      "sha256": "db606c324463680cbc7f0462ddb5f66413b7a854a1a69180962bca7708ae703a"
+    },
+    {
+      "file": "private_reports/audit_reference_mimic-iv_aki_complete_hgb_rules2.1.json",
+      "bytes": 51823,
+      "sha256": "e55cfd4c7a8e636cef7b535f60dc13c818baa8e4fe6ad0dfe19184aa227e4e3f"
+    },
+    {
+      "file": "private_reports/audit_reference_mimic-iv_aki_complete_logistic.html",
+      "bytes": 43330,
+      "sha256": "e84b596e88b1b52006f52b09bf43c97e6593f1b17d3e4cd155ebb73df47e55b5"
+    },
+    {
+      "file": "private_reports/audit_reference_mimic-iv_aki_complete_logistic.json",
+      "bytes": 52171,
+      "sha256": "ee9fb4ac34986336221ab8ef0d0fd83880d72c3428bb9a9498b9f94827412290"
+    },
+    {
+      "file": "private_reports/audit_reference_mimic-iv_aki_complete_logistic_rules2.0.html",
+      "bytes": 43967,
+      "sha256": "d8a36c0b79d7eaea24e1ad0a0eed71721e298c502ce66bcfeaca10f53108106b"
+    },
+    {
+      "file": "private_reports/audit_reference_mimic-iv_aki_complete_logistic_rules2.0.json",
+      "bytes": 52768,
+      "sha256": "aa403c25cbcb3e024e58454a86f20fdd254d18cb47eb327470aa05cbd119f4ef"
+    },
+    {
+      "file": "private_reports/audit_reference_mimic-iv_aki_complete_logistic_rules2.1.html",
+      "bytes": 43638,
+      "sha256": "1d40ded2b3b5ffed7a92b52578d24098daf2cea4b54dbc808cb65d7ba3901d77"
+    },
+    {
+      "file": "private_reports/audit_reference_mimic-iv_aki_complete_logistic_rules2.1.json",
+      "bytes": 52450,
+      "sha256": "d7ad46f318c8b45625dbd01ed0d0832560963d4f12dbc4859a4767d6a554466e"
+    },
+    {
+      "file": "private_reports/audit_reference_mimic-iv_aki_hgb.html",
+      "bytes": 41138,
+      "sha256": "5be70ee897c493c9223e489a761b77ee0388ba2e7b2510fbc0781a34c03866a8"
+    },
+    {
+      "file": "private_reports/audit_reference_mimic-iv_aki_hgb.json",
+      "bytes": 50835,
+      "sha256": "f124f1b83fbf321e88f7455176da1900a071dd1b7679100404600d9f5dd5a65a"
+    },
+    {
+      "file": "private_reports/audit_reference_mimic-iv_aki_hgb_rules2.0.html",
+      "bytes": 41779,
+      "sha256": "17ec7e0108340065e0771ff26d63709c089ab4c952474223ce9c4dc7f3e4e1ce"
+    },
+    {
+      "file": "private_reports/audit_reference_mimic-iv_aki_hgb_rules2.0.json",
+      "bytes": 51436,
+      "sha256": "c6b1279020ceee110e9506818d90202ba49c6234331ce10404c9dc7eece53db9"
+    },
+    {
+      "file": "private_reports/audit_reference_mimic-iv_aki_hgb_rules2.1.html",
+      "bytes": 41450,
+      "sha256": "10579c3a54a1e6b207a173d81dcb2976e42fc493c993bb94d1a4903f471c9852"
+    },
+    {
+      "file": "private_reports/audit_reference_mimic-iv_aki_hgb_rules2.1.json",
+      "bytes": 51118,
+      "sha256": "66d0bad55c64f47b8193ad6ccf06586f4f4c136bd72b40304ad08763e2642732"
+    },
+    {
+      "file": "private_reports/audit_reference_mimic-iv_aki_logistic.html",
+      "bytes": 42387,
+      "sha256": "638d204f9e8f571d9c26d6bf1a92c0ece325939eecbbd23c60605a7e5509f6e4"
+    },
+    {
+      "file": "private_reports/audit_reference_mimic-iv_aki_logistic.json",
+      "bytes": 51461,
+      "sha256": "e70ab14c07430184adbf9656ccf430b77f845f8ac779f834ed99260cd52ad89a"
+    },
+    {
+      "file": "private_reports/audit_reference_mimic-iv_aki_logistic_rules2.0.html",
+      "bytes": 43026,
+      "sha256": "560d301c6e3f89a3fa863acf448f62c27e3e7996ae19c40bec126ebd4d6d2095"
+    },
+    {
+      "file": "private_reports/audit_reference_mimic-iv_aki_logistic_rules2.0.json",
+      "bytes": 52060,
+      "sha256": "a299b77fb88ffe3fb58971f81f0b9f1731cad17246bb4e3121f1ecac75acedf4"
+    },
+    {
+      "file": "private_reports/audit_reference_mimic-iv_aki_logistic_rules2.1.html",
+      "bytes": 42697,
+      "sha256": "90705c11950ae8511222f1c4a4386216d553749a7bd4b8a91db962d35ad9dfe4"
+    },
+    {
+      "file": "private_reports/audit_reference_mimic-iv_aki_logistic_rules2.1.json",
+      "bytes": 51742,
+      "sha256": "ca5ffec6f27096bc3ccff0c85190f596726d67882d4e4304a0016aba41fa0857"
+    },
+    {
+      "file": "private_reports/audit_reference_mimic-iv_long_stay_hgb.html",
+      "bytes": 36631,
+      "sha256": "2238adc7e1d1dc8793b7b0d0914c9af39b5be01e436e406c6b2ff421eae9efbd"
+    },
+    {
+      "file": "private_reports/audit_reference_mimic-iv_long_stay_hgb.json",
+      "bytes": 46959,
+      "sha256": "876df046bb7e2ebe278fe4b3255ee387323c8cafbbea29fe6bcfe25092f6dedd"
+    },
+    {
+      "file": "private_reports/audit_reference_mimic-iv_long_stay_hgb_rules2.0.html",
+      "bytes": 37276,
+      "sha256": "ecac0350d2b1d361437fb001479d5cd4332f83e2a53e58c2223f96529c695d4c"
+    },
+    {
+      "file": "private_reports/audit_reference_mimic-iv_long_stay_hgb_rules2.0.json",
+      "bytes": 47564,
+      "sha256": "74a8444b391cb9a6ebdd48d70ebd1b761ae3d9336a38e8d8a1e8c11b56569f16"
+    },
+    {
+      "file": "private_reports/audit_reference_mimic-iv_long_stay_hgb_rules2.1.html",
+      "bytes": 36984,
+      "sha256": "d80aa32baa3616c323259de8148ac1595ce542c5454018fb36ba87364a93ff69"
+    },
+    {
+      "file": "private_reports/audit_reference_mimic-iv_long_stay_hgb_rules2.1.json",
+      "bytes": 47279,
+      "sha256": "079aa16ef81ef0322c4259dae64b818cc67025bb78975a5b4e1f2912f8120392"
+    },
+    {
+      "file": "private_reports/audit_reference_mimic-iv_long_stay_logistic.html",
+      "bytes": 37888,
+      "sha256": "3e36f67cb032afc226a5c0f77128d765a3d6d9cf9dc29c70e9b3d21b0cf1b3c5"
+    },
+    {
+      "file": "private_reports/audit_reference_mimic-iv_long_stay_logistic.json",
+      "bytes": 47593,
+      "sha256": "2c1fbdaf4264ab56be84d431eb7ba71588b2d86729d5e3177f4125747f08fcca"
+    },
+    {
+      "file": "private_reports/audit_reference_mimic-iv_long_stay_logistic_rules2.0.html",
+      "bytes": 38527,
+      "sha256": "8d870851228cc9903115902e304ef99f689ef5c205ff56e901a0507d15d26ac1"
+    },
+    {
+      "file": "private_reports/audit_reference_mimic-iv_long_stay_logistic_rules2.0.json",
+      "bytes": 48192,
+      "sha256": "b261edee2d8fb2138f92cb65cddfb6f22a5ff7a5849417d001c5c4db7dd0deab"
+    },
+    {
+      "file": "private_reports/audit_reference_mimic-iv_long_stay_logistic_rules2.1.html",
+      "bytes": 38235,
+      "sha256": "cceec11fe8938e0aa16833f087c9e425ad68d986526b75b7194a302337f445f0"
+    },
+    {
+      "file": "private_reports/audit_reference_mimic-iv_long_stay_logistic_rules2.1.json",
+      "bytes": 47907,
+      "sha256": "3cc378efe6b4cb232be0ec978970dfe3ad7dd7f1cde4a02c004bbc4323169c6b"
+    },
+    {
+      "file": "private_reports/audit_reference_mimic-iv_mortality_hgb.html",
+      "bytes": 36580,
+      "sha256": "a86101b801212dcf3cdbfdc8befbdc648774c7ffa3d4c25593704487150e3944"
+    },
+    {
+      "file": "private_reports/audit_reference_mimic-iv_mortality_hgb.json",
+      "bytes": 46908,
+      "sha256": "59aece5310bdef3618b8c6dc9861a45620f9bb4a760a9189990d8d72880898d8"
+    },
+    {
+      "file": "private_reports/audit_reference_mimic-iv_mortality_hgb_rules2.0.html",
+      "bytes": 37220,
+      "sha256": "2c13d78789a81645dd691cb16eaf13832a2f2d039ecd186b2d509fe0643961ac"
+    },
+    {
+      "file": "private_reports/audit_reference_mimic-iv_mortality_hgb_rules2.0.json",
+      "bytes": 47508,
+      "sha256": "fb4929599960bab3b2c196b130014e6323e1fd22d2487753bbe443910d1c0b92"
+    },
+    {
+      "file": "private_reports/audit_reference_mimic-iv_mortality_hgb_rules2.1.html",
+      "bytes": 36924,
+      "sha256": "e9657bac24cd2938961712159f6d4288dce7fb8c7752f831a39faf7cbcf2a0fb"
+    },
+    {
+      "file": "private_reports/audit_reference_mimic-iv_mortality_hgb_rules2.1.json",
+      "bytes": 47219,
+      "sha256": "fe75a902be8994c6c163907493ae3ccc77f23273b1ed124fc131d2ec85925b61"
+    },
+    {
+      "file": "private_reports/audit_reference_mimic-iv_mortality_logistic.html",
+      "bytes": 37829,
+      "sha256": "a58071dc5701530b16a596c560a2b72c7f80f33e5b550b9d11ff57e1155dc556"
+    },
+    {
+      "file": "private_reports/audit_reference_mimic-iv_mortality_logistic.json",
+      "bytes": 47534,
+      "sha256": "306c1c6a8e681a4ca69722e44fd04b6e2446f47faad3c7d10266f12d81e43b24"
+    },
+    {
+      "file": "private_reports/audit_reference_mimic-iv_mortality_logistic_rules2.0.html",
+      "bytes": 38470,
+      "sha256": "cd985ffaf442ca2d89451748153e2bbb0135a722e2f26bdbeb3b45d2fb9bc6a7"
+    },
+    {
+      "file": "private_reports/audit_reference_mimic-iv_mortality_logistic_rules2.0.json",
+      "bytes": 48135,
+      "sha256": "dc3815b1c9924fd03042c98e5422420d726b6285870c61bac3fee19e43a8535e"
+    },
+    {
+      "file": "private_reports/audit_reference_mimic-iv_mortality_logistic_rules2.1.html",
+      "bytes": 38174,
+      "sha256": "7c5b4aa2e1fb1eafb43d0410f923d36114f0f6f5b0d89e06045e78db60587029"
+    },
+    {
+      "file": "private_reports/audit_reference_mimic-iv_mortality_logistic_rules2.1.json",
+      "bytes": 47846,
+      "sha256": "70a58aef41931828e23bbac163d7eb9de3a802cf7b5340baa4b5b5c1f279a8cb"
+    }
+  ],
+  "chain_sha256": "ac01a9f3689dcda97c2df2253e2653010bb202c70ffb4e361f98792e9460f1d8",
+  "data_chain_sha256": "d72b8206c8fbf0dc0ce2afe342f64f894342fa09fcec2f43042c748a42c69c78",
+  "runtime_minutes": 76.2
+}

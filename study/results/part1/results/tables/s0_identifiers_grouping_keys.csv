@@ -1,0 +1,3 @@
+database,patient (grouping key),hospital stay,ICU stay (unit of prediction),site,calendar information
+MIMIC-IV,subject_id,hadm_id,stay_id,single centre,anchor_year_group (3-year window per patient); all dates shifted per patient
+eICU-CRD,uniquepid,patienthealthsystemstayid,patientunitstayid,hospitalid,hospitaldischargeyear; times are minutes from unit admission

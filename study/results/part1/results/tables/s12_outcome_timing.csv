@@ -1,0 +1,5 @@
+database,outcome,events,median hours after the prediction time,within 6 h,within 24 h,within 48 h
+MIMIC-IV,in-hospital mortality,6344,129.37,0.0406683,0.144388,0.251261
+MIMIC-IV,detected AKI 24 to 72 h,6551,15.9667,0.200427,0.740803,1
+eICU-CRD,in-hospital mortality,11832,99.9167,0.0476673,0.171062,0.297921
+eICU-CRD,detected AKI 24 to 72 h,9590,14.05,0.196142,0.706361,1

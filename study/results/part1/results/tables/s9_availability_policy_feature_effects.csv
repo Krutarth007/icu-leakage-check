@@ -1,0 +1,7 @@
+database,policy,features,features with any changed value,stays with any changed value,share of feature values changed,"values present in primary, missing under the policy",most affected features
+MIMIC-IV,registry_clock,108,30,13696,0.00833076,38061,"invasive_vent_on__last, invasive_vent_minutes__sum, invasive_vent_on__max, norepinephrine_amount__sum, norepinephrine_minutes__sum"
+MIMIC-IV,recorded_only,108,30,28578,0.0281144,174469,"invasive_vent_on__last, invasive_vent_on__max, invasive_vent_minutes__sum, phenylephrine_rate__last, phenylephrine_rate__max"
+MIMIC-IV,assumed_lag,108,0,0,0,0,
+eICU-CRD,registry_clock,91,0,0,0,0,
+eICU-CRD,recorded_only,91,37,130448,0.194464,2308433,"heart_rate__last, heart_rate__max, spo2__last, spo2__max, spo2__mean"
+eICU-CRD,assumed_lag,91,37,127009,0.0838782,3359,"heart_rate__last, spo2__mean, resp_rate__last, spo2__last, map_nibp__mean"

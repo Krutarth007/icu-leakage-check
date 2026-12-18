@@ -1,0 +1,12 @@
+database,proxy,denominator,stays,share of stays (any time),share of deaths (any time),share of survivors (any time),share of deaths (by 24 h),share of survivors (by 24 h),AUROC for mortality (any time),AUROC for mortality (by 24 h),"hours from first documentation to death, median"
+MIMIC-IV,"Outcome-proxy ICD code, same admission (assigned after discharge)",mortality analysis set (landmark stays with a recorded hospital discharge status),57460,0.163279,0.696721,0.0970733,,,0.799824,,
+MIMIC-IV,"Do-not-resuscitate code (Z66, V49.86), same admission",mortality analysis set (landmark stays with a recorded hospital discharge status),57460,0.141873,0.560372,0.0899327,,,0.73522,,
+MIMIC-IV,"Palliative care code (Z51.5, V66.7), same admission",mortality analysis set (landmark stays with a recorded hospital discharge status),57460,0.078559,0.494956,0.02688,,,0.734038,,
+MIMIC-IV,Code status limitation (chartevents and provider orders),mortality analysis set (landmark stays with a recorded hospital discharge status),57460,0.226714,0.917245,0.141013,0.324716,0.0905783,0.888116,0.617069,53.6997
+MIMIC-IV,Code status limitation (chartevents only),mortality analysis set (landmark stays with a recorded hospital discharge status),57460,0.0652106,0.254256,0.0417482,,,0.606254,,
+MIMIC-IV,Code status limitation (poe only),mortality analysis set (landmark stays with a recorded hospital discharge status),57460,0.224678,0.912201,0.13935,,,0.886425,,
+MIMIC-IV,"Code status limitation, stays with code status documented by 24 h",stays with code status documented by 24 h,38134,0.286149,0.933801,0.188754,0.41324,0.139672,0.872524,0.636784,
+eICU-CRD,Care limitation (carePlanGeneral),mortality analysis set (landmark stays with a recorded hospital discharge status),129258,0.166257,0.642664,0.118253,0.247126,0.0823157,0.762205,0.582405,42.1083
+eICU-CRD,"Care limitation, stays with any care-limitation entry",stays with any care-limitation entry,125851,0.170757,0.653602,0.121576,0.251332,0.0846284,0.766013,0.583352,
+eICU-CRD,End-of-life discussion (carePlanEOL),mortality analysis set (landmark stays with a recorded hospital discharge status),129258,0.00787572,0.0351589,0.00512663,0.00735294,0.00221416,0.515016,0.502569,30.4833
+eICU-CRD,Do-not-resuscitate diagnosis code (entered any time / by 24 h),mortality analysis set (landmark stays with a recorded hospital discharge status),129258,0,0,0,0,0,0.5,0.5,

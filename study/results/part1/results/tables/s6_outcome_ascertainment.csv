@@ -1,0 +1,47 @@
+database,outcome,quantity,n,share
+MIMIC-IV,mortality,landmark stays without a recorded hospital discharge status,0,0
+MIMIC-IV,prolonged ICU stay,deaths in the ICU before 4 days (non-events by definition),1837,0.0319701
+MIMIC-IV,AKI,landmark stays,57460,1
+MIMIC-IV,AKI,excluded at 24 h: no baseline,112,0.00194918
+MIMIC-IV,AKI,excluded at 24 h: prevalent aki,14452,0.251514
+MIMIC-IV,AKI,excluded at 24 h: prevalent rrt,404,0.00703098
+MIMIC-IV,AKI,excluded at 24 h: chronic dialysis,392,0.00682214
+MIMIC-IV,AKI,excluded at 24 h: baseline high,342,0.00595197
+MIMIC-IV,AKI,eligible stays (detected-AKI analysis set),41758,0.726732
+MIMIC-IV,AKI,"AKI detected in (24, 72] h",6551,0.15688
+MIMIC-IV,AKI,"non-event, creatinine observed through 72 h",29446,0.705158
+MIMIC-IV,AKI,"non-event, no creatinine drawn in the window",1800,0.0431055
+MIMIC-IV,AKI,"non-event, follow-up ended before 72 h",3735,0.0894439
+MIMIC-IV,AKI,"non-event, death in the window first",226,0.00541214
+MIMIC-IV,AKI,eligible stays discharged from the ICU before 72 h (kept: landmark population preserved),26596,0.636908
+MIMIC-IV,AKI,detected-AKI prevalence (events / eligible),6551,0.15688
+MIMIC-IV,AKI,complete-ascertainment prevalence (events / (events + observed non-events)),6551,0.181987
+MIMIC-IV,AKI,eligible stays with a qualifying value drawn by 24 h but resulted after it,216,0.00517266
+MIMIC-IV,AKI,eligible stays if prevalent AKI used clinical time (sensitivity),41548,
+MIMIC-IV,AKI,events by the RRT criterion,28,
+MIMIC-IV,AKI,events at KDIGO stage 1,5733,
+MIMIC-IV,AKI,events at KDIGO stage 2,525,
+MIMIC-IV,AKI,events at KDIGO stage 3,293,
+eICU-CRD,mortality,landmark stays without a recorded hospital discharge status,1190,0.00912241
+eICU-CRD,prolonged ICU stay,deaths in the ICU before 4 days (non-events by definition),2687,0.0205982
+eICU-CRD,AKI,landmark stays,130448,1
+eICU-CRD,AKI,excluded at 24 h: no baseline,4480,0.0343432
+eICU-CRD,AKI,excluded at 24 h: prevalent aki,16631,0.127491
+eICU-CRD,AKI,excluded at 24 h: prevalent rrt,3245,0.0248758
+eICU-CRD,AKI,excluded at 24 h: chronic dialysis,1421,0.0108932
+eICU-CRD,AKI,excluded at 24 h: baseline high,1725,0.0132237
+eICU-CRD,AKI,eligible stays (detected-AKI analysis set),102946,0.789173
+eICU-CRD,AKI,"AKI detected in (24, 72] h",9590,0.0931556
+eICU-CRD,AKI,"non-event, creatinine observed through 72 h",29633,0.28785
+eICU-CRD,AKI,"non-event, no creatinine drawn in the window",15925,0.154693
+eICU-CRD,AKI,"non-event, follow-up ended before 72 h",47088,0.457405
+eICU-CRD,AKI,"non-event, death in the window first",710,0.00689682
+eICU-CRD,AKI,eligible stays discharged from the ICU before 72 h (kept: landmark population preserved),66762,0.648515
+eICU-CRD,AKI,detected-AKI prevalence (events / eligible),9590,0.0931556
+eICU-CRD,AKI,complete-ascertainment prevalence (events / (events + observed non-events)),9590,0.244499
+eICU-CRD,AKI,eligible stays with a qualifying value drawn by 24 h but resulted after it,197,0.00191362
+eICU-CRD,AKI,eligible stays if prevalent AKI used clinical time (sensitivity),103122,
+eICU-CRD,AKI,events by the RRT criterion,241,
+eICU-CRD,AKI,events at KDIGO stage 1,7822,
+eICU-CRD,AKI,events at KDIGO stage 2,821,
+eICU-CRD,AKI,events at KDIGO stage 3,947,

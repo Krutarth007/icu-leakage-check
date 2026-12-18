@@ -1,0 +1,42 @@
+{
+  "MIMIC-IV": {
+    "landmark ICU stays": 57460,
+    "patients": 42067,
+    "mortality analysis set": 57460,
+    "in-hospital mortality": 0.1104,
+    "prolonged ICU stay": 0.2872,
+    "AKI-eligible stays": 41758,
+    "detected AKI": 0.1569,
+    "complete-ascertainment AKI": 0.182,
+    "share of patients with 2 or more ICU stays": 0.2157,
+    "share of ICU stays belonging to patients with repeat stays": 0.4258,
+    "random row split: share of test stays with the patient in training": 0.3538,
+    "measured values charted in the first 24 h but available after the prediction time": 279253,
+    "share of such values": 0.0262,
+    "reference features": 110,
+    "reference audits per rule set": 16,
+    "reference audits with a high-severity finding, rule set 2.0": 16,
+    "  of which the documented synthetic_samples false finding": 16,
+    "reference audits with a high-severity finding, rule set 2.1": 0
+  },
+  "eICU-CRD": {
+    "landmark ICU stays": 130448,
+    "patients": 103009,
+    "mortality analysis set": 129258,
+    "in-hospital mortality": 0.0915,
+    "prolonged ICU stay": 0.2564,
+    "AKI-eligible stays": 102946,
+    "detected AKI": 0.0932,
+    "complete-ascertainment AKI": 0.2445,
+    "share of patients with 2 or more ICU stays": 0.1842,
+    "share of ICU stays belonging to patients with repeat stays": 0.3558,
+    "random row split: share of test stays with the patient in training": 0.2844,
+    "measured values charted in the first 24 h but available after the prediction time": 85415,
+    "share of such values": 0.0212,
+    "reference features": 93,
+    "reference audits per rule set": 16,
+    "reference audits with a high-severity finding, rule set 2.0": 0,
+    "  of which the documented synthetic_samples false finding": 0,
+    "reference audits with a high-severity finding, rule set 2.1": 0
+  }
+}

@@ -1,0 +1,15 @@
+database,quantity,value
+MIMIC-IV,stays with any same-admission diagnosis code,0.999722
+MIMIC-IV,stays with at least one earlier admission,0.482127
+MIMIC-IV,"Charlson index, same admission, mean",2.94058
+MIMIC-IV,"Charlson index, earlier admissions, mean",1.67005
+MIMIC-IV,"AUROC for mortality: Charlson index, same admission",0.661585
+MIMIC-IV,"AUROC for mortality: Charlson index, earlier admissions",0.565773
+eICU-CRD,diagnosis entries entered by 24 h (share of entries),0.356992
+eICU-CRD,diagnosis entries entered after 24 h (share of entries),0.643008
+eICU-CRD,stays with a diagnosis entered by 24 h,0.933636
+eICU-CRD,stays with a diagnosis entered after 24 h,0.395368
+eICU-CRD,"median entry time of diagnoses, hours after unit admission",47.2833
+eICU-CRD,"AUROC for mortality: Charlson index, entries by 24 h",0.563729
+eICU-CRD,"AUROC for mortality: Charlson index, all entries (ignoring entry time)",0.582978
+eICU-CRD,AUROC for mortality: number of diagnoses active at discharge,0.590558

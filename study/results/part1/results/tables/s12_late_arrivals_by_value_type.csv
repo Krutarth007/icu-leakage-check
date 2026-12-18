@@ -1,0 +1,4 @@
+database,value_type,values_charted_first_24h,with_availability_clock,available_after_prediction_time,share available after the prediction time
+eicu,measured value,4021879,4021879,85415,0.0212376
+mimic-iv,interval record completion,227103,227103,18125,0.0798096
+mimic-iv,measured value,10650625,10650625,279253,0.0262194

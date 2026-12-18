@@ -1,0 +1,93 @@
+variable,drugname,records
+dobutamine,Dobutamine (ml/hr),14456
+dobutamine,Dobutamine (mcg/kg/min),10417
+dobutamine,Dobutamine (),1599
+dobutamine,DOBUTamine STD 500 mg Dextrose 5% 250 ml  Premix (mcg/kg/min),291
+dobutamine,Dobutamine,72
+dobutamine,DOBUTamine MAX 1000 mg Dextrose 5% 250 ml  Premix (mcg/kg/min),27
+dobutamine,Dobutamine (mcg/kg/hr),<10
+dobutamine,Dobutamine (mcg/min),<10
+dopamine,Dopamine (ml/hr),28565
+dopamine,Dopamine (mcg/kg/min),14755
+dopamine,Dopamine (),2616
+dopamine,DOPamine STD 400 mg Dextrose 5% 250 ml  Premix (mcg/kg/min),335
+dopamine,Dopamine,203
+dopamine,DOPamine MAX 800 mg Dextrose 5% 250 ml  Premix (mcg/kg/min),84
+dopamine,Dopamine (Unknown),10
+dopamine,Dopamine (mcg/hr),<10
+dopamine,Dopamine (mcg/kg/hr),<10
+dopamine,Dopamine (mcg/min),<10
+dopamine,dopamine (mcg/kg/min),<10
+dopamine,DOPamine STD 15 mg Dextrose 5% 250 ml  Premix (mcg/kg/min),<10
+dopamine,DOPamine STD 400 mg Dextrose 5% 500 ml  Premix (mcg/kg/min),<10
+dopamine,Dopamine (mg/hr),<10
+epinephrine,Epinephrine (ml/hr),17473
+epinephrine,Epinephrine (mcg/min),10121
+epinephrine,Epinephrine (mcg/kg/min),1695
+epinephrine,Epinephrine (),911
+epinephrine,EPINEPHrine(Adrenalin)STD 4 mg Sodium Chloride 0.9% 250 ml (mcg/min),229
+epinephrine,Epinephrine (mg/kg/min),173
+epinephrine,Epinephrine,120
+epinephrine,EPINEPHrine(Adrenalin)MAX 30 mg Sodium Chloride 0.9% 250 ml (mcg/min),67
+epinephrine,EPINEPHrine(Adrenalin)STD 7 mg Sodium Chloride 0.9% 250 ml (mcg/min),<10
+norepinephrine,Norepinephrine (ml/hr),134770
+norepinephrine,Norepinephrine (mcg/min),97472
+norepinephrine,Norepinephrine (mcg/kg/min),31648
+norepinephrine,Norepinephrine (),11303
+norepinephrine,norepinephrine Volume (ml) (ml/hr),6518
+norepinephrine,Norepinephrine STD 4 mg Dextrose 5% 250 ml (mcg/min),2061
+norepinephrine,Norepinephrine MAX 32 mg Dextrose 5% 250 ml (mcg/min),977
+norepinephrine,Norepinephrine,856
+norepinephrine,Levophed (mcg/min),283
+norepinephrine,levophed (mcg/min),102
+norepinephrine,Levophed (ml/hr),90
+norepinephrine,Norepinephrine (mg/hr),52
+norepinephrine,norepinephrine Volume (ml),46
+norepinephrine,levophed  (mcg/min),34
+norepinephrine,Levophed (mg/hr),19
+norepinephrine,Norepinephrine (mcg/hr),15
+norepinephrine,Norepinephrine STD 8 mg Dextrose 5% 500 ml (mcg/min),14
+norepinephrine,Norepinephrine (mcg/kg/hr),13
+norepinephrine,Norepinephrine (mg/min),<10
+norepinephrine,Norepinephrine STD 4 mg Dextrose 5% 500 ml (mcg/min),<10
+norepinephrine,Norepinephrine (mg/kg/min),<10
+norepinephrine,Norepinephrine STD 8 mg Dextrose 5% 250 ml (mcg/min),<10
+norepinephrine,Norepinephrine (Unknown),<10
+norepinephrine,Norepinephrine STD 32 mg Dextrose 5% 500 ml (mcg/min),<10
+norepinephrine,Norepinephrine STD 32 mg Dextrose 5% 282 ml (mcg/min),<10
+norepinephrine,levophed (ml/hr),<10
+norepinephrine,Levophed (mcg/kg/min),<10
+norepinephrine,Norepinephrine (units/min),<10
+phenylephrine,Phenylephrine (ml/hr),30647
+phenylephrine,Phenylephrine (mcg/min),22671
+phenylephrine,Phenylephrine (mcg/kg/min),7715
+phenylephrine,Phenylephrine (),2640
+phenylephrine,Volume (ml) Phenylephrine (),2395
+phenylephrine,Phenylephrine  STD 20 mg Sodium Chloride 0.9% 250 ml (mcg/min),887
+phenylephrine,Phenylephrine  MAX 100 mg Sodium Chloride 0.9% 250 ml (mcg/min),439
+phenylephrine,Phenylephrine,329
+phenylephrine,Phenylephrine (mcg/min) (mcg/min),50
+phenylephrine,Phenylephrine (mcg/hr),26
+phenylephrine,Neosynephrine (mcg/min),24
+phenylephrine,NeoSynephrine (mcg/min),17
+phenylephrine,Phenylephrine (mcg/kg/min) (mcg/kg/min),17
+phenylephrine,Volume (ml) Phenylephrine,15
+phenylephrine,Phenylephrine (mg/kg/min),<10
+phenylephrine,NEO-SYNEPHRINE (mcg/min),<10
+phenylephrine,Phenylephrine  STD 20 mg Sodium Chloride 0.9% 500 ml (mcg/min),<10
+vasopressin,Vasopressin (units/min),29465
+vasopressin,Vasopressin (ml/hr),28197
+vasopressin,Vasopressin (),2847
+vasopressin,Vasopressin (units/hr),402
+vasopressin,Vasopressin 40 Units Sodium Chloride 0.9% 100 ml (units/min),248
+vasopressin,Vasopressin,127
+vasopressin,VAsopressin (units/min),72
+vasopressin,Vasopressin (mg/min),55
+vasopressin,vasopressin (units/min),41
+vasopressin,Vasopressin (Unknown),13
+vasopressin,Vasopressin (mcg/min),<10
+vasopressin,Vasopressin 40 Units Sodium Chloride 0.9% 100 ml (units/hr),<10
+vasopressin,Vasopressin (mcg/kg/min),<10
+vasopressin,Vasopressin 40 Units Sodium Chloride 0.9% 100 ml (Unknown),<10
+vasopressin,Vasopressin 40 Units Sodium Chloride 0.9% 100 ml (units/kg/hr),<10
+vasopressin,Vasopressin (units/kg/min),<10

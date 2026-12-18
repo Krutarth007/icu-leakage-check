@@ -1,0 +1,13 @@
+database,source,clinical time,availability time,rule in the reference pipeline,events,share recorded,share override,share assumed,known limits
+MIMIC-IV,chartevents,charttime,storetime,Hourly bins available when their last value was stored,12227413,1,0,0,Storage may follow display (batch validation) or precede it
+MIMIC-IV,inputevents,"starttime, endtime",storetime (registry); start time (study override),"Rate and running state known at the start, stop known at the end, amount and duration prorated at 24 h",953212,0,1,0,storetime is usually written when the segment is completed; the override is reported and tested (Section 9)
+MIMIC-IV,labevents,charttime (near specimen collection),storetime (result stored),Values used only when stored by the prediction time,2840591,1,0,0,Preliminary and corrected results are not distinguished
+MIMIC-IV,outputevents,charttime,storetime,Hourly sums available at the latest storetime in the hour,1371825,1,0,0,As chartevents
+MIMIC-IV,procedureevents,"starttime, endtime",storetime (registry); start time (study override),"Ventilation on/off at start and end, duration prorated at 24 h",80470,0,1,0,As inputevents
+eICU-CRD,infusionDrug,infusionoffset,none recorded,Clinical time used; point documentations of the current state,516304,0,0,1,"No entry time, no stop time"
+eICU-CRD,intakeOutput,intakeoutputoffset,intakeoutputentryoffset,Hourly sums available at the latest entry time in the hour,1214563,1,0,0,As nurseCharting
+eICU-CRD,lab,labresultoffset (specimen drawn),labresultrevisedoffset (value entered),Values used only when entered by the prediction time,5394316,1,0,0,"For revised values only the latest entry time is kept, so availability may be later than the first result (conservative)"
+eICU-CRD,nurseCharting,nursingchartoffset,nursingchartentryoffset,Values used only when entered by the prediction time,1270295,1,0,0,Entry may differ from display
+eICU-CRD,treatment,treatmentoffset (entry),none recorded,Clinical time used; point documentations,80324,0,0,1,No separate entry time
+eICU-CRD,vitalAperiodic,observationoffset,none recorded,Clinical time used (automatically captured),9085508,0,0,1,No entry time
+eICU-CRD,vitalPeriodic,observationoffset,none recorded,Clinical time used (automatically captured),16865231,0,0,1,No entry time

@@ -1,0 +1,5 @@
+database,filter computed on,features built,"kept (training stays, used)",kept on these stays,features whose inclusion would change
+MIMIC-IV,training and validation stays,108,108,108,0
+MIMIC-IV,all stays,108,108,108,0
+eICU-CRD,training and validation stays,91,91,91,0
+eICU-CRD,all stays,91,91,91,0

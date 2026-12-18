@@ -1,0 +1,95 @@
+database,table,item,variable,label in the database
+mimic-iv,chartevents,220045,heart_rate,Heart Rate
+mimic-iv,chartevents,220210,resp_rate,Respiratory Rate
+mimic-iv,chartevents,224690,resp_rate,Respiratory Rate (Total)
+mimic-iv,chartevents,220277,spo2,O2 saturation pulseoxymetry
+mimic-iv,chartevents,223762,temperature,Temperature Celsius
+mimic-iv,chartevents,223761,temperature_f,Temperature Fahrenheit
+mimic-iv,chartevents,220052,map_invasive,Arterial Blood Pressure mean
+mimic-iv,chartevents,220181,map_nibp,Non Invasive Blood Pressure mean
+mimic-iv,chartevents,220179,sbp_nibp,Non Invasive Blood Pressure systolic
+mimic-iv,chartevents,220739,gcs_eye,GCS - Eye Opening
+mimic-iv,chartevents,223900,gcs_verbal,GCS - Verbal Response
+mimic-iv,chartevents,223901,gcs_motor,GCS - Motor Response
+mimic-iv,chartevents,223758,code_status,Code Status
+mimic-iv,chartevents (dialysis active),226499,rrt,Hemodialysis Output
+mimic-iv,chartevents (dialysis active),224154,rrt,Dialysate Rate
+mimic-iv,chartevents (dialysis active),225183,rrt,Current Goal
+mimic-iv,chartevents (dialysis active),227438,rrt,Volume not removed
+mimic-iv,chartevents (dialysis active),224191,rrt,Hourly Patient Fluid Removal
+mimic-iv,chartevents (dialysis active),225806,rrt,Volume In (PD)
+mimic-iv,chartevents (dialysis active),225807,rrt,Volume Out (PD)
+mimic-iv,chartevents (dialysis active),228004,rrt,Citrate (ACD-A)
+mimic-iv,chartevents (dialysis active),228005,rrt,PBP (Prefilter) Replacement Rate
+mimic-iv,chartevents (dialysis active),228006,rrt,Post Filter Replacement Rate
+mimic-iv,chartevents (dialysis active),224144,rrt,Blood Flow (ml/min)
+mimic-iv,chartevents (dialysis active),224145,rrt,Heparin Dose (per hour)
+mimic-iv,chartevents (dialysis active),224153,rrt,Replacement Rate
+mimic-iv,chartevents (dialysis active),226457,rrt,Ultrafiltrate Output
+mimic-iv,chartevents (dialysis active),225965,rrt,Peritoneal Dialysis Catheter Status
+mimic-iv,labevents,50813,lactate,Lactate
+mimic-iv,labevents,50912,creatinine,Creatinine
+mimic-iv,labevents,51006,bun,Urea Nitrogen
+mimic-iv,labevents,51301,wbc,White Blood Cells
+mimic-iv,labevents,51265,platelets,Platelet Count
+mimic-iv,labevents,50971,potassium,Potassium
+mimic-iv,labevents,50983,sodium,Sodium
+mimic-iv,labevents,50882,bicarbonate,Bicarbonate
+mimic-iv,labevents,50885,bilirubin,"Bilirubin, Total"
+mimic-iv,labevents,51222,hemoglobin,Hemoglobin
+mimic-iv,labevents,50931,glucose,Glucose
+mimic-iv,labevents,50820,ph,pH
+mimic-iv,outputevents,226559,urine_output,Foley
+mimic-iv,outputevents,226560,urine_output,Void
+mimic-iv,outputevents,226561,urine_output,Condom Cath
+mimic-iv,outputevents,226584,urine_output,Ileoconduit
+mimic-iv,outputevents,226563,urine_output,Suprapubic
+mimic-iv,outputevents,226564,urine_output,R Nephrostomy
+mimic-iv,outputevents,226565,urine_output,L Nephrostomy
+mimic-iv,outputevents,226567,urine_output,Straight Cath
+mimic-iv,outputevents,226557,urine_output,R Ureteral Stent
+mimic-iv,outputevents,226558,urine_output,L Ureteral Stent
+mimic-iv,outputevents,227488,urine_output,GU Irrigant Volume In
+mimic-iv,outputevents,227489,urine_output,GU Irrigant/Urine Volume Out
+mimic-iv,inputevents,221906,norepinephrine,Norepinephrine
+mimic-iv,inputevents,221289,epinephrine,Epinephrine
+mimic-iv,inputevents,222315,vasopressin,Vasopressin
+mimic-iv,inputevents,221749,phenylephrine,Phenylephrine
+mimic-iv,inputevents,221662,dopamine,Dopamine
+mimic-iv,inputevents,221653,dobutamine,Dobutamine
+mimic-iv,procedureevents,225792,invasive_vent,Invasive Ventilation
+mimic-iv,procedureevents,225794,noninvasive_vent,Non-invasive Ventilation
+mimic-iv,procedureevents,225441,hemodialysis,Hemodialysis
+mimic-iv,procedureevents,225802,crrt,Dialysis - CRRT
+mimic-iv,procedureevents,225803,cvvhd,Dialysis - CVVHD
+mimic-iv,procedureevents,225805,peritoneal,Peritoneal Dialysis
+mimic-iv,procedureevents,225809,cvvhdf,Dialysis - CVVHDF
+mimic-iv,procedureevents,225955,scuf,Dialysis - SCUF
+eicu,lab,bicarbonate,bicarbonate,labname
+eicu,lab,total bilirubin,bilirubin,labname
+eicu,lab,BUN,bun,labname
+eicu,lab,creatinine,creatinine,labname
+eicu,lab,"glucose, bedside glucose",glucose,labname
+eicu,lab,Hgb,hemoglobin,labname
+eicu,lab,lactate,lactate,labname
+eicu,lab,pH,ph,labname
+eicu,lab,platelets x 1000,platelets,labname
+eicu,lab,potassium,potassium,labname
+eicu,lab,sodium,sodium,labname
+eicu,lab,WBC x 1000,wbc,labname
+eicu,vitalPeriodic,heartrate,heart_rate,column
+eicu,vitalPeriodic,respiration,resp_rate,column
+eicu,vitalPeriodic,sao2,spo2,column
+eicu,vitalPeriodic,temperature,temperature,column
+eicu,vitalPeriodic,systemicmean,map_invasive,column
+eicu,vitalAperiodic,noninvasivemean,map_nibp,column
+eicu,vitalAperiodic,noninvasivesystolic,sbp_nibp,column
+eicu,nurseCharting,'Glasgow coma score'/'GCS Total'; 'Score (Glasgow Coma Scale)'/'Value',gcs_total,cell type label and name
+eicu,intakeOutput,cellpath 'flowsheet|Flowsheet Cell Labels|I&O|Output (ml)|...' with label containing 'urine',urine_output,cell path
+eicu,infusionDrug,8 drug names (see s2_item_mappings_eicu_drugs),dobutamine_running,drugname
+eicu,infusionDrug,14 drug names (see s2_item_mappings_eicu_drugs),dopamine_running,drugname
+eicu,infusionDrug,9 drug names (see s2_item_mappings_eicu_drugs),epinephrine_running,drugname
+eicu,infusionDrug,28 drug names (see s2_item_mappings_eicu_drugs),norepinephrine_running,drugname
+eicu,infusionDrug,17 drug names (see s2_item_mappings_eicu_drugs),phenylephrine_running,drugname
+eicu,infusionDrug,16 drug names (see s2_item_mappings_eicu_drugs),vasopressin_running,drugname
+eicu,treatment,treatmentstring containing 'mechanical ventilation',mech_vent_documented,treatment string

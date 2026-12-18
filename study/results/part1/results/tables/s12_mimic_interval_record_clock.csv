@@ -1,0 +1,9 @@
+database,table,variable,segments_started_in_first_24h,running_at_prediction_time,storetime_after_prediction_time,median_storetime_minus_end_min,median_storetime_minus_start_min
+mimic-iv,inputevents,dobutamine,1991,400,345,-12,34
+mimic-iv,inputevents,dopamine,7279,484,308,-19,12
+mimic-iv,inputevents,epinephrine,11494,749,384,-33,4
+mimic-iv,inputevents,norepinephrine,97198,5037,2452,-21,4
+mimic-iv,inputevents,phenylephrine,80253,2769,1477,-18,3
+mimic-iv,inputevents,vasopressin,5783,1618,945,-41,13
+mimic-iv,procedureevents,invasive_vent,21709,11231,11564,3,1374
+mimic-iv,procedureevents,noninvasive_vent,1396,500,650,56,945

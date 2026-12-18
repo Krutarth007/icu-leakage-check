@@ -1,0 +1,289 @@
+rule set,database,task,model,mode,check_id,missing_inputs,reason
+2.0,MIMIC-IV,mortality,logistic,table,site_overlap,site_id,not applicable: single-hospital database
+2.0,MIMIC-IV,mortality,logistic,table,event_timing,events (provenance of the features),input not supplied
+2.0,MIMIC-IV,mortality,logistic,table,truncation_invariance,feature_builder; raw_events,input not supplied
+2.0,MIMIC-IV,mortality,logistic,table,outcome_timing,outcome_time,input not supplied
+2.0,MIMIC-IV,mortality,logistic,table,eligibility_timing,eligibility_time,input not supplied
+2.0,MIMIC-IV,mortality,logistic,table,cohort_selection,cohort_flow,input not supplied
+2.0,MIMIC-IV,mortality,logistic,table,label_ascertainment,"ascertainment, or followup_end with outcome_horizon and index_time",input not supplied
+2.0,MIMIC-IV,mortality,logistic,table,preprocessing_fit,preprocessor (a fitted scikit-learn transformer or Pipeline),input not supplied
+2.0,MIMIC-IV,mortality,logistic,table,feature_selection,feature_selection with 'selected',not applicable: no label-based feature selection (presence filter replayed in s9_presence_filter_replay)
+2.0,MIMIC-IV,mortality,logistic,table,model_selection,tuning_log,input not supplied
+2.0,MIMIC-IV,mortality,logistic,table,threshold_selection,scores; threshold,input not supplied
+2.0,MIMIC-IV,mortality,logistic,table,declarations,declarations,input not supplied
+2.0,MIMIC-IV,mortality,logistic,provenance,site_overlap,site_id,not applicable: single-hospital database
+2.0,MIMIC-IV,mortality,logistic,provenance,feature_selection,feature_selection with 'selected',not applicable: no label-based feature selection (presence filter replayed in s9_presence_filter_replay)
+2.0,MIMIC-IV,mortality,logistic,provenance,declarations,declarations,input not supplied
+2.0,MIMIC-IV,mortality,logistic,full,site_overlap,site_id,not applicable: single-hospital database
+2.0,MIMIC-IV,mortality,logistic,full,feature_selection,feature_selection with 'selected',not applicable: no label-based feature selection (presence filter replayed in s9_presence_filter_replay)
+2.1,MIMIC-IV,mortality,logistic,table,site_overlap,site_id,not applicable: single-hospital database
+2.1,MIMIC-IV,mortality,logistic,table,event_timing,events (provenance of the features),input not supplied
+2.1,MIMIC-IV,mortality,logistic,table,truncation_invariance,feature_builder; raw_events,input not supplied
+2.1,MIMIC-IV,mortality,logistic,table,outcome_timing,outcome_time,input not supplied
+2.1,MIMIC-IV,mortality,logistic,table,eligibility_timing,eligibility_time,input not supplied
+2.1,MIMIC-IV,mortality,logistic,table,cohort_selection,cohort_flow,input not supplied
+2.1,MIMIC-IV,mortality,logistic,table,label_ascertainment,"ascertainment, or followup_end with outcome_horizon and index_time",input not supplied
+2.1,MIMIC-IV,mortality,logistic,table,preprocessing_fit,preprocessor (a fitted scikit-learn transformer or Pipeline),input not supplied
+2.1,MIMIC-IV,mortality,logistic,table,feature_selection,feature_selection with 'selected',not applicable: no label-based feature selection (presence filter replayed in s9_presence_filter_replay)
+2.1,MIMIC-IV,mortality,logistic,table,model_selection,tuning_log,input not supplied
+2.1,MIMIC-IV,mortality,logistic,table,threshold_selection,scores; threshold,input not supplied
+2.1,MIMIC-IV,mortality,logistic,table,declarations,declarations,input not supplied
+2.1,MIMIC-IV,mortality,logistic,provenance,site_overlap,site_id,not applicable: single-hospital database
+2.1,MIMIC-IV,mortality,logistic,provenance,feature_selection,feature_selection with 'selected',not applicable: no label-based feature selection (presence filter replayed in s9_presence_filter_replay)
+2.1,MIMIC-IV,mortality,logistic,provenance,declarations,declarations,input not supplied
+2.1,MIMIC-IV,mortality,logistic,full,site_overlap,site_id,not applicable: single-hospital database
+2.1,MIMIC-IV,mortality,logistic,full,feature_selection,feature_selection with 'selected',not applicable: no label-based feature selection (presence filter replayed in s9_presence_filter_replay)
+2.0,MIMIC-IV,mortality,hgb,full,site_overlap,site_id,not applicable: single-hospital database
+2.0,MIMIC-IV,mortality,hgb,full,preprocessing_fit,preprocessor (a fitted scikit-learn transformer or Pipeline),not applicable: gradient boosting has no separately fitted preprocessing
+2.0,MIMIC-IV,mortality,hgb,full,feature_selection,feature_selection with 'selected',not applicable: no label-based feature selection (presence filter replayed in s9_presence_filter_replay)
+2.1,MIMIC-IV,mortality,hgb,full,site_overlap,site_id,not applicable: single-hospital database
+2.1,MIMIC-IV,mortality,hgb,full,preprocessing_fit,preprocessor (a fitted scikit-learn transformer or Pipeline),not applicable: gradient boosting has no separately fitted preprocessing
+2.1,MIMIC-IV,mortality,hgb,full,feature_selection,feature_selection with 'selected',not applicable: no label-based feature selection (presence filter replayed in s9_presence_filter_replay)
+2.0,MIMIC-IV,long_stay,logistic,table,site_overlap,site_id,not applicable: single-hospital database
+2.0,MIMIC-IV,long_stay,logistic,table,event_timing,events (provenance of the features),input not supplied
+2.0,MIMIC-IV,long_stay,logistic,table,truncation_invariance,feature_builder; raw_events,input not supplied
+2.0,MIMIC-IV,long_stay,logistic,table,outcome_timing,outcome_time,input not supplied
+2.0,MIMIC-IV,long_stay,logistic,table,eligibility_timing,eligibility_time,input not supplied
+2.0,MIMIC-IV,long_stay,logistic,table,cohort_selection,cohort_flow,input not supplied
+2.0,MIMIC-IV,long_stay,logistic,table,label_ascertainment,"ascertainment, or followup_end with outcome_horizon and index_time",input not supplied
+2.0,MIMIC-IV,long_stay,logistic,table,preprocessing_fit,preprocessor (a fitted scikit-learn transformer or Pipeline),input not supplied
+2.0,MIMIC-IV,long_stay,logistic,table,feature_selection,feature_selection with 'selected',not applicable: no label-based feature selection (presence filter replayed in s9_presence_filter_replay)
+2.0,MIMIC-IV,long_stay,logistic,table,model_selection,tuning_log,input not supplied
+2.0,MIMIC-IV,long_stay,logistic,table,threshold_selection,scores; threshold,input not supplied
+2.0,MIMIC-IV,long_stay,logistic,table,declarations,declarations,input not supplied
+2.0,MIMIC-IV,long_stay,logistic,provenance,site_overlap,site_id,not applicable: single-hospital database
+2.0,MIMIC-IV,long_stay,logistic,provenance,feature_selection,feature_selection with 'selected',not applicable: no label-based feature selection (presence filter replayed in s9_presence_filter_replay)
+2.0,MIMIC-IV,long_stay,logistic,provenance,declarations,declarations,input not supplied
+2.0,MIMIC-IV,long_stay,logistic,full,site_overlap,site_id,not applicable: single-hospital database
+2.0,MIMIC-IV,long_stay,logistic,full,feature_selection,feature_selection with 'selected',not applicable: no label-based feature selection (presence filter replayed in s9_presence_filter_replay)
+2.1,MIMIC-IV,long_stay,logistic,table,site_overlap,site_id,not applicable: single-hospital database
+2.1,MIMIC-IV,long_stay,logistic,table,event_timing,events (provenance of the features),input not supplied
+2.1,MIMIC-IV,long_stay,logistic,table,truncation_invariance,feature_builder; raw_events,input not supplied
+2.1,MIMIC-IV,long_stay,logistic,table,outcome_timing,outcome_time,input not supplied
+2.1,MIMIC-IV,long_stay,logistic,table,eligibility_timing,eligibility_time,input not supplied
+2.1,MIMIC-IV,long_stay,logistic,table,cohort_selection,cohort_flow,input not supplied
+2.1,MIMIC-IV,long_stay,logistic,table,label_ascertainment,"ascertainment, or followup_end with outcome_horizon and index_time",input not supplied
+2.1,MIMIC-IV,long_stay,logistic,table,preprocessing_fit,preprocessor (a fitted scikit-learn transformer or Pipeline),input not supplied
+2.1,MIMIC-IV,long_stay,logistic,table,feature_selection,feature_selection with 'selected',not applicable: no label-based feature selection (presence filter replayed in s9_presence_filter_replay)
+2.1,MIMIC-IV,long_stay,logistic,table,model_selection,tuning_log,input not supplied
+2.1,MIMIC-IV,long_stay,logistic,table,threshold_selection,scores; threshold,input not supplied
+2.1,MIMIC-IV,long_stay,logistic,table,declarations,declarations,input not supplied
+2.1,MIMIC-IV,long_stay,logistic,provenance,site_overlap,site_id,not applicable: single-hospital database
+2.1,MIMIC-IV,long_stay,logistic,provenance,feature_selection,feature_selection with 'selected',not applicable: no label-based feature selection (presence filter replayed in s9_presence_filter_replay)
+2.1,MIMIC-IV,long_stay,logistic,provenance,declarations,declarations,input not supplied
+2.1,MIMIC-IV,long_stay,logistic,full,site_overlap,site_id,not applicable: single-hospital database
+2.1,MIMIC-IV,long_stay,logistic,full,feature_selection,feature_selection with 'selected',not applicable: no label-based feature selection (presence filter replayed in s9_presence_filter_replay)
+2.0,MIMIC-IV,long_stay,hgb,full,site_overlap,site_id,not applicable: single-hospital database
+2.0,MIMIC-IV,long_stay,hgb,full,preprocessing_fit,preprocessor (a fitted scikit-learn transformer or Pipeline),not applicable: gradient boosting has no separately fitted preprocessing
+2.0,MIMIC-IV,long_stay,hgb,full,feature_selection,feature_selection with 'selected',not applicable: no label-based feature selection (presence filter replayed in s9_presence_filter_replay)
+2.1,MIMIC-IV,long_stay,hgb,full,site_overlap,site_id,not applicable: single-hospital database
+2.1,MIMIC-IV,long_stay,hgb,full,preprocessing_fit,preprocessor (a fitted scikit-learn transformer or Pipeline),not applicable: gradient boosting has no separately fitted preprocessing
+2.1,MIMIC-IV,long_stay,hgb,full,feature_selection,feature_selection with 'selected',not applicable: no label-based feature selection (presence filter replayed in s9_presence_filter_replay)
+2.0,MIMIC-IV,aki,logistic,table,site_overlap,site_id,not applicable: single-hospital database
+2.0,MIMIC-IV,aki,logistic,table,event_timing,events (provenance of the features),input not supplied
+2.0,MIMIC-IV,aki,logistic,table,truncation_invariance,feature_builder; raw_events,input not supplied
+2.0,MIMIC-IV,aki,logistic,table,outcome_timing,outcome_time,input not supplied
+2.0,MIMIC-IV,aki,logistic,table,eligibility_timing,eligibility_time,input not supplied
+2.0,MIMIC-IV,aki,logistic,table,cohort_selection,cohort_flow,input not supplied
+2.0,MIMIC-IV,aki,logistic,table,label_ascertainment,"ascertainment, or followup_end with outcome_horizon and index_time",input not supplied
+2.0,MIMIC-IV,aki,logistic,table,preprocessing_fit,preprocessor (a fitted scikit-learn transformer or Pipeline),input not supplied
+2.0,MIMIC-IV,aki,logistic,table,feature_selection,feature_selection with 'selected',not applicable: no label-based feature selection (presence filter replayed in s9_presence_filter_replay)
+2.0,MIMIC-IV,aki,logistic,table,model_selection,tuning_log,input not supplied
+2.0,MIMIC-IV,aki,logistic,table,threshold_selection,scores; threshold,input not supplied
+2.0,MIMIC-IV,aki,logistic,table,declarations,declarations,input not supplied
+2.0,MIMIC-IV,aki,logistic,provenance,site_overlap,site_id,not applicable: single-hospital database
+2.0,MIMIC-IV,aki,logistic,provenance,feature_selection,feature_selection with 'selected',not applicable: no label-based feature selection (presence filter replayed in s9_presence_filter_replay)
+2.0,MIMIC-IV,aki,logistic,provenance,declarations,declarations,input not supplied
+2.0,MIMIC-IV,aki,logistic,full,site_overlap,site_id,not applicable: single-hospital database
+2.0,MIMIC-IV,aki,logistic,full,feature_selection,feature_selection with 'selected',not applicable: no label-based feature selection (presence filter replayed in s9_presence_filter_replay)
+2.1,MIMIC-IV,aki,logistic,table,site_overlap,site_id,not applicable: single-hospital database
+2.1,MIMIC-IV,aki,logistic,table,event_timing,events (provenance of the features),input not supplied
+2.1,MIMIC-IV,aki,logistic,table,truncation_invariance,feature_builder; raw_events,input not supplied
+2.1,MIMIC-IV,aki,logistic,table,outcome_timing,outcome_time,input not supplied
+2.1,MIMIC-IV,aki,logistic,table,eligibility_timing,eligibility_time,input not supplied
+2.1,MIMIC-IV,aki,logistic,table,cohort_selection,cohort_flow,input not supplied
+2.1,MIMIC-IV,aki,logistic,table,label_ascertainment,"ascertainment, or followup_end with outcome_horizon and index_time",input not supplied
+2.1,MIMIC-IV,aki,logistic,table,preprocessing_fit,preprocessor (a fitted scikit-learn transformer or Pipeline),input not supplied
+2.1,MIMIC-IV,aki,logistic,table,feature_selection,feature_selection with 'selected',not applicable: no label-based feature selection (presence filter replayed in s9_presence_filter_replay)
+2.1,MIMIC-IV,aki,logistic,table,model_selection,tuning_log,input not supplied
+2.1,MIMIC-IV,aki,logistic,table,threshold_selection,scores; threshold,input not supplied
+2.1,MIMIC-IV,aki,logistic,table,declarations,declarations,input not supplied
+2.1,MIMIC-IV,aki,logistic,provenance,site_overlap,site_id,not applicable: single-hospital database
+2.1,MIMIC-IV,aki,logistic,provenance,feature_selection,feature_selection with 'selected',not applicable: no label-based feature selection (presence filter replayed in s9_presence_filter_replay)
+2.1,MIMIC-IV,aki,logistic,provenance,declarations,declarations,input not supplied
+2.1,MIMIC-IV,aki,logistic,full,site_overlap,site_id,not applicable: single-hospital database
+2.1,MIMIC-IV,aki,logistic,full,feature_selection,feature_selection with 'selected',not applicable: no label-based feature selection (presence filter replayed in s9_presence_filter_replay)
+2.0,MIMIC-IV,aki,hgb,full,site_overlap,site_id,not applicable: single-hospital database
+2.0,MIMIC-IV,aki,hgb,full,preprocessing_fit,preprocessor (a fitted scikit-learn transformer or Pipeline),not applicable: gradient boosting has no separately fitted preprocessing
+2.0,MIMIC-IV,aki,hgb,full,feature_selection,feature_selection with 'selected',not applicable: no label-based feature selection (presence filter replayed in s9_presence_filter_replay)
+2.1,MIMIC-IV,aki,hgb,full,site_overlap,site_id,not applicable: single-hospital database
+2.1,MIMIC-IV,aki,hgb,full,preprocessing_fit,preprocessor (a fitted scikit-learn transformer or Pipeline),not applicable: gradient boosting has no separately fitted preprocessing
+2.1,MIMIC-IV,aki,hgb,full,feature_selection,feature_selection with 'selected',not applicable: no label-based feature selection (presence filter replayed in s9_presence_filter_replay)
+2.0,MIMIC-IV,aki_complete,logistic,table,site_overlap,site_id,not applicable: single-hospital database
+2.0,MIMIC-IV,aki_complete,logistic,table,event_timing,events (provenance of the features),input not supplied
+2.0,MIMIC-IV,aki_complete,logistic,table,truncation_invariance,feature_builder; raw_events,input not supplied
+2.0,MIMIC-IV,aki_complete,logistic,table,outcome_timing,outcome_time,input not supplied
+2.0,MIMIC-IV,aki_complete,logistic,table,eligibility_timing,eligibility_time,input not supplied
+2.0,MIMIC-IV,aki_complete,logistic,table,cohort_selection,cohort_flow,input not supplied
+2.0,MIMIC-IV,aki_complete,logistic,table,label_ascertainment,"ascertainment, or followup_end with outcome_horizon and index_time",input not supplied
+2.0,MIMIC-IV,aki_complete,logistic,table,preprocessing_fit,preprocessor (a fitted scikit-learn transformer or Pipeline),input not supplied
+2.0,MIMIC-IV,aki_complete,logistic,table,feature_selection,feature_selection with 'selected',not applicable: no label-based feature selection (presence filter replayed in s9_presence_filter_replay)
+2.0,MIMIC-IV,aki_complete,logistic,table,model_selection,tuning_log,input not supplied
+2.0,MIMIC-IV,aki_complete,logistic,table,threshold_selection,scores; threshold,input not supplied
+2.0,MIMIC-IV,aki_complete,logistic,table,declarations,declarations,input not supplied
+2.0,MIMIC-IV,aki_complete,logistic,provenance,site_overlap,site_id,not applicable: single-hospital database
+2.0,MIMIC-IV,aki_complete,logistic,provenance,feature_selection,feature_selection with 'selected',not applicable: no label-based feature selection (presence filter replayed in s9_presence_filter_replay)
+2.0,MIMIC-IV,aki_complete,logistic,provenance,declarations,declarations,input not supplied
+2.0,MIMIC-IV,aki_complete,logistic,full,site_overlap,site_id,not applicable: single-hospital database
+2.0,MIMIC-IV,aki_complete,logistic,full,feature_selection,feature_selection with 'selected',not applicable: no label-based feature selection (presence filter replayed in s9_presence_filter_replay)
+2.1,MIMIC-IV,aki_complete,logistic,table,site_overlap,site_id,not applicable: single-hospital database
+2.1,MIMIC-IV,aki_complete,logistic,table,event_timing,events (provenance of the features),input not supplied
+2.1,MIMIC-IV,aki_complete,logistic,table,truncation_invariance,feature_builder; raw_events,input not supplied
+2.1,MIMIC-IV,aki_complete,logistic,table,outcome_timing,outcome_time,input not supplied
+2.1,MIMIC-IV,aki_complete,logistic,table,eligibility_timing,eligibility_time,input not supplied
+2.1,MIMIC-IV,aki_complete,logistic,table,cohort_selection,cohort_flow,input not supplied
+2.1,MIMIC-IV,aki_complete,logistic,table,label_ascertainment,"ascertainment, or followup_end with outcome_horizon and index_time",input not supplied
+2.1,MIMIC-IV,aki_complete,logistic,table,preprocessing_fit,preprocessor (a fitted scikit-learn transformer or Pipeline),input not supplied
+2.1,MIMIC-IV,aki_complete,logistic,table,feature_selection,feature_selection with 'selected',not applicable: no label-based feature selection (presence filter replayed in s9_presence_filter_replay)
+2.1,MIMIC-IV,aki_complete,logistic,table,model_selection,tuning_log,input not supplied
+2.1,MIMIC-IV,aki_complete,logistic,table,threshold_selection,scores; threshold,input not supplied
+2.1,MIMIC-IV,aki_complete,logistic,table,declarations,declarations,input not supplied
+2.1,MIMIC-IV,aki_complete,logistic,provenance,site_overlap,site_id,not applicable: single-hospital database
+2.1,MIMIC-IV,aki_complete,logistic,provenance,feature_selection,feature_selection with 'selected',not applicable: no label-based feature selection (presence filter replayed in s9_presence_filter_replay)
+2.1,MIMIC-IV,aki_complete,logistic,provenance,declarations,declarations,input not supplied
+2.1,MIMIC-IV,aki_complete,logistic,full,site_overlap,site_id,not applicable: single-hospital database
+2.1,MIMIC-IV,aki_complete,logistic,full,feature_selection,feature_selection with 'selected',not applicable: no label-based feature selection (presence filter replayed in s9_presence_filter_replay)
+2.0,MIMIC-IV,aki_complete,hgb,full,site_overlap,site_id,not applicable: single-hospital database
+2.0,MIMIC-IV,aki_complete,hgb,full,preprocessing_fit,preprocessor (a fitted scikit-learn transformer or Pipeline),not applicable: gradient boosting has no separately fitted preprocessing
+2.0,MIMIC-IV,aki_complete,hgb,full,feature_selection,feature_selection with 'selected',not applicable: no label-based feature selection (presence filter replayed in s9_presence_filter_replay)
+2.1,MIMIC-IV,aki_complete,hgb,full,site_overlap,site_id,not applicable: single-hospital database
+2.1,MIMIC-IV,aki_complete,hgb,full,preprocessing_fit,preprocessor (a fitted scikit-learn transformer or Pipeline),not applicable: gradient boosting has no separately fitted preprocessing
+2.1,MIMIC-IV,aki_complete,hgb,full,feature_selection,feature_selection with 'selected',not applicable: no label-based feature selection (presence filter replayed in s9_presence_filter_replay)
+2.0,eICU-CRD,mortality,logistic,table,event_timing,events (provenance of the features),input not supplied
+2.0,eICU-CRD,mortality,logistic,table,truncation_invariance,feature_builder; raw_events,input not supplied
+2.0,eICU-CRD,mortality,logistic,table,outcome_timing,outcome_time,input not supplied
+2.0,eICU-CRD,mortality,logistic,table,eligibility_timing,eligibility_time,input not supplied
+2.0,eICU-CRD,mortality,logistic,table,cohort_selection,cohort_flow,input not supplied
+2.0,eICU-CRD,mortality,logistic,table,label_ascertainment,"ascertainment, or followup_end with outcome_horizon and index_time",input not supplied
+2.0,eICU-CRD,mortality,logistic,table,preprocessing_fit,preprocessor (a fitted scikit-learn transformer or Pipeline),input not supplied
+2.0,eICU-CRD,mortality,logistic,table,feature_selection,feature_selection with 'selected',not applicable: no label-based feature selection (presence filter replayed in s9_presence_filter_replay)
+2.0,eICU-CRD,mortality,logistic,table,model_selection,tuning_log,input not supplied
+2.0,eICU-CRD,mortality,logistic,table,threshold_selection,scores; threshold,input not supplied
+2.0,eICU-CRD,mortality,logistic,table,declarations,declarations,input not supplied
+2.0,eICU-CRD,mortality,logistic,provenance,feature_selection,feature_selection with 'selected',not applicable: no label-based feature selection (presence filter replayed in s9_presence_filter_replay)
+2.0,eICU-CRD,mortality,logistic,provenance,declarations,declarations,input not supplied
+2.0,eICU-CRD,mortality,logistic,full,feature_selection,feature_selection with 'selected',not applicable: no label-based feature selection (presence filter replayed in s9_presence_filter_replay)
+2.1,eICU-CRD,mortality,logistic,table,event_timing,events (provenance of the features),input not supplied
+2.1,eICU-CRD,mortality,logistic,table,truncation_invariance,feature_builder; raw_events,input not supplied
+2.1,eICU-CRD,mortality,logistic,table,outcome_timing,outcome_time,input not supplied
+2.1,eICU-CRD,mortality,logistic,table,eligibility_timing,eligibility_time,input not supplied
+2.1,eICU-CRD,mortality,logistic,table,cohort_selection,cohort_flow,input not supplied
+2.1,eICU-CRD,mortality,logistic,table,label_ascertainment,"ascertainment, or followup_end with outcome_horizon and index_time",input not supplied
+2.1,eICU-CRD,mortality,logistic,table,preprocessing_fit,preprocessor (a fitted scikit-learn transformer or Pipeline),input not supplied
+2.1,eICU-CRD,mortality,logistic,table,feature_selection,feature_selection with 'selected',not applicable: no label-based feature selection (presence filter replayed in s9_presence_filter_replay)
+2.1,eICU-CRD,mortality,logistic,table,model_selection,tuning_log,input not supplied
+2.1,eICU-CRD,mortality,logistic,table,threshold_selection,scores; threshold,input not supplied
+2.1,eICU-CRD,mortality,logistic,table,declarations,declarations,input not supplied
+2.1,eICU-CRD,mortality,logistic,provenance,feature_selection,feature_selection with 'selected',not applicable: no label-based feature selection (presence filter replayed in s9_presence_filter_replay)
+2.1,eICU-CRD,mortality,logistic,provenance,declarations,declarations,input not supplied
+2.1,eICU-CRD,mortality,logistic,full,feature_selection,feature_selection with 'selected',not applicable: no label-based feature selection (presence filter replayed in s9_presence_filter_replay)
+2.0,eICU-CRD,mortality,hgb,full,preprocessing_fit,preprocessor (a fitted scikit-learn transformer or Pipeline),not applicable: gradient boosting has no separately fitted preprocessing
+2.0,eICU-CRD,mortality,hgb,full,feature_selection,feature_selection with 'selected',not applicable: no label-based feature selection (presence filter replayed in s9_presence_filter_replay)
+2.1,eICU-CRD,mortality,hgb,full,preprocessing_fit,preprocessor (a fitted scikit-learn transformer or Pipeline),not applicable: gradient boosting has no separately fitted preprocessing
+2.1,eICU-CRD,mortality,hgb,full,feature_selection,feature_selection with 'selected',not applicable: no label-based feature selection (presence filter replayed in s9_presence_filter_replay)
+2.0,eICU-CRD,long_stay,logistic,table,event_timing,events (provenance of the features),input not supplied
+2.0,eICU-CRD,long_stay,logistic,table,truncation_invariance,feature_builder; raw_events,input not supplied
+2.0,eICU-CRD,long_stay,logistic,table,outcome_timing,outcome_time,input not supplied
+2.0,eICU-CRD,long_stay,logistic,table,eligibility_timing,eligibility_time,input not supplied
+2.0,eICU-CRD,long_stay,logistic,table,cohort_selection,cohort_flow,input not supplied
+2.0,eICU-CRD,long_stay,logistic,table,label_ascertainment,"ascertainment, or followup_end with outcome_horizon and index_time",input not supplied
+2.0,eICU-CRD,long_stay,logistic,table,preprocessing_fit,preprocessor (a fitted scikit-learn transformer or Pipeline),input not supplied
+2.0,eICU-CRD,long_stay,logistic,table,feature_selection,feature_selection with 'selected',not applicable: no label-based feature selection (presence filter replayed in s9_presence_filter_replay)
+2.0,eICU-CRD,long_stay,logistic,table,model_selection,tuning_log,input not supplied
+2.0,eICU-CRD,long_stay,logistic,table,threshold_selection,scores; threshold,input not supplied
+2.0,eICU-CRD,long_stay,logistic,table,declarations,declarations,input not supplied
+2.0,eICU-CRD,long_stay,logistic,provenance,feature_selection,feature_selection with 'selected',not applicable: no label-based feature selection (presence filter replayed in s9_presence_filter_replay)
+2.0,eICU-CRD,long_stay,logistic,provenance,declarations,declarations,input not supplied
+2.0,eICU-CRD,long_stay,logistic,full,feature_selection,feature_selection with 'selected',not applicable: no label-based feature selection (presence filter replayed in s9_presence_filter_replay)
+2.1,eICU-CRD,long_stay,logistic,table,event_timing,events (provenance of the features),input not supplied
+2.1,eICU-CRD,long_stay,logistic,table,truncation_invariance,feature_builder; raw_events,input not supplied
+2.1,eICU-CRD,long_stay,logistic,table,outcome_timing,outcome_time,input not supplied
+2.1,eICU-CRD,long_stay,logistic,table,eligibility_timing,eligibility_time,input not supplied
+2.1,eICU-CRD,long_stay,logistic,table,cohort_selection,cohort_flow,input not supplied
+2.1,eICU-CRD,long_stay,logistic,table,label_ascertainment,"ascertainment, or followup_end with outcome_horizon and index_time",input not supplied
+2.1,eICU-CRD,long_stay,logistic,table,preprocessing_fit,preprocessor (a fitted scikit-learn transformer or Pipeline),input not supplied
+2.1,eICU-CRD,long_stay,logistic,table,feature_selection,feature_selection with 'selected',not applicable: no label-based feature selection (presence filter replayed in s9_presence_filter_replay)
+2.1,eICU-CRD,long_stay,logistic,table,model_selection,tuning_log,input not supplied
+2.1,eICU-CRD,long_stay,logistic,table,threshold_selection,scores; threshold,input not supplied
+2.1,eICU-CRD,long_stay,logistic,table,declarations,declarations,input not supplied
+2.1,eICU-CRD,long_stay,logistic,provenance,feature_selection,feature_selection with 'selected',not applicable: no label-based feature selection (presence filter replayed in s9_presence_filter_replay)
+2.1,eICU-CRD,long_stay,logistic,provenance,declarations,declarations,input not supplied
+2.1,eICU-CRD,long_stay,logistic,full,feature_selection,feature_selection with 'selected',not applicable: no label-based feature selection (presence filter replayed in s9_presence_filter_replay)
+2.0,eICU-CRD,long_stay,hgb,full,preprocessing_fit,preprocessor (a fitted scikit-learn transformer or Pipeline),not applicable: gradient boosting has no separately fitted preprocessing
+2.0,eICU-CRD,long_stay,hgb,full,feature_selection,feature_selection with 'selected',not applicable: no label-based feature selection (presence filter replayed in s9_presence_filter_replay)
+2.1,eICU-CRD,long_stay,hgb,full,preprocessing_fit,preprocessor (a fitted scikit-learn transformer or Pipeline),not applicable: gradient boosting has no separately fitted preprocessing
+2.1,eICU-CRD,long_stay,hgb,full,feature_selection,feature_selection with 'selected',not applicable: no label-based feature selection (presence filter replayed in s9_presence_filter_replay)
+2.0,eICU-CRD,aki,logistic,table,event_timing,events (provenance of the features),input not supplied
+2.0,eICU-CRD,aki,logistic,table,truncation_invariance,feature_builder; raw_events,input not supplied
+2.0,eICU-CRD,aki,logistic,table,outcome_timing,outcome_time,input not supplied
+2.0,eICU-CRD,aki,logistic,table,eligibility_timing,eligibility_time,input not supplied
+2.0,eICU-CRD,aki,logistic,table,cohort_selection,cohort_flow,input not supplied
+2.0,eICU-CRD,aki,logistic,table,label_ascertainment,"ascertainment, or followup_end with outcome_horizon and index_time",input not supplied
+2.0,eICU-CRD,aki,logistic,table,preprocessing_fit,preprocessor (a fitted scikit-learn transformer or Pipeline),input not supplied
+2.0,eICU-CRD,aki,logistic,table,feature_selection,feature_selection with 'selected',not applicable: no label-based feature selection (presence filter replayed in s9_presence_filter_replay)
+2.0,eICU-CRD,aki,logistic,table,model_selection,tuning_log,input not supplied
+2.0,eICU-CRD,aki,logistic,table,threshold_selection,scores; threshold,input not supplied
+2.0,eICU-CRD,aki,logistic,table,declarations,declarations,input not supplied
+2.0,eICU-CRD,aki,logistic,provenance,feature_selection,feature_selection with 'selected',not applicable: no label-based feature selection (presence filter replayed in s9_presence_filter_replay)
+2.0,eICU-CRD,aki,logistic,provenance,declarations,declarations,input not supplied
+2.0,eICU-CRD,aki,logistic,full,feature_selection,feature_selection with 'selected',not applicable: no label-based feature selection (presence filter replayed in s9_presence_filter_replay)
+2.1,eICU-CRD,aki,logistic,table,event_timing,events (provenance of the features),input not supplied
+2.1,eICU-CRD,aki,logistic,table,truncation_invariance,feature_builder; raw_events,input not supplied
+2.1,eICU-CRD,aki,logistic,table,outcome_timing,outcome_time,input not supplied
+2.1,eICU-CRD,aki,logistic,table,eligibility_timing,eligibility_time,input not supplied
+2.1,eICU-CRD,aki,logistic,table,cohort_selection,cohort_flow,input not supplied
+2.1,eICU-CRD,aki,logistic,table,label_ascertainment,"ascertainment, or followup_end with outcome_horizon and index_time",input not supplied
+2.1,eICU-CRD,aki,logistic,table,preprocessing_fit,preprocessor (a fitted scikit-learn transformer or Pipeline),input not supplied
+2.1,eICU-CRD,aki,logistic,table,feature_selection,feature_selection with 'selected',not applicable: no label-based feature selection (presence filter replayed in s9_presence_filter_replay)
+2.1,eICU-CRD,aki,logistic,table,model_selection,tuning_log,input not supplied
+2.1,eICU-CRD,aki,logistic,table,threshold_selection,scores; threshold,input not supplied
+2.1,eICU-CRD,aki,logistic,table,declarations,declarations,input not supplied
+2.1,eICU-CRD,aki,logistic,provenance,feature_selection,feature_selection with 'selected',not applicable: no label-based feature selection (presence filter replayed in s9_presence_filter_replay)
+2.1,eICU-CRD,aki,logistic,provenance,declarations,declarations,input not supplied
+2.1,eICU-CRD,aki,logistic,full,feature_selection,feature_selection with 'selected',not applicable: no label-based feature selection (presence filter replayed in s9_presence_filter_replay)
+2.0,eICU-CRD,aki,hgb,full,preprocessing_fit,preprocessor (a fitted scikit-learn transformer or Pipeline),not applicable: gradient boosting has no separately fitted preprocessing
+2.0,eICU-CRD,aki,hgb,full,feature_selection,feature_selection with 'selected',not applicable: no label-based feature selection (presence filter replayed in s9_presence_filter_replay)
+2.1,eICU-CRD,aki,hgb,full,preprocessing_fit,preprocessor (a fitted scikit-learn transformer or Pipeline),not applicable: gradient boosting has no separately fitted preprocessing
+2.1,eICU-CRD,aki,hgb,full,feature_selection,feature_selection with 'selected',not applicable: no label-based feature selection (presence filter replayed in s9_presence_filter_replay)
+2.0,eICU-CRD,aki_complete,logistic,table,event_timing,events (provenance of the features),input not supplied
+2.0,eICU-CRD,aki_complete,logistic,table,truncation_invariance,feature_builder; raw_events,input not supplied
+2.0,eICU-CRD,aki_complete,logistic,table,outcome_timing,outcome_time,input not supplied
+2.0,eICU-CRD,aki_complete,logistic,table,eligibility_timing,eligibility_time,input not supplied
+2.0,eICU-CRD,aki_complete,logistic,table,cohort_selection,cohort_flow,input not supplied
+2.0,eICU-CRD,aki_complete,logistic,table,label_ascertainment,"ascertainment, or followup_end with outcome_horizon and index_time",input not supplied
+2.0,eICU-CRD,aki_complete,logistic,table,preprocessing_fit,preprocessor (a fitted scikit-learn transformer or Pipeline),input not supplied
+2.0,eICU-CRD,aki_complete,logistic,table,feature_selection,feature_selection with 'selected',not applicable: no label-based feature selection (presence filter replayed in s9_presence_filter_replay)
+2.0,eICU-CRD,aki_complete,logistic,table,model_selection,tuning_log,input not supplied
+2.0,eICU-CRD,aki_complete,logistic,table,threshold_selection,scores; threshold,input not supplied
+2.0,eICU-CRD,aki_complete,logistic,table,declarations,declarations,input not supplied
+2.0,eICU-CRD,aki_complete,logistic,provenance,feature_selection,feature_selection with 'selected',not applicable: no label-based feature selection (presence filter replayed in s9_presence_filter_replay)
+2.0,eICU-CRD,aki_complete,logistic,provenance,declarations,declarations,input not supplied
+2.0,eICU-CRD,aki_complete,logistic,full,feature_selection,feature_selection with 'selected',not applicable: no label-based feature selection (presence filter replayed in s9_presence_filter_replay)
+2.1,eICU-CRD,aki_complete,logistic,table,event_timing,events (provenance of the features),input not supplied
+2.1,eICU-CRD,aki_complete,logistic,table,truncation_invariance,feature_builder; raw_events,input not supplied
+2.1,eICU-CRD,aki_complete,logistic,table,outcome_timing,outcome_time,input not supplied
+2.1,eICU-CRD,aki_complete,logistic,table,eligibility_timing,eligibility_time,input not supplied
+2.1,eICU-CRD,aki_complete,logistic,table,cohort_selection,cohort_flow,input not supplied
+2.1,eICU-CRD,aki_complete,logistic,table,label_ascertainment,"ascertainment, or followup_end with outcome_horizon and index_time",input not supplied
+2.1,eICU-CRD,aki_complete,logistic,table,preprocessing_fit,preprocessor (a fitted scikit-learn transformer or Pipeline),input not supplied
+2.1,eICU-CRD,aki_complete,logistic,table,feature_selection,feature_selection with 'selected',not applicable: no label-based feature selection (presence filter replayed in s9_presence_filter_replay)
+2.1,eICU-CRD,aki_complete,logistic,table,model_selection,tuning_log,input not supplied
+2.1,eICU-CRD,aki_complete,logistic,table,threshold_selection,scores; threshold,input not supplied
+2.1,eICU-CRD,aki_complete,logistic,table,declarations,declarations,input not supplied
+2.1,eICU-CRD,aki_complete,logistic,provenance,feature_selection,feature_selection with 'selected',not applicable: no label-based feature selection (presence filter replayed in s9_presence_filter_replay)
+2.1,eICU-CRD,aki_complete,logistic,provenance,declarations,declarations,input not supplied
+2.1,eICU-CRD,aki_complete,logistic,full,feature_selection,feature_selection with 'selected',not applicable: no label-based feature selection (presence filter replayed in s9_presence_filter_replay)
+2.0,eICU-CRD,aki_complete,hgb,full,preprocessing_fit,preprocessor (a fitted scikit-learn transformer or Pipeline),not applicable: gradient boosting has no separately fitted preprocessing
+2.0,eICU-CRD,aki_complete,hgb,full,feature_selection,feature_selection with 'selected',not applicable: no label-based feature selection (presence filter replayed in s9_presence_filter_replay)
+2.1,eICU-CRD,aki_complete,hgb,full,preprocessing_fit,preprocessor (a fitted scikit-learn transformer or Pipeline),not applicable: gradient boosting has no separately fitted preprocessing
+2.1,eICU-CRD,aki_complete,hgb,full,feature_selection,feature_selection with 'selected',not applicable: no label-based feature selection (presence filter replayed in s9_presence_filter_replay)

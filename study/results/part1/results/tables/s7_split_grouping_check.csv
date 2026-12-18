@@ -1,0 +1,14 @@
+database,scheme,grouping key,values in more than one partition,values
+MIMIC-IV,split_patient,patient_id,0,42067
+MIMIC-IV,split_patient,encounter_id,0,52784
+MIMIC-IV,split_temporal,patient_id,0,42067
+MIMIC-IV,split_temporal,encounter_id,0,52784
+eICU-CRD,split_patient,patient_id,0,103009
+eICU-CRD,split_patient,encounter_id,0,119525
+eICU-CRD,split_patient,site_id,204,206
+eICU-CRD,split_temporal,patient_id,3788,103009
+eICU-CRD,split_temporal,encounter_id,0,119525
+eICU-CRD,split_temporal,site_id,188,206
+eICU-CRD,split_site,patient_id,690,103009
+eICU-CRD,split_site,encounter_id,0,119525
+eICU-CRD,split_site,site_id,0,206

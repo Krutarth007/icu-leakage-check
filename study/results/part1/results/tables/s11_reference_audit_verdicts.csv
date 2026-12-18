@@ -1,0 +1,65 @@
+rule set,database,task,model,mode,evidence tier,checks executed,checks total,fail,warn,pass,skipped,error,verdict
+2.0,MIMIC-IV,mortality,logistic,table,table,8,20,1,0,7,12,0,Leakage detected
+2.0,MIMIC-IV,mortality,logistic,provenance,provenance,17,20,1,0,16,3,0,Leakage detected
+2.0,MIMIC-IV,mortality,logistic,full,provenance + declarations,18,20,1,0,17,2,0,Leakage detected
+2.1,MIMIC-IV,mortality,logistic,table,table,8,20,0,0,8,12,0,No leakage detected by the checks that ran
+2.1,MIMIC-IV,mortality,logistic,provenance,provenance,17,20,0,0,17,3,0,No leakage detected by the checks that ran
+2.1,MIMIC-IV,mortality,logistic,full,provenance + declarations,18,20,0,0,18,2,0,No leakage detected by the checks that ran
+2.0,MIMIC-IV,mortality,hgb,full,provenance + declarations,17,20,1,0,16,3,0,Leakage detected
+2.1,MIMIC-IV,mortality,hgb,full,provenance + declarations,17,20,0,0,17,3,0,No leakage detected by the checks that ran
+2.0,MIMIC-IV,long_stay,logistic,table,table,8,20,1,0,7,12,0,Leakage detected
+2.0,MIMIC-IV,long_stay,logistic,provenance,provenance,17,20,1,0,16,3,0,Leakage detected
+2.0,MIMIC-IV,long_stay,logistic,full,provenance + declarations,18,20,1,0,17,2,0,Leakage detected
+2.1,MIMIC-IV,long_stay,logistic,table,table,8,20,0,0,8,12,0,No leakage detected by the checks that ran
+2.1,MIMIC-IV,long_stay,logistic,provenance,provenance,17,20,0,0,17,3,0,No leakage detected by the checks that ran
+2.1,MIMIC-IV,long_stay,logistic,full,provenance + declarations,18,20,0,0,18,2,0,No leakage detected by the checks that ran
+2.0,MIMIC-IV,long_stay,hgb,full,provenance + declarations,17,20,1,0,16,3,0,Leakage detected
+2.1,MIMIC-IV,long_stay,hgb,full,provenance + declarations,17,20,0,0,17,3,0,No leakage detected by the checks that ran
+2.0,MIMIC-IV,aki,logistic,table,table,8,20,1,0,7,12,0,Leakage detected
+2.0,MIMIC-IV,aki,logistic,provenance,provenance,17,20,2,0,15,3,0,Leakage detected
+2.0,MIMIC-IV,aki,logistic,full,provenance + declarations,18,20,2,0,16,2,0,Leakage detected
+2.1,MIMIC-IV,aki,logistic,table,table,8,20,0,0,8,12,0,No leakage detected by the checks that ran
+2.1,MIMIC-IV,aki,logistic,provenance,provenance,17,20,1,0,16,3,0,Review needed
+2.1,MIMIC-IV,aki,logistic,full,provenance + declarations,18,20,1,0,17,2,0,Review needed
+2.0,MIMIC-IV,aki,hgb,full,provenance + declarations,17,20,2,0,15,3,0,Leakage detected
+2.1,MIMIC-IV,aki,hgb,full,provenance + declarations,17,20,1,0,16,3,0,Review needed
+2.0,MIMIC-IV,aki_complete,logistic,table,table,8,20,1,0,7,12,0,Leakage detected
+2.0,MIMIC-IV,aki_complete,logistic,provenance,provenance,17,20,1,1,15,3,0,Leakage detected
+2.0,MIMIC-IV,aki_complete,logistic,full,provenance + declarations,18,20,1,1,16,2,0,Leakage detected
+2.1,MIMIC-IV,aki_complete,logistic,table,table,8,20,0,0,8,12,0,No leakage detected by the checks that ran
+2.1,MIMIC-IV,aki_complete,logistic,provenance,provenance,17,20,0,1,16,3,0,Review needed
+2.1,MIMIC-IV,aki_complete,logistic,full,provenance + declarations,18,20,0,1,17,2,0,Review needed
+2.0,MIMIC-IV,aki_complete,hgb,full,provenance + declarations,17,20,1,1,15,3,0,Leakage detected
+2.1,MIMIC-IV,aki_complete,hgb,full,provenance + declarations,17,20,0,1,16,3,0,Review needed
+2.0,eICU-CRD,mortality,logistic,table,table,9,20,0,0,9,11,0,No leakage detected by the checks that ran
+2.0,eICU-CRD,mortality,logistic,provenance,provenance,18,20,0,1,17,2,0,Review needed
+2.0,eICU-CRD,mortality,logistic,full,provenance + declarations,19,20,0,1,18,1,0,Review needed
+2.1,eICU-CRD,mortality,logistic,table,table,9,20,0,0,9,11,0,No leakage detected by the checks that ran
+2.1,eICU-CRD,mortality,logistic,provenance,provenance,18,20,0,1,17,2,0,Review needed
+2.1,eICU-CRD,mortality,logistic,full,provenance + declarations,19,20,0,1,18,1,0,Review needed
+2.0,eICU-CRD,mortality,hgb,full,provenance + declarations,18,20,0,1,17,2,0,Review needed
+2.1,eICU-CRD,mortality,hgb,full,provenance + declarations,18,20,0,1,17,2,0,Review needed
+2.0,eICU-CRD,long_stay,logistic,table,table,9,20,0,0,9,11,0,No leakage detected by the checks that ran
+2.0,eICU-CRD,long_stay,logistic,provenance,provenance,18,20,0,0,18,2,0,No leakage detected by the checks that ran
+2.0,eICU-CRD,long_stay,logistic,full,provenance + declarations,19,20,0,0,19,1,0,No leakage detected by the checks that ran
+2.1,eICU-CRD,long_stay,logistic,table,table,9,20,0,0,9,11,0,No leakage detected by the checks that ran
+2.1,eICU-CRD,long_stay,logistic,provenance,provenance,18,20,0,0,18,2,0,No leakage detected by the checks that ran
+2.1,eICU-CRD,long_stay,logistic,full,provenance + declarations,19,20,0,0,19,1,0,No leakage detected by the checks that ran
+2.0,eICU-CRD,long_stay,hgb,full,provenance + declarations,18,20,0,0,18,2,0,No leakage detected by the checks that ran
+2.1,eICU-CRD,long_stay,hgb,full,provenance + declarations,18,20,0,0,18,2,0,No leakage detected by the checks that ran
+2.0,eICU-CRD,aki,logistic,table,table,9,20,0,0,9,11,0,No leakage detected by the checks that ran
+2.0,eICU-CRD,aki,logistic,provenance,provenance,18,20,1,0,17,2,0,Review needed
+2.0,eICU-CRD,aki,logistic,full,provenance + declarations,19,20,1,0,18,1,0,Review needed
+2.1,eICU-CRD,aki,logistic,table,table,9,20,0,0,9,11,0,No leakage detected by the checks that ran
+2.1,eICU-CRD,aki,logistic,provenance,provenance,18,20,1,0,17,2,0,Review needed
+2.1,eICU-CRD,aki,logistic,full,provenance + declarations,19,20,1,0,18,1,0,Review needed
+2.0,eICU-CRD,aki,hgb,full,provenance + declarations,18,20,1,0,17,2,0,Review needed
+2.1,eICU-CRD,aki,hgb,full,provenance + declarations,18,20,1,0,17,2,0,Review needed
+2.0,eICU-CRD,aki_complete,logistic,table,table,9,20,0,0,9,11,0,No leakage detected by the checks that ran
+2.0,eICU-CRD,aki_complete,logistic,provenance,provenance,18,20,0,1,17,2,0,Review needed
+2.0,eICU-CRD,aki_complete,logistic,full,provenance + declarations,19,20,0,1,18,1,0,Review needed
+2.1,eICU-CRD,aki_complete,logistic,table,table,9,20,0,0,9,11,0,No leakage detected by the checks that ran
+2.1,eICU-CRD,aki_complete,logistic,provenance,provenance,18,20,0,1,17,2,0,Review needed
+2.1,eICU-CRD,aki_complete,logistic,full,provenance + declarations,19,20,0,1,18,1,0,Review needed
+2.0,eICU-CRD,aki_complete,hgb,full,provenance + declarations,18,20,0,1,17,2,0,Review needed
+2.1,eICU-CRD,aki_complete,hgb,full,provenance + declarations,18,20,0,1,17,2,0,Review needed

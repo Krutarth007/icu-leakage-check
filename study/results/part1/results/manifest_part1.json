@@ -1,0 +1,449 @@
+{
+  "part": 1,
+  "revision": "R1",
+  "environment": {
+    "run_started_utc": "2026-12-16T23:35:53Z",
+    "python": "3.11.5",
+    "platform": "Windows-10-10.0.26300-SP0",
+    "processor": "Intel64 Family 6 Model 181 Stepping 0, GenuineIntel",
+    "icu_leakage_check": "2.1.0",
+    "pandas": "3.0.6",
+    "numpy": "2.4.6",
+    "scikit_learn": "1.9.1",
+    "duckdb": "1.5.6",
+    "pyarrow": "26.0.0",
+    "matplotlib": "3.11.2",
+    "cpu_count": 14
+  },
+  "dependency_lock": [
+    "asttokens==3.0.2",
+    "backports.tarfile==1.2.0",
+    "build==1.6.1",
+    "certifi==2026.7.22",
+    "charset-normalizer==3.5.2",
+    "cloudpickle==3.1.2",
+    "colorama==0.4.6",
+    "comm==0.2.3",
+    "contourpy==1.3.3",
+    "cycler==0.12.1",
+    "debugpy==1.8.22",
+    "docutils==0.23",
+    "duckdb==1.5.6",
+    "executing==2.3.0",
+    "fonttools==4.67.0",
+    "icu-leakage-check==2.1.0",
+    "id==1.6.1",
+    "idna==3.20",
+    "imbalanced-learn==0.14.2",
+    "importlib_metadata==9.0.1",
+    "iniconfig==2.3.1",
+    "ipykernel==7.4.0",
+    "ipython==9.17.1",
+    "ipython_pygments_lexers==1.1.1",
+    "jaraco.classes==3.4.0",
+    "jaraco.context==6.1.2",
+    "jaraco.functools==4.6.0",
+    "jedi==0.20.1",
+    "joblib==1.6.0",
+    "jupyter_client==8.10.0",
+    "jupyter_core==5.9.1",
+    "keyring==25.7.0",
+    "kiwisolver==1.5.1",
+    "markdown-it-py==4.2.0",
+    "matplotlib-inline==0.2.2",
+    "matplotlib==3.11.2",
+    "mdurl==0.1.2",
+    "more-itertools==11.2.1",
+    "narwhals==2.27.1",
+    "nest-asyncio2==1.7.4",
+    "nh3==0.3.7",
+    "numpy==2.4.6",
+    "packaging==26.3",
+    "pandas==3.0.6",
+    "parso==0.8.7",
+    "pillow==12.3.0",
+    "pip==26.2.1",
+    "platformdirs==4.13.0",
+    "pluggy==1.6.0",
+    "prompt_toolkit==3.0.53",
+    "psutil==7.2.2",
+    "pure_eval==0.2.4",
+    "pyarrow==26.0.0",
+    "Pygments==2.21.0",
+    "pyparsing==3.3.3",
+    "pyproject_hooks==1.3.3",
+    "pytest==9.1.1",
+    "python-dateutil==2.9.0.post0",
+    "pywin32-ctypes==0.2.3",
+    "PyYAML==6.0.5",
+    "pyzmq==27.2.0",
+    "readme_renderer==46.0",
+    "requests-toolbelt==1.0.0",
+    "requests==2.34.2",
+    "rfc3986==2.0.0",
+    "rich==15.0.0",
+    "scikit-learn==1.9.1",
+    "scipy==1.17.1",
+    "setuptools==65.5.0",
+    "six==1.17.0",
+    "sklearn-compat==0.1.6",
+    "stack-data==0.6.3",
+    "threadpoolctl==3.7.0",
+    "tornado==6.5.10",
+    "traitlets==5.16.1",
+    "twine==7.0.0",
+    "typing_extensions==4.16.0",
+    "tzdata==2026.5",
+    "urllib3==2.8.0",
+    "wcwidth==0.9.2",
+    "zipp==4.1.1"
+  ],
+  "configuration": {
+    "ROOTS": {
+      "mimic-iv": "C:\\icu_parquet\\mimic",
+      "eicu": "C:\\icu_parquet\\eicu"
+    },
+    "RAW_ROOTS": {
+      "mimic-iv": "C:\\mimic-iv-2.2",
+      "eicu": "C:\\Users\\kruta\\Downloads\\eicu-collaborative-research-database-2.0"
+    },
+    "MAX_STAYS": null,
+    "SEED": 20261015,
+    "INDEX_MIN": 1440,
+    "EARLY_INDEX_MIN": 360,
+    "EVENTS_UNTIL_MIN": 2880,
+    "LAB_FROM_MIN": -1440,
+    "LONG_STAY_MIN": 5760,
+    "AKI": {
+      "horizon_hours": 48,
+      "baseline": "landmark_min",
+      "baseline_lookback_hours": 192,
+      "absolute_window_hours": 48,
+      "relative_window_hours": 168,
+      "relative_reference": "rolling_min",
+      "relative_rise": 1.5,
+      "eligibility_clock": "available",
+      "exclude_baseline_at_or_above": 4.0,
+      "rrt_counts_as_aki": true,
+      "units": "mg/dL"
+    },
+    "CREAT_FROM_MIN": -10080,
+    "CREAT_UNTIL_MIN": 4320,
+    "EICU_FOLLOWUP": "unit",
+    "PATIENT_TEST": 0.2,
+    "PATIENT_VALID": 0.1,
+    "SITE_TEST_FRACTION": 0.2,
+    "USE_POE": true,
+    "ASSUMED_LAG_MIN": 60,
+    "LR_GRID": [
+      0.001,
+      0.01,
+      0.1,
+      1.0,
+      10.0
+    ],
+    "HGB_GRID": [
+      {
+        "learning_rate": 0.05,
+        "max_leaf_nodes": 15
+      },
+      {
+        "learning_rate": 0.1,
+        "max_leaf_nodes": 31
+      },
+      {
+        "learning_rate": 0.05,
+        "max_leaf_nodes": 63
+      }
+    ],
+    "SELECT_DECIMALS": 4,
+    "AUDIT_MAX_STAYS": null,
+    "MIN_CELL": 10,
+    "EXPECTED_RELEASE": {
+      "mimic-iv": [
+        "2.2",
+        73181
+      ],
+      "eicu": [
+        "2.0",
+        200859
+      ]
+    },
+    "RULESET": {
+      "2.0": "0870835e2dc986b9b726156e694ffea21d99e68fca365f12b2e9e271f3dcd6e2",
+      "2.1": "a7e2c03d0d1dbcf64761d26a68207e67dbd7b0442f1f29b9f923f48ad4b125eb"
+    },
+    "REGISTRY": {
+      "mimic-iv": {
+        "version": "2.2 and 3.x",
+        "verification": "validated",
+        "sha256": "a9901b86d664cb0c17906bf2a56ca0049e0de36bcb72a40b49e5733202822b82"
+      },
+      "eicu": {
+        "version": "2.0",
+        "verification": "validated",
+        "sha256": "0920ec72af59d75e245533ab41b7f2d0706c62028c833b82bd63e93957cf6f84"
+      }
+    }
+  },
+  "chain_sha256": "ac01a9f3689dcda97c2df2253e2653010bb202c70ffb4e361f98792e9460f1d8",
+  "data_chain_sha256": "d72b8206c8fbf0dc0ce2afe342f64f894342fa09fcec2f43042c748a42c69c78",
+  "runtime_minutes": 76.2,
+  "files": [
+    {
+      "file": "results/audit_card_reference_eicu_mortality.md",
+      "bytes": 4194,
+      "sha256": "286f665939d5042238dd085bb13d11a2e993892ae34dc997ef51bf57addd22d7"
+    },
+    {
+      "file": "results/audit_card_reference_eicu_mortality_rules2.0.md",
+      "bytes": 4209,
+      "sha256": "b241f019329600de3088898abb59e7b89dc5562e8f508b0045ff57bffc5a02f3"
+    },
+    {
+      "file": "results/audit_card_reference_eicu_mortality_rules2.1.md",
+      "bytes": 4209,
+      "sha256": "92dec6eaba5d8aad3ed80ccafd42ce16afe809d801256f56d03d26c837fe1ea4"
+    },
+    {
+      "file": "results/audit_card_reference_mimic-iv_mortality.md",
+      "bytes": 4270,
+      "sha256": "0dd9a7962981eb41e3956ad960113b297cda95dc153b2fe715db3650f198bbf7"
+    },
+    {
+      "file": "results/audit_card_reference_mimic-iv_mortality_rules2.0.md",
+      "bytes": 4285,
+      "sha256": "6605be9652814590c6f5df8d86925471af8d97501047f4603b55d2ecdb9066ec"
+    },
+    {
+      "file": "results/audit_card_reference_mimic-iv_mortality_rules2.1.md",
+      "bytes": 3963,
+      "sha256": "e18c7d6ae627ad93519dfd0784dfb4386db176c37754268a79bff1a0f31d82c6"
+    },
+    {
+      "file": "results/figures/fig_s12_availability_lag.pdf",
+      "bytes": 21696,
+      "sha256": "353be41bbb28391b534e03b66f1c4e8251ba1a28f1b95cea6b06a444eae0a231"
+    },
+    {
+      "file": "results/figures/fig_s12_availability_lag.png",
+      "bytes": 349047,
+      "sha256": "7a4786fe495392ba710679ca46154f98673c1166e5e86f39df2b9a5511ec9823"
+    },
+    {
+      "file": "results/figures/fig_s12_eicu_diagnosis_entry_time.pdf",
+      "bytes": 14361,
+      "sha256": "5bb5c84f6b4f366b916e0c83d9b6a374dc78b95b3d0565b7fe77cfa1758c15f2"
+    },
+    {
+      "file": "results/figures/fig_s12_eicu_diagnosis_entry_time.png",
+      "bytes": 63607,
+      "sha256": "e2a4bc7f18fca1bb4f849917f2e209894ef2eb87983ea2e918071d4dcbe06814"
+    },
+    {
+      "file": "results/figures/fig_s12_outcome_proxies.pdf",
+      "bytes": 21586,
+      "sha256": "d181d503f06c7e1b0d2db85ea89b211f7c67efabaa8cf628e598480f7b8c1c2d"
+    },
+    {
+      "file": "results/figures/fig_s12_outcome_proxies.png",
+      "bytes": 212627,
+      "sha256": "c5b4cfc505e5ec29a3cc521eb043cc19ba13f913dcc3caa3703779dc06b18c15"
+    },
+    {
+      "file": "results/figures/fig_s12_outcome_timing.pdf",
+      "bytes": 18908,
+      "sha256": "e461f912afef547f00b1cf5dd8035a94e805a44ffbcbe3148caaf2009ed22126"
+    },
+    {
+      "file": "results/figures/fig_s12_outcome_timing.png",
+      "bytes": 99052,
+      "sha256": "78862cb9ac27627d779b14b4d77824f0b6a5cb0f97d90f5318146255a22027db"
+    },
+    {
+      "file": "results/key_numbers_part1.json",
+      "bytes": 1874,
+      "sha256": "5a55a22dd33012028e8fd10079fc2abcecdded1402a0375db5d81f41a619f548"
+    },
+    {
+      "file": "results/tables/s0_identifiers_grouping_keys.csv",
+      "bytes": 367,
+      "sha256": "1a490623ff5b2f33a70e50ed67ba95840010f1a46409d62cadd021ac561a5ac1"
+    },
+    {
+      "file": "results/tables/s0_release_check.csv",
+      "bytes": 131,
+      "sha256": "c350403685886061bdde382e47222b033422fcd6b63860741c935202af3b8a7d"
+    },
+    {
+      "file": "results/tables/s0_table_inventory_schema_check.csv",
+      "bytes": 10546,
+      "sha256": "b91f4f5d7ba2885a5dcdc06623cb25b3e61ca38db0c3a6cc9e49016ec7fbe198"
+    },
+    {
+      "file": "results/tables/s10_reference_pipeline.csv",
+      "bytes": 1986,
+      "sha256": "b372bdf323fe31bcd387b31419e94a67bf382997114c4d3125075241422acfe1"
+    },
+    {
+      "file": "results/tables/s10_reference_tuning_log.csv",
+      "bytes": 5452,
+      "sha256": "f0bb13e5c6cfe8200725731009dfef81be407bf3f6487ae2857a3b907d1a1d12"
+    },
+    {
+      "file": "results/tables/s11_reference_audit_adjudication.csv",
+      "bytes": 7232,
+      "sha256": "5ef857f9221d6cccf2ccece2a00af98c77dcbc2b9ac380286a28fe994fc9d4ba"
+    },
+    {
+      "file": "results/tables/s11_reference_audit_coverage.csv",
+      "bytes": 182798,
+      "sha256": "c3476a71d1aa2aab4b492c34daea61f95b25680595319c366829a0c4423b563b"
+    },
+    {
+      "file": "results/tables/s11_reference_audit_metadata.csv",
+      "bytes": 23267,
+      "sha256": "73a967ce3fe3bb1e52eac664734ff7c9faf61b43ae73498ed91922734db17e36"
+    },
+    {
+      "file": "results/tables/s11_reference_audit_not_run.csv",
+      "bytes": 36458,
+      "sha256": "94bfeca8e7d13a77c1c89a7ef2cc58cf5b05570808783ce28be4128c580fba00"
+    },
+    {
+      "file": "results/tables/s11_reference_audit_verdicts.csv",
+      "bytes": 6347,
+      "sha256": "6805334755a521e23e8f871584b50c1c7d73a2a230b51f0a38880d8ffc966398"
+    },
+    {
+      "file": "results/tables/s11_synthetic_samples_diagnostic.csv",
+      "bytes": 9001,
+      "sha256": "57b34ddad523528ed3134fd880d9b861af8092159c2b37187c066daa6a618a1c"
+    },
+    {
+      "file": "results/tables/s12_apache_fields.csv",
+      "bytes": 978,
+      "sha256": "ef3510837cec3e58355e9819f0c773c5dcd72d9300735f45db4c5365bff9c1b2"
+    },
+    {
+      "file": "results/tables/s12_availability_at_prediction_time.csv",
+      "bytes": 4330,
+      "sha256": "9edec571ce12d5d58d06700f90887c208013127a1fe61fc82cd532880c5f1884"
+    },
+    {
+      "file": "results/tables/s12_availability_lag_by_variable.csv",
+      "bytes": 4414,
+      "sha256": "c2b5463a7b3a4c65003bd22fdefb55ce7d37d05593d6b3ed7555ff5d6fd87b57"
+    },
+    {
+      "file": "results/tables/s12_diagnoses_by_timing.csv",
+      "bytes": 1009,
+      "sha256": "e3dfd81c8641e7cf2039e3a091e3d1db4dd6057274ba6833cc6c444c8ae87234"
+    },
+    {
+      "file": "results/tables/s12_late_arrivals_by_value_type.csv",
+      "bytes": 324,
+      "sha256": "bf1c4a74efeead9a0bb0e270e39f1d2aa6eb85dc39588acce2d24b95d742ef1e"
+    },
+    {
+      "file": "results/tables/s12_mimic_date_shifting.csv",
+      "bytes": 227,
+      "sha256": "3337e91e1be6f4dee51bb6984a0fd5e7625d2fb726dc8035ad858d348b6f220a"
+    },
+    {
+      "file": "results/tables/s12_mimic_interval_record_clock.csv",
+      "bytes": 636,
+      "sha256": "6505cd796942388f8a5ab4fd2168e34d6940694021af8a8f859c18bbe9df39e1"
+    },
+    {
+      "file": "results/tables/s12_outcome_proxies.csv",
+      "bytes": 2421,
+      "sha256": "335bbd084665582ed8df4fdf4778103fe630dc489f11c2452377c86dc65e83b6"
+    },
+    {
+      "file": "results/tables/s12_outcome_timing.csv",
+      "bytes": 377,
+      "sha256": "3244e1f41325575caa4253de49ede795dff74d16f812ad2616660e936e293934"
+    },
+    {
+      "file": "results/tables/s12_repeat_stays_patient_overlap.csv",
+      "bytes": 644,
+      "sha256": "f5b9df9fdd16625a0ad985097c9b05efbff769ec2768f7a4a88e32b80493c9ef"
+    },
+    {
+      "file": "results/tables/s13_table1.csv",
+      "bytes": 844,
+      "sha256": "12484ada1df6262811eb15b19346ac1ab6db7088be09ffec59a1613ced9c390e"
+    },
+    {
+      "file": "results/tables/s14_reviewer_map_part1.csv",
+      "bytes": 2913,
+      "sha256": "06bcab1a85fcd2c8abf7ccb838a734358a969f8737da921ca652a22696d7bd48"
+    },
+    {
+      "file": "results/tables/s2_item_mappings.csv",
+      "bytes": 5724,
+      "sha256": "8e2e8acd9f4ab015464948f12aa28b2142742b1d3755f152fe64aab8e91d11a2"
+    },
+    {
+      "file": "results/tables/s2_item_mappings_eicu_drugs.csv",
+      "bytes": 4552,
+      "sha256": "e99b19bee34bd8c34671ac796ce4fc5dd34f3e5ecab337c53dd239bc5b0f37c2"
+    },
+    {
+      "file": "results/tables/s5_stay_level_field_inventory.csv",
+      "bytes": 3018,
+      "sha256": "b6fc335f4ada99c7969adbbba13c0141646d704c8a5013ed01a73dd2bcda0fcd"
+    },
+    {
+      "file": "results/tables/s6_cohort_flow_by_outcome.csv",
+      "bytes": 6773,
+      "sha256": "556d3f1f50e6f0aa76f39746d81fc7fe7a71c9b3b4946a46745a385fbefafdff"
+    },
+    {
+      "file": "results/tables/s6_eicu_lab_followup_check.csv",
+      "bytes": 161,
+      "sha256": "7721437eb2ab5a60f56d2556f9b953d185d799b1bd1fcf4471921a4b4c3c7469"
+    },
+    {
+      "file": "results/tables/s6_outcome_ascertainment.csv",
+      "bytes": 3266,
+      "sha256": "f444c05b5bd198279e72714cb6d25507daa20fd7479b8d14ea9a85d28192bd11"
+    },
+    {
+      "file": "results/tables/s7_split_grouping_check.csv",
+      "bytes": 636,
+      "sha256": "54a366eb5eaab40860036e421e8ab7a149ec2e59027e778e49907ed600839c43"
+    },
+    {
+      "file": "results/tables/s7_splits.csv",
+      "bytes": 1116,
+      "sha256": "803cdf24a3e087e452f405ccac46bb4e290b922001122c44c7e216b6f9fff234"
+    },
+    {
+      "file": "results/tables/s8_study_clock_table.csv",
+      "bytes": 2304,
+      "sha256": "c2759621a1ab6b2a1177fd042c115a79ae7763f9d056f53cdedcf75d48dc269e"
+    },
+    {
+      "file": "results/tables/s9_availability_policy_feature_effects.csv",
+      "bytes": 888,
+      "sha256": "3005e46902106cb6a2b887ed3f716e6683ae1ac0e810522d767ac0fb1adac300"
+    },
+    {
+      "file": "results/tables/s9_feature_dictionary.csv",
+      "bytes": 30692,
+      "sha256": "21b8bd738a21faffa0baf7dca88f21ff61ea2e18be812fd6bba660bb6a69e8f0"
+    },
+    {
+      "file": "results/tables/s9_presence_filter_replay.csv",
+      "bytes": 302,
+      "sha256": "1c97492b4dcea4d4f49aadb085b8a4653682265c459990e9b513171d87de2811"
+    },
+    {
+      "file": "results/tables/s9_worked_example_infusion.csv",
+      "bytes": 327,
+      "sha256": "f7eddcc7f2dfd5cce273d52110a61c2f53233393ffd17a6032139f3c26797fcf"
+    }
+  ]
+}

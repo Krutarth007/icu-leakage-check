@@ -1,0 +1,204 @@
+database,feature,variable,summary,source,items,window,interval handling,share present (training stays),availability basis
+MIMIC-IV,age,age,value at ICU admission,patients/icustays,,baseline,,1,baseline
+MIMIC-IV,female,female,value at ICU admission,patients/icustays,,baseline,,1,baseline
+MIMIC-IV,bicarbonate__last,bicarbonate,last,labevents,labevents 50882,"(0, 24 h] clinical time; available by 24 h",,0.9819,recorded 100.0%
+MIMIC-IV,bicarbonate__max,bicarbonate,max,labevents,labevents 50882,"(0, 24 h] clinical time; available by 24 h",,0.9819,recorded 100.0%
+MIMIC-IV,bicarbonate__mean,bicarbonate,mean,labevents,labevents 50882,"(0, 24 h] clinical time; available by 24 h",,0.9819,recorded 100.0%
+MIMIC-IV,bicarbonate__min,bicarbonate,min,labevents,labevents 50882,"(0, 24 h] clinical time; available by 24 h",,0.9819,recorded 100.0%
+MIMIC-IV,bilirubin__last,bilirubin,last,labevents,labevents 50885,"(0, 24 h] clinical time; available by 24 h",,0.4162,recorded 100.0%
+MIMIC-IV,bilirubin__max,bilirubin,max,labevents,labevents 50885,"(0, 24 h] clinical time; available by 24 h",,0.4162,recorded 100.0%
+MIMIC-IV,bilirubin__mean,bilirubin,mean,labevents,labevents 50885,"(0, 24 h] clinical time; available by 24 h",,0.4162,recorded 100.0%
+MIMIC-IV,bilirubin__min,bilirubin,min,labevents,labevents 50885,"(0, 24 h] clinical time; available by 24 h",,0.4162,recorded 100.0%
+MIMIC-IV,bun__last,bun,last,labevents,labevents 51006,"(0, 24 h] clinical time; available by 24 h",,0.9821,recorded 100.0%
+MIMIC-IV,bun__max,bun,max,labevents,labevents 51006,"(0, 24 h] clinical time; available by 24 h",,0.9821,recorded 100.0%
+MIMIC-IV,bun__mean,bun,mean,labevents,labevents 51006,"(0, 24 h] clinical time; available by 24 h",,0.9821,recorded 100.0%
+MIMIC-IV,bun__min,bun,min,labevents,labevents 51006,"(0, 24 h] clinical time; available by 24 h",,0.9821,recorded 100.0%
+MIMIC-IV,creatinine__last,creatinine,last,labevents,labevents 50912,"(0, 24 h] clinical time; available by 24 h",,0.9821,recorded 100.0%
+MIMIC-IV,creatinine__max,creatinine,max,labevents,labevents 50912,"(0, 24 h] clinical time; available by 24 h",,0.9821,recorded 100.0%
+MIMIC-IV,creatinine__mean,creatinine,mean,labevents,labevents 50912,"(0, 24 h] clinical time; available by 24 h",,0.9821,recorded 100.0%
+MIMIC-IV,creatinine__min,creatinine,min,labevents,labevents 50912,"(0, 24 h] clinical time; available by 24 h",,0.9821,recorded 100.0%
+MIMIC-IV,dobutamine_amount__sum,dobutamine_amount,sum,inputevents,inputevents 221653,"(0, 24 h] clinical time; available by 24 h",prorated at 24 h,0.011,override 100.0%
+MIMIC-IV,dobutamine_minutes__sum,dobutamine_minutes,sum,inputevents,inputevents 221653,"(0, 24 h] clinical time; available by 24 h",prorated at 24 h,0.011,override 100.0%
+MIMIC-IV,dobutamine_rate__last,dobutamine_rate,last,inputevents,inputevents 221653,"(0, 24 h] clinical time; available by 24 h",last value known at 24 h (0 after a stop),0.0111,override 100.0%
+MIMIC-IV,dobutamine_rate__max,dobutamine_rate,max,inputevents,inputevents 221653,"(0, 24 h] clinical time; available by 24 h",last value known at 24 h (0 after a stop),0.0111,override 100.0%
+MIMIC-IV,dopamine_amount__sum,dopamine_amount,sum,inputevents,inputevents 221662,"(0, 24 h] clinical time; available by 24 h",prorated at 24 h,0.0226,override 100.0%
+MIMIC-IV,dopamine_minutes__sum,dopamine_minutes,sum,inputevents,inputevents 221662,"(0, 24 h] clinical time; available by 24 h",prorated at 24 h,0.0226,override 100.0%
+MIMIC-IV,dopamine_rate__last,dopamine_rate,last,inputevents,inputevents 221662,"(0, 24 h] clinical time; available by 24 h",last value known at 24 h (0 after a stop),0.0227,override 100.0%
+MIMIC-IV,dopamine_rate__max,dopamine_rate,max,inputevents,inputevents 221662,"(0, 24 h] clinical time; available by 24 h",last value known at 24 h (0 after a stop),0.0227,override 100.0%
+MIMIC-IV,epinephrine_amount__sum,epinephrine_amount,sum,inputevents,inputevents 221289,"(0, 24 h] clinical time; available by 24 h",prorated at 24 h,0.0402,override 100.0%
+MIMIC-IV,epinephrine_minutes__sum,epinephrine_minutes,sum,inputevents,inputevents 221289,"(0, 24 h] clinical time; available by 24 h",prorated at 24 h,0.0402,override 100.0%
+MIMIC-IV,epinephrine_rate__last,epinephrine_rate,last,inputevents,inputevents 221289,"(0, 24 h] clinical time; available by 24 h",last value known at 24 h (0 after a stop),0.0404,override 100.0%
+MIMIC-IV,epinephrine_rate__max,epinephrine_rate,max,inputevents,inputevents 221289,"(0, 24 h] clinical time; available by 24 h",last value known at 24 h (0 after a stop),0.0404,override 100.0%
+MIMIC-IV,gcs_total__last,gcs_total,last,chartevents,,"(0, 24 h] clinical time; available by 24 h",,0.9989,recorded 100.0%
+MIMIC-IV,gcs_total__max,gcs_total,max,chartevents,,"(0, 24 h] clinical time; available by 24 h",,0.9989,recorded 100.0%
+MIMIC-IV,gcs_total__mean,gcs_total,mean,chartevents,,"(0, 24 h] clinical time; available by 24 h",,0.9989,recorded 100.0%
+MIMIC-IV,gcs_total__min,gcs_total,min,chartevents,,"(0, 24 h] clinical time; available by 24 h",,0.9989,recorded 100.0%
+MIMIC-IV,glucose__last,glucose,last,labevents,labevents 50931,"(0, 24 h] clinical time; available by 24 h",,0.9776,recorded 100.0%
+MIMIC-IV,glucose__max,glucose,max,labevents,labevents 50931,"(0, 24 h] clinical time; available by 24 h",,0.9776,recorded 100.0%
+MIMIC-IV,glucose__mean,glucose,mean,labevents,labevents 50931,"(0, 24 h] clinical time; available by 24 h",,0.9776,recorded 100.0%
+MIMIC-IV,glucose__min,glucose,min,labevents,labevents 50931,"(0, 24 h] clinical time; available by 24 h",,0.9776,recorded 100.0%
+MIMIC-IV,heart_rate__last,heart_rate,last,chartevents,chartevents 220045,"(0, 24 h] clinical time; available by 24 h",last value known at 24 h (0 after a stop),1,recorded 100.0%
+MIMIC-IV,heart_rate__max,heart_rate,max,chartevents,chartevents 220045,"(0, 24 h] clinical time; available by 24 h",last value known at 24 h (0 after a stop),1,recorded 100.0%
+MIMIC-IV,hemoglobin__last,hemoglobin,last,labevents,labevents 51222,"(0, 24 h] clinical time; available by 24 h",,0.9778,recorded 100.0%
+MIMIC-IV,hemoglobin__max,hemoglobin,max,labevents,labevents 51222,"(0, 24 h] clinical time; available by 24 h",,0.9778,recorded 100.0%
+MIMIC-IV,hemoglobin__mean,hemoglobin,mean,labevents,labevents 51222,"(0, 24 h] clinical time; available by 24 h",,0.9778,recorded 100.0%
+MIMIC-IV,hemoglobin__min,hemoglobin,min,labevents,labevents 51222,"(0, 24 h] clinical time; available by 24 h",,0.9778,recorded 100.0%
+MIMIC-IV,invasive_vent_minutes__sum,invasive_vent_minutes,sum,procedureevents,procedureevents 225792,"(0, 24 h] clinical time; available by 24 h",prorated at 24 h,0.3719,override 100.0%
+MIMIC-IV,invasive_vent_on__last,invasive_vent_on,last,procedureevents,procedureevents 225792,"(0, 24 h] clinical time; available by 24 h",last value known at 24 h (0 after a stop),0.3826,override 100.0%
+MIMIC-IV,invasive_vent_on__max,invasive_vent_on,max,procedureevents,procedureevents 225792,"(0, 24 h] clinical time; available by 24 h",last value known at 24 h (0 after a stop),0.3826,override 100.0%
+MIMIC-IV,lactate__last,lactate,last,labevents,labevents 50813,"(0, 24 h] clinical time; available by 24 h",,0.5897,recorded 100.0%
+MIMIC-IV,lactate__max,lactate,max,labevents,labevents 50813,"(0, 24 h] clinical time; available by 24 h",,0.5897,recorded 100.0%
+MIMIC-IV,lactate__mean,lactate,mean,labevents,labevents 50813,"(0, 24 h] clinical time; available by 24 h",,0.5897,recorded 100.0%
+MIMIC-IV,lactate__min,lactate,min,labevents,labevents 50813,"(0, 24 h] clinical time; available by 24 h",,0.5897,recorded 100.0%
+MIMIC-IV,map_invasive__last,map_invasive,last,chartevents,chartevents 220052,"(0, 24 h] clinical time; available by 24 h",,0.3866,recorded 100.0%
+MIMIC-IV,map_invasive__max,map_invasive,max,chartevents,chartevents 220052,"(0, 24 h] clinical time; available by 24 h",,0.3866,recorded 100.0%
+MIMIC-IV,map_invasive__mean,map_invasive,mean,chartevents,chartevents 220052,"(0, 24 h] clinical time; available by 24 h",,0.3866,recorded 100.0%
+MIMIC-IV,map_invasive__min,map_invasive,min,chartevents,chartevents 220052,"(0, 24 h] clinical time; available by 24 h",,0.3866,recorded 100.0%
+MIMIC-IV,map_nibp__last,map_nibp,last,chartevents,chartevents 220181,"(0, 24 h] clinical time; available by 24 h",,0.8961,recorded 100.0%
+MIMIC-IV,map_nibp__max,map_nibp,max,chartevents,chartevents 220181,"(0, 24 h] clinical time; available by 24 h",,0.8961,recorded 100.0%
+MIMIC-IV,map_nibp__mean,map_nibp,mean,chartevents,chartevents 220181,"(0, 24 h] clinical time; available by 24 h",,0.8961,recorded 100.0%
+MIMIC-IV,map_nibp__min,map_nibp,min,chartevents,chartevents 220181,"(0, 24 h] clinical time; available by 24 h",,0.8961,recorded 100.0%
+MIMIC-IV,noninvasive_vent_minutes__sum,noninvasive_vent_minutes,sum,procedureevents,procedureevents 225794,"(0, 24 h] clinical time; available by 24 h",prorated at 24 h,0.0225,override 100.0%
+MIMIC-IV,noninvasive_vent_on__last,noninvasive_vent_on,last,procedureevents,procedureevents 225794,"(0, 24 h] clinical time; available by 24 h",last value known at 24 h (0 after a stop),0.0235,override 100.0%
+MIMIC-IV,noninvasive_vent_on__max,noninvasive_vent_on,max,procedureevents,procedureevents 225794,"(0, 24 h] clinical time; available by 24 h",last value known at 24 h (0 after a stop),0.0235,override 100.0%
+MIMIC-IV,norepinephrine_amount__sum,norepinephrine_amount,sum,inputevents,inputevents 221906,"(0, 24 h] clinical time; available by 24 h",prorated at 24 h,0.1649,override 100.0%
+MIMIC-IV,norepinephrine_minutes__sum,norepinephrine_minutes,sum,inputevents,inputevents 221906,"(0, 24 h] clinical time; available by 24 h",prorated at 24 h,0.1649,override 100.0%
+MIMIC-IV,norepinephrine_rate__last,norepinephrine_rate,last,inputevents,inputevents 221906,"(0, 24 h] clinical time; available by 24 h",last value known at 24 h (0 after a stop),0.1654,override 100.0%
+MIMIC-IV,norepinephrine_rate__max,norepinephrine_rate,max,inputevents,inputevents 221906,"(0, 24 h] clinical time; available by 24 h",last value known at 24 h (0 after a stop),0.1654,override 100.0%
+MIMIC-IV,ph__last,ph,last,labevents,labevents 50820,"(0, 24 h] clinical time; available by 24 h",,0.6177,recorded 100.0%
+MIMIC-IV,ph__max,ph,max,labevents,labevents 50820,"(0, 24 h] clinical time; available by 24 h",,0.6177,recorded 100.0%
+MIMIC-IV,ph__mean,ph,mean,labevents,labevents 50820,"(0, 24 h] clinical time; available by 24 h",,0.6177,recorded 100.0%
+MIMIC-IV,ph__min,ph,min,labevents,labevents 50820,"(0, 24 h] clinical time; available by 24 h",,0.6177,recorded 100.0%
+MIMIC-IV,phenylephrine_amount__sum,phenylephrine_amount,sum,inputevents,inputevents 221749,"(0, 24 h] clinical time; available by 24 h",prorated at 24 h,0.1766,override 100.0%
+MIMIC-IV,phenylephrine_minutes__sum,phenylephrine_minutes,sum,inputevents,inputevents 221749,"(0, 24 h] clinical time; available by 24 h",prorated at 24 h,0.1766,override 100.0%
+MIMIC-IV,phenylephrine_rate__last,phenylephrine_rate,last,inputevents,inputevents 221749,"(0, 24 h] clinical time; available by 24 h",last value known at 24 h (0 after a stop),0.177,override 100.0%
+MIMIC-IV,phenylephrine_rate__max,phenylephrine_rate,max,inputevents,inputevents 221749,"(0, 24 h] clinical time; available by 24 h",last value known at 24 h (0 after a stop),0.177,override 100.0%
+MIMIC-IV,platelets__last,platelets,last,labevents,labevents 51265,"(0, 24 h] clinical time; available by 24 h",,0.9781,recorded 100.0%
+MIMIC-IV,platelets__max,platelets,max,labevents,labevents 51265,"(0, 24 h] clinical time; available by 24 h",,0.9781,recorded 100.0%
+MIMIC-IV,platelets__mean,platelets,mean,labevents,labevents 51265,"(0, 24 h] clinical time; available by 24 h",,0.9781,recorded 100.0%
+MIMIC-IV,platelets__min,platelets,min,labevents,labevents 51265,"(0, 24 h] clinical time; available by 24 h",,0.9781,recorded 100.0%
+MIMIC-IV,potassium__last,potassium,last,labevents,labevents 50971,"(0, 24 h] clinical time; available by 24 h",,0.9817,recorded 100.0%
+MIMIC-IV,potassium__max,potassium,max,labevents,labevents 50971,"(0, 24 h] clinical time; available by 24 h",,0.9817,recorded 100.0%
+MIMIC-IV,potassium__mean,potassium,mean,labevents,labevents 50971,"(0, 24 h] clinical time; available by 24 h",,0.9817,recorded 100.0%
+MIMIC-IV,potassium__min,potassium,min,labevents,labevents 50971,"(0, 24 h] clinical time; available by 24 h",,0.9817,recorded 100.0%
+MIMIC-IV,resp_rate__last,resp_rate,last,chartevents,chartevents 220210; chartevents 224690,"(0, 24 h] clinical time; available by 24 h",last value known at 24 h (0 after a stop),0.9988,recorded 100.0%
+MIMIC-IV,resp_rate__max,resp_rate,max,chartevents,chartevents 220210; chartevents 224690,"(0, 24 h] clinical time; available by 24 h",last value known at 24 h (0 after a stop),0.9988,recorded 100.0%
+MIMIC-IV,sbp_nibp__last,sbp_nibp,last,chartevents,chartevents 220179,"(0, 24 h] clinical time; available by 24 h",,0.8961,recorded 100.0%
+MIMIC-IV,sbp_nibp__max,sbp_nibp,max,chartevents,chartevents 220179,"(0, 24 h] clinical time; available by 24 h",,0.8961,recorded 100.0%
+MIMIC-IV,sbp_nibp__mean,sbp_nibp,mean,chartevents,chartevents 220179,"(0, 24 h] clinical time; available by 24 h",,0.8961,recorded 100.0%
+MIMIC-IV,sbp_nibp__min,sbp_nibp,min,chartevents,chartevents 220179,"(0, 24 h] clinical time; available by 24 h",,0.8961,recorded 100.0%
+MIMIC-IV,sodium__last,sodium,last,labevents,labevents 50983,"(0, 24 h] clinical time; available by 24 h",,0.9825,recorded 100.0%
+MIMIC-IV,sodium__max,sodium,max,labevents,labevents 50983,"(0, 24 h] clinical time; available by 24 h",,0.9825,recorded 100.0%
+MIMIC-IV,sodium__mean,sodium,mean,labevents,labevents 50983,"(0, 24 h] clinical time; available by 24 h",,0.9825,recorded 100.0%
+MIMIC-IV,sodium__min,sodium,min,labevents,labevents 50983,"(0, 24 h] clinical time; available by 24 h",,0.9825,recorded 100.0%
+MIMIC-IV,spo2__last,spo2,last,chartevents,chartevents 220277,"(0, 24 h] clinical time; available by 24 h",,0.9998,recorded 100.0%
+MIMIC-IV,spo2__max,spo2,max,chartevents,chartevents 220277,"(0, 24 h] clinical time; available by 24 h",,0.9998,recorded 100.0%
+MIMIC-IV,spo2__mean,spo2,mean,chartevents,chartevents 220277,"(0, 24 h] clinical time; available by 24 h",,0.9998,recorded 100.0%
+MIMIC-IV,spo2__min,spo2,min,chartevents,chartevents 220277,"(0, 24 h] clinical time; available by 24 h",,0.9998,recorded 100.0%
+MIMIC-IV,temperature__last,temperature,last,chartevents,chartevents 223762,"(0, 24 h] clinical time; available by 24 h",,0.9688,recorded 100.0%
+MIMIC-IV,temperature__max,temperature,max,chartevents,chartevents 223762,"(0, 24 h] clinical time; available by 24 h",,0.9688,recorded 100.0%
+MIMIC-IV,temperature__mean,temperature,mean,chartevents,chartevents 223762,"(0, 24 h] clinical time; available by 24 h",,0.9688,recorded 100.0%
+MIMIC-IV,temperature__min,temperature,min,chartevents,chartevents 223762,"(0, 24 h] clinical time; available by 24 h",,0.9688,recorded 100.0%
+MIMIC-IV,urine_output__count,urine_output,count,outputevents,outputevents 226559; outputevents 226560; outputevents 226561; outputevents 226584; outputevents 226563; outputevents 226564; outputevents 226565; outputevents 226567; outputevents 226557; outputevent,"(0, 24 h] clinical time; available by 24 h",,0.9667,recorded 100.0%
+MIMIC-IV,urine_output__sum,urine_output,sum,outputevents,outputevents 226559; outputevents 226560; outputevents 226561; outputevents 226584; outputevents 226563; outputevents 226564; outputevents 226565; outputevents 226567; outputevents 226557; outputevent,"(0, 24 h] clinical time; available by 24 h",,0.9667,recorded 100.0%
+MIMIC-IV,vasopressin_amount__sum,vasopressin_amount,sum,inputevents,inputevents 222315,"(0, 24 h] clinical time; available by 24 h",prorated at 24 h,0.041,override 100.0%
+MIMIC-IV,vasopressin_minutes__sum,vasopressin_minutes,sum,inputevents,inputevents 222315,"(0, 24 h] clinical time; available by 24 h",prorated at 24 h,0.041,override 100.0%
+MIMIC-IV,vasopressin_rate__last,vasopressin_rate,last,inputevents,inputevents 222315,"(0, 24 h] clinical time; available by 24 h",last value known at 24 h (0 after a stop),0.0412,override 100.0%
+MIMIC-IV,vasopressin_rate__max,vasopressin_rate,max,inputevents,inputevents 222315,"(0, 24 h] clinical time; available by 24 h",last value known at 24 h (0 after a stop),0.0412,override 100.0%
+MIMIC-IV,wbc__last,wbc,last,labevents,labevents 51301,"(0, 24 h] clinical time; available by 24 h",,0.9779,recorded 100.0%
+MIMIC-IV,wbc__max,wbc,max,labevents,labevents 51301,"(0, 24 h] clinical time; available by 24 h",,0.9779,recorded 100.0%
+MIMIC-IV,wbc__mean,wbc,mean,labevents,labevents 51301,"(0, 24 h] clinical time; available by 24 h",,0.9779,recorded 100.0%
+MIMIC-IV,wbc__min,wbc,min,labevents,labevents 51301,"(0, 24 h] clinical time; available by 24 h",,0.9779,recorded 100.0%
+eICU-CRD,age,age,value at ICU admission,patient,,baseline,,1,baseline
+eICU-CRD,female,female,value at ICU admission,patient,,baseline,,1,baseline
+eICU-CRD,bicarbonate__last,bicarbonate,last,lab,lab bicarbonate,"(0, 24 h] clinical time; available by 24 h",,0.8555,recorded 100.0%
+eICU-CRD,bicarbonate__max,bicarbonate,max,lab,lab bicarbonate,"(0, 24 h] clinical time; available by 24 h",,0.8555,recorded 100.0%
+eICU-CRD,bicarbonate__mean,bicarbonate,mean,lab,lab bicarbonate,"(0, 24 h] clinical time; available by 24 h",,0.8555,recorded 100.0%
+eICU-CRD,bicarbonate__min,bicarbonate,min,lab,lab bicarbonate,"(0, 24 h] clinical time; available by 24 h",,0.8555,recorded 100.0%
+eICU-CRD,bilirubin__last,bilirubin,last,lab,lab total bilirubin,"(0, 24 h] clinical time; available by 24 h",,0.4115,recorded 100.0%
+eICU-CRD,bilirubin__max,bilirubin,max,lab,lab total bilirubin,"(0, 24 h] clinical time; available by 24 h",,0.4115,recorded 100.0%
+eICU-CRD,bilirubin__mean,bilirubin,mean,lab,lab total bilirubin,"(0, 24 h] clinical time; available by 24 h",,0.4115,recorded 100.0%
+eICU-CRD,bilirubin__min,bilirubin,min,lab,lab total bilirubin,"(0, 24 h] clinical time; available by 24 h",,0.4115,recorded 100.0%
+eICU-CRD,bun__last,bun,last,lab,lab BUN,"(0, 24 h] clinical time; available by 24 h",,0.9053,recorded 100.0%
+eICU-CRD,bun__max,bun,max,lab,lab BUN,"(0, 24 h] clinical time; available by 24 h",,0.9053,recorded 100.0%
+eICU-CRD,bun__mean,bun,mean,lab,lab BUN,"(0, 24 h] clinical time; available by 24 h",,0.9053,recorded 100.0%
+eICU-CRD,bun__min,bun,min,lab,lab BUN,"(0, 24 h] clinical time; available by 24 h",,0.9053,recorded 100.0%
+eICU-CRD,creatinine__last,creatinine,last,lab,lab creatinine,"(0, 24 h] clinical time; available by 24 h",,0.9075,recorded 100.0%
+eICU-CRD,creatinine__max,creatinine,max,lab,lab creatinine,"(0, 24 h] clinical time; available by 24 h",,0.9075,recorded 100.0%
+eICU-CRD,creatinine__mean,creatinine,mean,lab,lab creatinine,"(0, 24 h] clinical time; available by 24 h",,0.9075,recorded 100.0%
+eICU-CRD,creatinine__min,creatinine,min,lab,lab creatinine,"(0, 24 h] clinical time; available by 24 h",,0.9075,recorded 100.0%
+eICU-CRD,dobutamine_running__last,dobutamine_running,last,infusionDrug,infusionDrug 8 drug names (see s2_item_mappings_eicu_drugs),"(0, 24 h] clinical time; available by 24 h",,0.0129,assumed 100.0%
+eICU-CRD,dobutamine_running__max,dobutamine_running,max,infusionDrug,infusionDrug 8 drug names (see s2_item_mappings_eicu_drugs),"(0, 24 h] clinical time; available by 24 h",,0.0129,assumed 100.0%
+eICU-CRD,dopamine_running__last,dopamine_running,last,infusionDrug,infusionDrug 14 drug names (see s2_item_mappings_eicu_drugs),"(0, 24 h] clinical time; available by 24 h",,0.0213,assumed 100.0%
+eICU-CRD,dopamine_running__max,dopamine_running,max,infusionDrug,infusionDrug 14 drug names (see s2_item_mappings_eicu_drugs),"(0, 24 h] clinical time; available by 24 h",,0.0213,assumed 100.0%
+eICU-CRD,epinephrine_running__last,epinephrine_running,last,infusionDrug,infusionDrug 9 drug names (see s2_item_mappings_eicu_drugs),"(0, 24 h] clinical time; available by 24 h",,0.0147,assumed 100.0%
+eICU-CRD,epinephrine_running__max,epinephrine_running,max,infusionDrug,infusionDrug 9 drug names (see s2_item_mappings_eicu_drugs),"(0, 24 h] clinical time; available by 24 h",,0.0147,assumed 100.0%
+eICU-CRD,gcs_total__last,gcs_total,last,nurseCharting,nurseCharting 'Glasgow coma score'/'GCS Total'; 'Score (Glasgow Coma Scale)'/'Value',"(0, 24 h] clinical time; available by 24 h",,0.7544,recorded 100.0%
+eICU-CRD,gcs_total__max,gcs_total,max,nurseCharting,nurseCharting 'Glasgow coma score'/'GCS Total'; 'Score (Glasgow Coma Scale)'/'Value',"(0, 24 h] clinical time; available by 24 h",,0.7544,recorded 100.0%
+eICU-CRD,gcs_total__mean,gcs_total,mean,nurseCharting,nurseCharting 'Glasgow coma score'/'GCS Total'; 'Score (Glasgow Coma Scale)'/'Value',"(0, 24 h] clinical time; available by 24 h",,0.7544,recorded 100.0%
+eICU-CRD,gcs_total__min,gcs_total,min,nurseCharting,nurseCharting 'Glasgow coma score'/'GCS Total'; 'Score (Glasgow Coma Scale)'/'Value',"(0, 24 h] clinical time; available by 24 h",,0.7544,recorded 100.0%
+eICU-CRD,glucose__last,glucose,last,lab,"lab glucose, bedside glucose","(0, 24 h] clinical time; available by 24 h",,0.9469,recorded 100.0%
+eICU-CRD,glucose__max,glucose,max,lab,"lab glucose, bedside glucose","(0, 24 h] clinical time; available by 24 h",,0.9469,recorded 100.0%
+eICU-CRD,glucose__mean,glucose,mean,lab,"lab glucose, bedside glucose","(0, 24 h] clinical time; available by 24 h",,0.9469,recorded 100.0%
+eICU-CRD,glucose__min,glucose,min,lab,"lab glucose, bedside glucose","(0, 24 h] clinical time; available by 24 h",,0.9469,recorded 100.0%
+eICU-CRD,heart_rate__last,heart_rate,last,vitalPeriodic,vitalPeriodic heartrate,"(0, 24 h] clinical time; available by 24 h",last value known at 24 h (0 after a stop),0.997,assumed 100.0%
+eICU-CRD,heart_rate__max,heart_rate,max,vitalPeriodic,vitalPeriodic heartrate,"(0, 24 h] clinical time; available by 24 h",last value known at 24 h (0 after a stop),0.997,assumed 100.0%
+eICU-CRD,hemoglobin__last,hemoglobin,last,lab,lab Hgb,"(0, 24 h] clinical time; available by 24 h",,0.8878,recorded 100.0%
+eICU-CRD,hemoglobin__max,hemoglobin,max,lab,lab Hgb,"(0, 24 h] clinical time; available by 24 h",,0.8878,recorded 100.0%
+eICU-CRD,hemoglobin__mean,hemoglobin,mean,lab,lab Hgb,"(0, 24 h] clinical time; available by 24 h",,0.8878,recorded 100.0%
+eICU-CRD,hemoglobin__min,hemoglobin,min,lab,lab Hgb,"(0, 24 h] clinical time; available by 24 h",,0.8878,recorded 100.0%
+eICU-CRD,lactate__last,lactate,last,lab,lab lactate,"(0, 24 h] clinical time; available by 24 h",,0.2658,recorded 100.0%
+eICU-CRD,lactate__max,lactate,max,lab,lab lactate,"(0, 24 h] clinical time; available by 24 h",,0.2658,recorded 100.0%
+eICU-CRD,lactate__mean,lactate,mean,lab,lab lactate,"(0, 24 h] clinical time; available by 24 h",,0.2658,recorded 100.0%
+eICU-CRD,lactate__min,lactate,min,lab,lab lactate,"(0, 24 h] clinical time; available by 24 h",,0.2658,recorded 100.0%
+eICU-CRD,map_invasive__last,map_invasive,last,vitalPeriodic,vitalPeriodic systemicmean,"(0, 24 h] clinical time; available by 24 h",,0.2529,assumed 100.0%
+eICU-CRD,map_invasive__max,map_invasive,max,vitalPeriodic,vitalPeriodic systemicmean,"(0, 24 h] clinical time; available by 24 h",,0.2529,assumed 100.0%
+eICU-CRD,map_invasive__mean,map_invasive,mean,vitalPeriodic,vitalPeriodic systemicmean,"(0, 24 h] clinical time; available by 24 h",,0.2529,assumed 100.0%
+eICU-CRD,map_invasive__min,map_invasive,min,vitalPeriodic,vitalPeriodic systemicmean,"(0, 24 h] clinical time; available by 24 h",,0.2529,assumed 100.0%
+eICU-CRD,map_nibp__last,map_nibp,last,vitalAperiodic,vitalAperiodic noninvasivemean,"(0, 24 h] clinical time; available by 24 h",,0.9758,assumed 100.0%
+eICU-CRD,map_nibp__max,map_nibp,max,vitalAperiodic,vitalAperiodic noninvasivemean,"(0, 24 h] clinical time; available by 24 h",,0.9758,assumed 100.0%
+eICU-CRD,map_nibp__mean,map_nibp,mean,vitalAperiodic,vitalAperiodic noninvasivemean,"(0, 24 h] clinical time; available by 24 h",,0.9758,assumed 100.0%
+eICU-CRD,map_nibp__min,map_nibp,min,vitalAperiodic,vitalAperiodic noninvasivemean,"(0, 24 h] clinical time; available by 24 h",,0.9758,assumed 100.0%
+eICU-CRD,mech_vent_documented__count,mech_vent_documented,count,treatment,treatment treatmentstring containing 'mechanical ventilation',"(0, 24 h] clinical time; available by 24 h",,0.2461,assumed 100.0%
+eICU-CRD,norepinephrine_running__last,norepinephrine_running,last,infusionDrug,infusionDrug 28 drug names (see s2_item_mappings_eicu_drugs),"(0, 24 h] clinical time; available by 24 h",,0.1062,assumed 100.0%
+eICU-CRD,norepinephrine_running__max,norepinephrine_running,max,infusionDrug,infusionDrug 28 drug names (see s2_item_mappings_eicu_drugs),"(0, 24 h] clinical time; available by 24 h",,0.1062,assumed 100.0%
+eICU-CRD,ph__last,ph,last,lab,lab pH,"(0, 24 h] clinical time; available by 24 h",,0.3666,recorded 100.0%
+eICU-CRD,ph__max,ph,max,lab,lab pH,"(0, 24 h] clinical time; available by 24 h",,0.3666,recorded 100.0%
+eICU-CRD,ph__mean,ph,mean,lab,lab pH,"(0, 24 h] clinical time; available by 24 h",,0.3666,recorded 100.0%
+eICU-CRD,ph__min,ph,min,lab,lab pH,"(0, 24 h] clinical time; available by 24 h",,0.3666,recorded 100.0%
+eICU-CRD,phenylephrine_running__last,phenylephrine_running,last,infusionDrug,infusionDrug 17 drug names (see s2_item_mappings_eicu_drugs),"(0, 24 h] clinical time; available by 24 h",,0.029,assumed 100.0%
+eICU-CRD,phenylephrine_running__max,phenylephrine_running,max,infusionDrug,infusionDrug 17 drug names (see s2_item_mappings_eicu_drugs),"(0, 24 h] clinical time; available by 24 h",,0.029,assumed 100.0%
+eICU-CRD,platelets__last,platelets,last,lab,lab platelets x 1000,"(0, 24 h] clinical time; available by 24 h",,0.8705,recorded 100.0%
+eICU-CRD,platelets__max,platelets,max,lab,lab platelets x 1000,"(0, 24 h] clinical time; available by 24 h",,0.8705,recorded 100.0%
+eICU-CRD,platelets__mean,platelets,mean,lab,lab platelets x 1000,"(0, 24 h] clinical time; available by 24 h",,0.8705,recorded 100.0%
+eICU-CRD,platelets__min,platelets,min,lab,lab platelets x 1000,"(0, 24 h] clinical time; available by 24 h",,0.8705,recorded 100.0%
+eICU-CRD,potassium__last,potassium,last,lab,lab potassium,"(0, 24 h] clinical time; available by 24 h",,0.9171,recorded 100.0%
+eICU-CRD,potassium__max,potassium,max,lab,lab potassium,"(0, 24 h] clinical time; available by 24 h",,0.9171,recorded 100.0%
+eICU-CRD,potassium__mean,potassium,mean,lab,lab potassium,"(0, 24 h] clinical time; available by 24 h",,0.9171,recorded 100.0%
+eICU-CRD,potassium__min,potassium,min,lab,lab potassium,"(0, 24 h] clinical time; available by 24 h",,0.9171,recorded 100.0%
+eICU-CRD,resp_rate__last,resp_rate,last,vitalPeriodic,vitalPeriodic respiration,"(0, 24 h] clinical time; available by 24 h",last value known at 24 h (0 after a stop),0.9226,assumed 100.0%
+eICU-CRD,resp_rate__max,resp_rate,max,vitalPeriodic,vitalPeriodic respiration,"(0, 24 h] clinical time; available by 24 h",last value known at 24 h (0 after a stop),0.9226,assumed 100.0%
+eICU-CRD,sbp_nibp__last,sbp_nibp,last,vitalAperiodic,vitalAperiodic noninvasivesystolic,"(0, 24 h] clinical time; available by 24 h",,0.9757,assumed 100.0%
+eICU-CRD,sbp_nibp__max,sbp_nibp,max,vitalAperiodic,vitalAperiodic noninvasivesystolic,"(0, 24 h] clinical time; available by 24 h",,0.9757,assumed 100.0%
+eICU-CRD,sbp_nibp__mean,sbp_nibp,mean,vitalAperiodic,vitalAperiodic noninvasivesystolic,"(0, 24 h] clinical time; available by 24 h",,0.9757,assumed 100.0%
+eICU-CRD,sbp_nibp__min,sbp_nibp,min,vitalAperiodic,vitalAperiodic noninvasivesystolic,"(0, 24 h] clinical time; available by 24 h",,0.9757,assumed 100.0%
+eICU-CRD,sodium__last,sodium,last,lab,lab sodium,"(0, 24 h] clinical time; available by 24 h",,0.9092,recorded 100.0%
+eICU-CRD,sodium__max,sodium,max,lab,lab sodium,"(0, 24 h] clinical time; available by 24 h",,0.9092,recorded 100.0%
+eICU-CRD,sodium__mean,sodium,mean,lab,lab sodium,"(0, 24 h] clinical time; available by 24 h",,0.9092,recorded 100.0%
+eICU-CRD,sodium__min,sodium,min,lab,lab sodium,"(0, 24 h] clinical time; available by 24 h",,0.9092,recorded 100.0%
+eICU-CRD,spo2__last,spo2,last,vitalPeriodic,vitalPeriodic sao2,"(0, 24 h] clinical time; available by 24 h",,0.9882,assumed 100.0%
+eICU-CRD,spo2__max,spo2,max,vitalPeriodic,vitalPeriodic sao2,"(0, 24 h] clinical time; available by 24 h",,0.9882,assumed 100.0%
+eICU-CRD,spo2__mean,spo2,mean,vitalPeriodic,vitalPeriodic sao2,"(0, 24 h] clinical time; available by 24 h",,0.9882,assumed 100.0%
+eICU-CRD,spo2__min,spo2,min,vitalPeriodic,vitalPeriodic sao2,"(0, 24 h] clinical time; available by 24 h",,0.9882,assumed 100.0%
+eICU-CRD,temperature__last,temperature,last,vitalPeriodic,vitalPeriodic temperature,"(0, 24 h] clinical time; available by 24 h",,0.1057,assumed 100.0%
+eICU-CRD,temperature__max,temperature,max,vitalPeriodic,vitalPeriodic temperature,"(0, 24 h] clinical time; available by 24 h",,0.1057,assumed 100.0%
+eICU-CRD,temperature__mean,temperature,mean,vitalPeriodic,vitalPeriodic temperature,"(0, 24 h] clinical time; available by 24 h",,0.1057,assumed 100.0%
+eICU-CRD,temperature__min,temperature,min,vitalPeriodic,vitalPeriodic temperature,"(0, 24 h] clinical time; available by 24 h",,0.1057,assumed 100.0%
+eICU-CRD,urine_output__count,urine_output,count,intakeOutput,intakeOutput cellpath 'flowsheet|Flowsheet Cell Labels|I&O|Output (ml)|...' with label containing 'urine',"(0, 24 h] clinical time; available by 24 h",,0.661,recorded 100.0%
+eICU-CRD,urine_output__sum,urine_output,sum,intakeOutput,intakeOutput cellpath 'flowsheet|Flowsheet Cell Labels|I&O|Output (ml)|...' with label containing 'urine',"(0, 24 h] clinical time; available by 24 h",,0.661,recorded 100.0%
+eICU-CRD,vasopressin_running__last,vasopressin_running,last,infusionDrug,infusionDrug 16 drug names (see s2_item_mappings_eicu_drugs),"(0, 24 h] clinical time; available by 24 h",,0.0205,assumed 100.0%
+eICU-CRD,vasopressin_running__max,vasopressin_running,max,infusionDrug,infusionDrug 16 drug names (see s2_item_mappings_eicu_drugs),"(0, 24 h] clinical time; available by 24 h",,0.0205,assumed 100.0%
+eICU-CRD,wbc__last,wbc,last,lab,lab WBC x 1000,"(0, 24 h] clinical time; available by 24 h",,0.8785,recorded 100.0%
+eICU-CRD,wbc__max,wbc,max,lab,lab WBC x 1000,"(0, 24 h] clinical time; available by 24 h",,0.8785,recorded 100.0%
+eICU-CRD,wbc__mean,wbc,mean,lab,lab WBC x 1000,"(0, 24 h] clinical time; available by 24 h",,0.8785,recorded 100.0%
+eICU-CRD,wbc__min,wbc,min,lab,lab WBC x 1000,"(0, 24 h] clinical time; available by 24 h",,0.8785,recorded 100.0%

@@ -1,0 +1,162 @@
+database,table,found,read from,size_mb,role,column,present,resolved_as
+mimic-iv,patients,True,parquet copy,1.2,,,,
+mimic-iv,admissions,True,parquet copy,13.1,,,,
+mimic-iv,icustays,True,parquet copy,2,,,,
+mimic-iv,chartevents,True,parquet copy,1231.6,,,,
+mimic-iv,labevents,True,parquet copy,1091.3,,,,
+mimic-iv,outputevents,True,parquet copy,38.9,,,,
+mimic-iv,inputevents,True,parquet copy,236.8,,,,
+mimic-iv,procedureevents,True,parquet copy,20.6,,,,
+mimic-iv,diagnoses_icd,True,parquet copy,15.9,,,,
+mimic-iv,drgcodes,True,parquet copy,3.3,,,,
+mimic-iv,d_items,True,parquet copy,0.1,,,,
+mimic-iv,d_labitems,True,parquet copy,0,,,,
+mimic-iv,poe,True,parquet copy,339.1,,,,
+mimic-iv,poe_detail,True,parquet copy,20.3,,,,
+eicu,patient,True,parquet copy,6.1,,,,
+eicu,lab,True,parquet copy,447,,,,
+eicu,vitalPeriodic,True,parquet copy,1389,,,,
+eicu,vitalAperiodic,True,parquet copy,167.9,,,,
+eicu,nurseCharting,True,parquet copy,1569.4,,,,
+eicu,intakeOutput,True,parquet copy,190,,,,
+eicu,infusionDrug,True,parquet copy,42.5,,,,
+eicu,treatment,True,parquet copy,25.2,,,,
+eicu,apachePatientResult,True,parquet copy,14,,,,
+eicu,apachePredVar,True,parquet copy,2.3,,,,
+eicu,apacheApsVar,True,parquet copy,3.5,,,,
+eicu,diagnosis,True,parquet copy,23.1,,,,
+eicu,pastHistory,True,parquet copy,9.2,,,,
+eicu,carePlanGeneral,True,parquet copy,21.7,,,,
+eicu,carePlanEOL,True,parquet copy,0,,,,
+mimic-iv,admissions,True,,,entity,hadm_id,True,hadm_id
+mimic-iv,admissions,True,,,event_time,admittime,True,admittime
+mimic-iv,admissions,True,,,hindsight,dischtime,True,dischtime
+mimic-iv,admissions,True,,,hindsight,discharge_location,True,discharge_location
+mimic-iv,admissions,True,,,hindsight,edouttime,True,edouttime
+mimic-iv,admissions,True,,,outcome,deathtime,True,deathtime
+mimic-iv,admissions,True,,,outcome,hospital_expire_flag,True,hospital_expire_flag
+mimic-iv,patients,True,,,entity,subject_id,True,subject_id
+mimic-iv,patients,True,,,outcome,dod,True,dod
+mimic-iv,labevents,True,,,entity,hadm_id,True,hadm_id
+mimic-iv,labevents,True,,,event_time,charttime,True,charttime
+mimic-iv,labevents,True,,,available_time,storetime,True,storetime
+mimic-iv,labevents,True,,,variable,itemid,True,itemid
+mimic-iv,labevents,True,,,value,valuenum,True,valuenum
+mimic-iv,diagnoses_icd,True,,,entity,hadm_id,True,hadm_id
+mimic-iv,diagnoses_icd,True,,,variable,icd_code,True,icd_code
+mimic-iv,diagnoses_icd,True,,,hindsight,seq_num,True,seq_num
+mimic-iv,drgcodes,True,,,entity,hadm_id,True,hadm_id
+mimic-iv,drgcodes,True,,,variable,drg_code,True,drg_code
+mimic-iv,drgcodes,True,,,hindsight,drg_type,True,drg_type
+mimic-iv,drgcodes,True,,,hindsight,drg_code,True,drg_code
+mimic-iv,drgcodes,True,,,hindsight,description,True,description
+mimic-iv,drgcodes,True,,,hindsight,drg_severity,True,drg_severity
+mimic-iv,drgcodes,True,,,hindsight,drg_mortality,True,drg_mortality
+mimic-iv,poe,True,,,entity,hadm_id,True,hadm_id
+mimic-iv,poe,True,,,event_time,ordertime,True,ordertime
+mimic-iv,poe,True,,,variable,order_type,True,order_type
+mimic-iv,poe,True,,,value,order_subtype,True,order_subtype
+mimic-iv,poe,True,,,hindsight,order_status,True,order_status
+mimic-iv,poe,True,,,hindsight,discontinued_by_poe_id,True,discontinued_by_poe_id
+mimic-iv,poe_detail,True,,,entity,subject_id,True,subject_id
+mimic-iv,poe_detail,True,,,variable,field_name,True,field_name
+mimic-iv,poe_detail,True,,,value,field_value,True,field_value
+mimic-iv,icustays,True,,,entity,stay_id,True,stay_id
+mimic-iv,icustays,True,,,event_time,intime,True,intime
+mimic-iv,icustays,True,,,hindsight,outtime,True,outtime
+mimic-iv,icustays,True,,,hindsight,los,True,los
+mimic-iv,icustays,True,,,hindsight,last_careunit,True,last_careunit
+mimic-iv,chartevents,True,,,entity,stay_id,True,stay_id
+mimic-iv,chartevents,True,,,event_time,charttime,True,charttime
+mimic-iv,chartevents,True,,,available_time,storetime,True,storetime
+mimic-iv,chartevents,True,,,variable,itemid,True,itemid
+mimic-iv,chartevents,True,,,value,valuenum,True,valuenum
+mimic-iv,inputevents,True,,,entity,stay_id,True,stay_id
+mimic-iv,inputevents,True,,,event_time,starttime,True,starttime
+mimic-iv,inputevents,True,,,available_time,storetime,True,storetime
+mimic-iv,inputevents,True,,,end_time,endtime,True,endtime
+mimic-iv,inputevents,True,,,variable,itemid,True,itemid
+mimic-iv,inputevents,True,,,value,amount,True,amount
+mimic-iv,inputevents,True,,,hindsight,statusdescription,True,statusdescription
+mimic-iv,outputevents,True,,,entity,stay_id,True,stay_id
+mimic-iv,outputevents,True,,,event_time,charttime,True,charttime
+mimic-iv,outputevents,True,,,available_time,storetime,True,storetime
+mimic-iv,outputevents,True,,,variable,itemid,True,itemid
+mimic-iv,outputevents,True,,,value,value,True,value
+mimic-iv,procedureevents,True,,,entity,stay_id,True,stay_id
+mimic-iv,procedureevents,True,,,event_time,starttime,True,starttime
+mimic-iv,procedureevents,True,,,available_time,storetime,True,storetime
+mimic-iv,procedureevents,True,,,end_time,endtime,True,endtime
+mimic-iv,procedureevents,True,,,variable,itemid,True,itemid
+mimic-iv,procedureevents,True,,,value,value,True,value
+mimic-iv,procedureevents,True,,,hindsight,statusdescription,True,statusdescription
+eicu,patient,True,,,entity,patientunitstayid,True,patientunitstayid
+eicu,patient,True,,,event_time,hospitaladmitoffset,True,hospitaladmitoffset
+eicu,patient,True,,,hindsight,hospitaldischargeoffset,True,hospitaldischargeoffset
+eicu,patient,True,,,hindsight,hospitaldischargelocation,True,hospitaldischargelocation
+eicu,patient,True,,,hindsight,hospitaldischargetime24,True,hospitaldischargetime24
+eicu,patient,True,,,hindsight,unitdischargeoffset,True,unitdischargeoffset
+eicu,patient,True,,,hindsight,unitdischargelocation,True,unitdischargelocation
+eicu,patient,True,,,hindsight,unitdischargetime24,True,unitdischargetime24
+eicu,patient,True,,,hindsight,dischargeweight,True,dischargeweight
+eicu,patient,True,,,outcome,hospitaldischargestatus,True,hospitaldischargestatus
+eicu,patient,True,,,outcome,unitdischargestatus,True,unitdischargestatus
+eicu,vitalPeriodic,True,,,entity,patientunitstayid,True,patientunitstayid
+eicu,vitalPeriodic,True,,,event_time,observationoffset,True,observationoffset
+eicu,vitalAperiodic,True,,,entity,patientunitstayid,True,patientunitstayid
+eicu,vitalAperiodic,True,,,event_time,observationoffset,True,observationoffset
+eicu,lab,True,,,entity,patientunitstayid,True,patientunitstayid
+eicu,lab,True,,,event_time,labresultoffset,True,labresultoffset
+eicu,lab,True,,,available_time,labresultrevisedoffset,True,labresultrevisedoffset
+eicu,lab,True,,,variable,labname,True,labname
+eicu,lab,True,,,value,labresult,True,labresult
+eicu,infusionDrug,True,,,entity,patientunitstayid,True,patientunitstayid
+eicu,infusionDrug,True,,,event_time,infusionoffset,True,infusionoffset
+eicu,infusionDrug,True,,,variable,drugname,True,drugname
+eicu,infusionDrug,True,,,value,drugrate,True,drugrate
+eicu,intakeOutput,True,,,entity,patientunitstayid,True,patientunitstayid
+eicu,intakeOutput,True,,,event_time,intakeoutputoffset,True,intakeoutputoffset
+eicu,intakeOutput,True,,,available_time,intakeoutputentryoffset,True,intakeoutputentryoffset
+eicu,intakeOutput,True,,,variable,celllabel,True,celllabel
+eicu,intakeOutput,True,,,value,cellvaluenumeric,True,cellvaluenumeric
+eicu,nurseCharting,True,,,entity,patientunitstayid,True,patientunitstayid
+eicu,nurseCharting,True,,,event_time,nursingchartoffset,True,nursingchartoffset
+eicu,nurseCharting,True,,,available_time,nursingchartentryoffset,True,nursingchartentryoffset
+eicu,nurseCharting,True,,,variable,nursingchartcelltypevalname,True,nursingchartcelltypevalname
+eicu,nurseCharting,True,,,value,nursingchartvalue,True,nursingchartvalue
+eicu,pastHistory,True,,,entity,patientunitstayid,True,patientunitstayid
+eicu,pastHistory,True,,,event_time,pasthistoryoffset,True,pasthistoryoffset
+eicu,pastHistory,True,,,available_time,pasthistoryenteredoffset,True,pasthistoryenteredoffset
+eicu,pastHistory,True,,,variable,pasthistorypath,True,pasthistorypath
+eicu,pastHistory,True,,,value,pasthistoryvalue,True,pasthistoryvalue
+eicu,diagnosis,True,,,entity,patientunitstayid,True,patientunitstayid
+eicu,diagnosis,True,,,event_time,diagnosisoffset,True,diagnosisoffset
+eicu,diagnosis,True,,,variable,diagnosisstring,True,diagnosisstring
+eicu,diagnosis,True,,,value,icd9code,True,icd9code
+eicu,diagnosis,True,,,hindsight,activeupondischarge,True,activeupondischarge
+eicu,treatment,True,,,entity,patientunitstayid,True,patientunitstayid
+eicu,treatment,True,,,event_time,treatmentoffset,True,treatmentoffset
+eicu,treatment,True,,,variable,treatmentstring,True,treatmentstring
+eicu,treatment,True,,,hindsight,activeupondischarge,True,activeupondischarge
+eicu,carePlanGeneral,True,,,entity,patientunitstayid,True,patientunitstayid
+eicu,carePlanGeneral,True,,,event_time,cplitemoffset,True,cplitemoffset
+eicu,carePlanGeneral,True,,,variable,cplgroup,True,cplgroup
+eicu,carePlanGeneral,True,,,value,cplitemvalue,True,cplitemvalue
+eicu,carePlanGeneral,True,,,hindsight,activeupondischarge,True,activeupondischarge
+eicu,carePlanEOL,True,,,entity,patientunitstayid,True,patientunitstayid
+eicu,carePlanEOL,True,,,event_time,cpleolsaveoffset,True,cpleolsaveoffset
+eicu,carePlanEOL,True,,,event_time,cpleoldiscussionoffset,True,cpleoldiscussionoffset
+eicu,carePlanEOL,True,,,hindsight,activeupondischarge,True,activeupondischarge
+eicu,apacheApsVar,True,,,entity,patientunitstayid,True,patientunitstayid
+eicu,apachePredVar,True,,,entity,patientunitstayid,True,patientunitstayid
+eicu,apachePredVar,True,,,hindsight,dischargelocation,True,dischargelocation
+eicu,apachePredVar,True,,,outcome,diedinhospital,True,diedinhospital
+eicu,apachePatientResult,True,,,entity,patientunitstayid,True,patientunitstayid
+eicu,apachePatientResult,True,,,hindsight,actualiculos,True,actualiculos
+eicu,apachePatientResult,True,,,hindsight,actualhospitallos,True,actualhospitallos
+eicu,apachePatientResult,True,,,hindsight,unabridgedunitlos,True,unabridgedunitlos
+eicu,apachePatientResult,True,,,hindsight,unabridgedhosplos,True,unabridgedhosplos
+eicu,apachePatientResult,True,,,hindsight,actualventdays,True,actualventdays
+eicu,apachePatientResult,True,,,hindsight,unabridgedactualventdays,True,unabridgedactualventdays
+eicu,apachePatientResult,True,,,outcome,actualicumortality,True,actualicumortality
+eicu,apachePatientResult,True,,,outcome,actualhospitalmortality,True,actualhospitalmortality
