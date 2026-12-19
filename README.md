@@ -7,7 +7,6 @@
 [![Python](https://img.shields.io/pypi/pyversions/icu-leakage-check)](https://pypi.org/project/icu-leakage-check/)
 [![License: MIT](https://img.shields.io/badge/license-MIT-green)](https://github.com/Krutarth007/icu-leakage-check/blob/main/LICENSE)
 [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Krutarth007/icu-leakage-check/blob/main/tutorials/01_quickstart.ipynb)
-[![Results explorer](https://img.shields.io/badge/results-interactive%20explorer-0b5cad)](https://krutarth007.github.io/icu-leakage-check/)
 
 `icu-leakage-check` audits clinical machine learning pipelines for **data leakage**: information that
 would not exist at the moment a prediction is made, or test patients who were also in training. It checks
