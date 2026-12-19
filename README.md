@@ -5,7 +5,6 @@
 [![PyPI](https://img.shields.io/pypi/v/icu-leakage-check)](https://pypi.org/project/icu-leakage-check/)
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25401322.svg)](https://doi.org/10.5281/zenodo.25401322)
 [![Python](https://img.shields.io/pypi/pyversions/icu-leakage-check)](https://pypi.org/project/icu-leakage-check/)
-[![tests](https://github.com/Krutarth007/icu-leakage-check/actions/workflows/tests.yml/badge.svg)](https://github.com/Krutarth007/icu-leakage-check/actions/workflows/tests.yml)
 [![License: MIT](https://img.shields.io/badge/license-MIT-green)](https://github.com/Krutarth007/icu-leakage-check/blob/main/LICENSE)
 [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Krutarth007/icu-leakage-check/blob/main/tutorials/01_quickstart.ipynb)
 [![Results explorer](https://img.shields.io/badge/results-interactive%20explorer-0b5cad)](https://krutarth007.github.io/icu-leakage-check/)
