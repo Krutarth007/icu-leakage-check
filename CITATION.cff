@@ -1,0 +1,75 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it using these metadata."
+title: "icu-leakage-check: leakage audit for clinical prediction pipelines"
+type: software
+authors:
+  - family-names: Patel
+    given-names: Krutarth
+    orcid: "https://orcid.org/0009-0002-8748-8098"
+    affiliation: "Department of Interoperability, Humana Inc., Louisville, KY, USA"
+version: 2.1.0
+doi: 10.5281/zenodo.25401323
+identifiers:
+  - type: doi
+    value: 10.5281/zenodo.25401323
+    description: "Version 2.1.0 (release R1), archived at Zenodo"
+  - type: doi
+    value: 10.5281/zenodo.25401322
+    description: "All versions (concept DOI)"
+  - type: url
+    value: "https://pypi.org/project/icu-leakage-check/"
+    description: "Python Package Index"
+date-released: 2026-12-16
+license: MIT
+url: "https://pypi.org/project/icu-leakage-check/"
+repository-code: "https://github.com/Krutarth007/icu-leakage-check"
+repository-artifact: "https://pypi.org/project/icu-leakage-check/"
+abstract: >-
+  icu-leakage-check audits clinical machine learning pipelines for data
+  leakage: information that would not be available at the moment a prediction
+  is made, or that links the evaluation data back to the training data. It
+  checks the prediction table, the timing of every event the features were
+  built from on two clocks (clinical and availability time), the fitted
+  pipeline and the cohort and label definitions, reports what it verified and
+  on what evidence, and ships timing registries for MIMIC-IV, MIMIC-III,
+  MIMIC-IV-ED, eICU-CRD, AmsterdamUMCdb, HiRID, SICdb, the Zigong infection
+  database, the OMOP CDM, MEDS and HL7 FHIR R4. Rule sets 2.0 and 2.1 are
+  frozen and hashed.
+keywords:
+  - data leakage
+  - clinical prediction
+  - machine learning validation
+  - electronic health records
+  - intensive care
+  - MIMIC-IV
+  - eICU
+  - algorithmovigilance
+  - model governance
+  - TRIPOD+AI
+  - PROBAST+AI
+  - AmsterdamUMCdb
+  - HiRID
+  - SICdb
+  - OMOP
+  - MEDS
+  - FHIR
+references:
+  - type: article
+    status: submitted
+    title: "Provenance-based auditing of data leakage in ICU prediction models: controlled experiments on 17 mechanisms in MIMIC-IV and eICU-CRD and an exploratory literature screen"
+    authors:
+      - family-names: Patel
+        given-names: Krutarth
+        orcid: "https://orcid.org/0009-0002-8748-8098"
+      - family-names: Nirmal
+        given-names: Naveen
+        orcid: "https://orcid.org/0009-0007-4323-7621"
+      - family-names: Vora
+        given-names: Darshit
+        orcid: "https://orcid.org/0009-0003-1840-0045"
+      - family-names: Beedala
+        given-names: Phanindra
+        orcid: "https://orcid.org/0009-0005-3396-3422"
+      - family-names: Mehta
+        given-names: Harshil
+    year: 2026
